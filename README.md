@@ -1,6 +1,6 @@
 # 机场综合 jichangzh.blog
 
-2026 年度机场综合横评门户：34 家机场品牌资料库、TOP 12 编辑推荐与分级、价格比较、品牌对照、风险预警档案。Astro 静态站点，部署在 Cloudflare Pages。
+2026 年度机场综合横评门户：34 家机场品牌资料库、TOP 12 编辑推荐与分级、价格比较、品牌对照、风险预警档案。
 
 - 网站：https://jichangzh.blog/
 - 作者：凯文（Kelvin），见[作者页](https://jichangzh.blog/author/kelvin/)
@@ -173,49 +173,3 @@
 | E | 33–34 | 神行云、云界云 |
 
 每家的套餐、线路、客户端与售后见[品牌资料库](https://jichangzh.blog/providers/)。
-
-## 网站栏目
-
-| 栏目 | 地址 |
-|---|---|
-| 首页（年度横评） | `/` |
-| 排行榜与 S+ / S / A+ / A 分级页 | `/ranking/` |
-| 品牌资料库（34 家档案） | `/providers/` |
-| 价格比较 | `/pricing/` |
-| 品牌对照 | `/compare/` |
-| 专题（IEPL、IPLC、稳定节点、AI、流媒体、游戏、Clash 等 15 个） | `/topics/` |
-| 风险预警与风险档案 | `/risk/` |
-| 原创文章（17 篇） | `/articles/` |
-| 测评标准、资料来源、编辑政策 | `/methodology/`、`/sources/`、`/editorial-policy/` |
-| 常见问题、更新记录 | `/faq/`、`/changelog/` |
-
-## 数据在哪里改
-
-| 内容 | 文件 |
-|---|---|
-| 品牌价格、套餐、推广链接（网站使用的数据） | `src/data/providers/<slug>.json` |
-| 品牌原始资料（导入来源） | `source-materials/brands/brands_{a,b,c}.json`、`overrides.json` |
-| 编辑推荐顺序与分级 | `src/data/rankings/editorial.json` |
-| S+ / S / A+ / A 各级说明 | `src/data/rankings/tier-notes.json` |
-| 网站信息与核对日期 | `src/data/site.json` |
-| 页面 Title / H1 / Description / 主关键词 | `src/data/seo/pages.json` |
-| 风险档案 | `src/data/risk/records.json` |
-| FAQ | `src/data/faq.json` |
-| 更新记录 | `src/data/changelog.json` |
-| 专题、风险知识页与文章正文 | `src/content/` |
-| 撰写规范 | `docs/CONTENT-BRIEF.md` |
-| 站长决定与资料库核对记录 | `docs/MD-DECISIONS-2026-12-14.md`、`docs/MD-CHECK-2026-12-14.md` |
-
-改完品牌原始资料后，运行导入命令生成 `src/data/providers/`，再构建与审计。`source-materials/` 是站长提供的原始资料，只用于导入和核对，不会构建进网站。
-
-## 部署
-
-- Cloudflare Pages：构建命令 `npm run build`，输出目录 `dist`，环境变量 `NODE_VERSION=22`（或更高）。
-- 需要 Node.js 22.23.4 或更高版本。
-- 缓存与安全响应头在 `public/_headers`。
-- 交付报告、部署与维护说明见 `reports/`，从 `reports/FINAL-SEO-AUDIT-REPORT.md` 开始阅读；部署步骤见 `reports/DEPLOYMENT-GUIDE.md`。
-
-## 待补资料
-
-- 品牌标志：榴莲云、闪电云、环球云、神行云、云界云 5 家暂缺，网站以名称首字代替。
-- 测试记录：18 家暂无，档案页写明“暂无”。
