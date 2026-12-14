@@ -1,0 +1,20 @@
+---
+import SimplePage from '../../components/SimplePage.astro';
+import { riskLog, riskUpdatedAt, caseRecords, casePath } from '../../lib/risk';
+const url = '/risk/updates/';
+---
+
+<SimplePage url={url} kicker="风险中心" lede={`想看机场停运最新消息，可以从这里开始：风险档案的每一次新增、状态变更、来源补充与更正都记录在这里，按时间倒序排列。最近一次更新：${riskUpdatedAt}。`}>
+  <section class="section" aria-labelledby="log">
+    <h2 id="log">更新记录</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="风险档案更新记录">
+      <table>
+        <thead><tr><th scope="col">日期</th><th scope="col">变更内容</th></tr></thead>
+        <tbody>{[...riskLog].reverse().map((l) => <tr><td class="nowrap">{l.date}</td><td>{l.text}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p>已建立独立事件档案（官方公告原文可查）的记录：{caseRecords.map((r, i) => <>{i > 0 && '、'}<a href={casePath(r)}>{r.name}</a></>)}。</p>
+    <p>每条记录的“最新核查”日期，是本站最近一次打开其来源核对的日期；只有发生了实际核查或内容变化时才会更新，不会为了显示“最近更新”而改动日期。</p>
+    <p>本站计划每周复查一次 {new Date(riskUpdatedAt).getFullYear()} 年记录的来源，状态有变化时在这里登记。返回<a href="/risk/">跑路机场名单查询</a>，或阅读<a href="/risk/methodology/">风险档案核查标准</a>。</p>
+  </section>
+</SimplePage>

@@ -1,0 +1,22 @@
+---
+import site from '../data/site.json';
+interface Props {
+  heading?: 'h2' | 'h3';
+}
+const { heading = 'h2' } = Astro.props;
+const H = heading;
+---
+
+<section class="section" aria-label="作者介绍">
+  <div class="author-card">
+    <img src={site.author.avatar} alt="作者凯文的头像" width="96" height="96" loading="lazy" decoding="async" />
+    <div>
+      <H>作者与编辑：<a href={site.author.path} rel="author">{site.author.name}</a></H>
+      <p>{site.author.bioShort}</p>
+      <p class="small muted">
+        发现错误或过期信息？请通过<a href="/contact/">联系方式</a>告知，核实后更正并如实更新修改时间。
+        <a href="/editorial-policy/">编辑政策</a> · <a href="/disclosure/">利益披露</a>
+      </p>
+    </div>
+  </div>
+</section>

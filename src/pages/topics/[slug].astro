@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content';
+import LongformPage from '../../components/LongformPage.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('topics');
+  return entries
+    .filter((e) => e.data.url.startsWith('/topics/'))
+    .map((e) => ({ params: { slug: e.data.url.split('/')[2] }, props: { entry: e } }));
+}
+const { entry } = Astro.props;
+---
+
+<LongformPage entry={entry} />

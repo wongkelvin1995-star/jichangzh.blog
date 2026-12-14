@@ -1,0 +1,164 @@
+{
+  "slug": "liulianyun",
+  "sourceOrder": 30,
+  "name": "榴莲云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "Durian Cloud",
+  "logo": null,
+  "affiliateUrl": "https://a01vipaff.liulianyunaff.com/#/?code=rGJnbvoc",
+  "relationship": "affiliate",
+  "founded": "2026 年 9 月",
+  "positioning": "2026 年 9 月上线的低价新机场，月付 ¥24 起含 140 GB，口号「吃着榴莲翻着墙」",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "共 5 个地区，60 个节点",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "1x 流量倍率"
+  },
+  "clients": {
+    "devices": "全部套餐不限设备",
+    "platforms": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "轻享包",
+      "trafficGB": 140,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 24
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "畅享包",
+      "trafficGB": 260,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 40
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "猫山王",
+      "trafficGB": 420,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 60
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "大黑刺",
+      "trafficGB": 750,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 100
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "金枕小包·年付特惠版",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "防腐小榴莲",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 99
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "防腐大榴莲",
+      "trafficGB": 500,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 498
+      },
+      "note": "流量不过期，用完为止"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "以官网说明为准"
+  ],
+  "services": {
+    "streaming": null,
+    "ai": "ChatGPT、Claude、Gemini",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "ll88",
+    "discount": "7 折（立减 30%）",
+    "appliesTo": "月付套餐 ¥24 起——轻享包（¥24/月）、畅享包（¥40/月）、猫山王（¥60/月）、大黑刺（¥100/月），具体以结算页为准；金枕小包·年付特惠版与防腐小榴莲、防腐大榴莲等不限时流量包是否适用需联系客服核对",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官方交流群、在线客服",
+    "hours": null,
+    "refund": "退款条款未公开",
+    "trial": "无免费试用",
+    "payment": "支付宝、USDT（TRC20）"
+  },
+  "strengths": [
+    "不限设备，有一次性流量包"
+  ],
+  "suitableFor": [
+    "偶尔使用的人",
+    "多设备用户",
+    "用量不大想年付的人"
+  ],
+  "limitations": [
+    "退款条款未公开",
+    "无免费试用",
+    "防骗提醒：与「榴莲加速器」及 liulianyun.com 无关",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

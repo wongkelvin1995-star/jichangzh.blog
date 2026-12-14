@@ -1,0 +1,23 @@
+---
+import SimplePage from '../components/SimplePage.astro';
+const url = '/privacy/';
+---
+
+<SimplePage url={url} kicker="隐私政策" lede="机场综合是静态网站：没有账户、没有评论、没有表单，不加载第三方统计、广告或追踪脚本。" authorCard={false}>
+  <section class="section" aria-labelledby="collect">
+    <h2 id="collect">本站收集哪些信息</h2>
+    <ul>
+      <li><strong>不主动收集。</strong>页面上没有需要填写的表单，站内搜索在你的浏览器里完成，搜索词不会发送到本站服务器以外的地方。</li>
+      <li><strong>托管服务日志。</strong>网站托管在静态托管服务上，托管方可能按其政策记录访问日志（如 IP 地址、访问时间、请求的页面），用于安全与运维。本站不把这些日志用于追踪个人。</li>
+      <li><strong>来信。</strong>你发送给本站的电子邮件只用于回复与处理更正，不会公开、转交或用于营销。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="links">
+    <h2 id="links">外部链接</h2>
+    <p>品牌档案中的推广链接与风险档案中的来源链接会把你带到其他网站，那些网站有自己的隐私政策，可能使用 Cookie 或记录访问来源。推广链接会让对方知道你是从本站推广渠道进入的，这就是本站获得返利的方式，详见<a href="/disclosure/">利益披露</a>。</p>
+  </section>
+  <section class="section" aria-labelledby="change">
+    <h2 id="change">政策变更</h2>
+    <p>如果将来增加统计工具或其他会处理访问数据的功能，本站会先更新本页并在<a href="/changelog/">更新日志</a>中说明。有疑问请见<a href="/contact/">联系方式</a>。</p>
+  </section>
+</SimplePage>

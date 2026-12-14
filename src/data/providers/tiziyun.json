@@ -1,0 +1,288 @@
+{
+  "slug": "tiziyun",
+  "sourceOrder": 9,
+  "name": "梯子云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "LadderCloud",
+  "logo": "/images/brands/tiziyun-logo-icon.webp",
+  "affiliateUrl": "https://tiziy01.ladderaff.com/#/?code=LGBPYVFE",
+  "relationship": "affiliate",
+  "founded": "2025 年",
+  "positioning": "按用量分档的机场，四档常规订阅月付 ¥25 起，最高每月 1600 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10；历史记录：60+ 个，后续客户端记录 50 个",
+    "lineType": "初阶：基础中转；中阶：BGP 三网入口优化 + 中转出口；高阶：IEPL 专线；顶阶：企业级专线集群",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "初阶套餐全节点 1x 计费（其他档位未列倍率表）"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、Android、iOS（官方自研客户端）",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接，可用于 Clash、Clash Verge、Shadowrocket、sing-box 等",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接，可用于 Clash、Clash Verge、Shadowrocket、sing-box 等",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "初阶网络·基础视界",
+      "trafficGB": 125,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25,
+        "quarter": 71.25,
+        "halfyear": 135,
+        "year": 255,
+        "twoyear": 480,
+        "threeyear": 675
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "中阶加速·极清多线",
+      "trafficGB": 350,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 60,
+        "quarter": 171,
+        "halfyear": 324,
+        "year": 612,
+        "twoyear": 1152,
+        "threeyear": 1620
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "高阶专线·全球智联",
+      "trafficGB": 750,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 110,
+        "quarter": 313.5,
+        "halfyear": 594,
+        "year": 1122,
+        "twoyear": 2112,
+        "threeyear": 2970
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "顶阶商业·全球骨干",
+      "trafficGB": 1600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 190,
+        "quarter": 541.5,
+        "halfyear": 1026,
+        "year": 1938,
+        "twoyear": 3648,
+        "threeyear": 5130
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "天梯随行·年度保活方案",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 89
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永不限时轻量包",
+      "trafficGB": 120,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 169
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永不限时标准包",
+      "trafficGB": 350,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 449
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永不限时精英包",
+      "trafficGB": 700,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 849
+      },
+      "note": null
+    },
+    {
+      "group": "独享 / 定制线路",
+      "name": "云端独享·私人定制专线",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": "独享公网 IP、独立带宽，约 2–3 个工作日交付"
+    }
+  ],
+  "discountRules": "季付 95 折、半年付 9 折、年付 85 折、两年付 8 折、三年付 75 折",
+  "trafficRules": [
+    "所有周期套餐每月重置，未用完的流量不结转到下月",
+    "品牌资料写全程不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、YouTube、Disney+、TikTok、Spotify",
+    "ai": "ChatGPT、Claude、Gemini",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "tzy888",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（初阶网络·基础视界、中阶加速·极清多线、高阶专线·全球智联、顶阶商业·全球骨干）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "在线客服、工单",
+    "hours": "24 小时在线客服",
+    "refund": "未见正式退款政策，以面板条款或客服书面答复为准",
+    "trial": "未见免费试用说明",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "套餐形态多：四档订阅、年付小包、不限时流量包与独享定制；四个平台都有官方客户端，联系客服可获取通用订阅"
+  ],
+  "suitableFor": [
+    "新手与轻度上网的人",
+    "需要备用连接的人",
+    "日常看流媒体与用 AI 的人",
+    "流量用得多的人",
+    "需要独享 IP 的跨境业务用户"
+  ],
+  "limitations": [
+    "未见正式退款政策，以面板条款或客服书面答复为准",
+    "未见免费试用说明",
+    "初阶套餐全节点 1x 计费（其他档位未列倍率表）",
+    "初阶线路为基础中转",
+    "历史记录：60+ 个，后续客户端记录 50 个",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "所有周期套餐未用完的流量不结转到下月",
+    "不限速为品牌资料写法（品牌资料写全程不限速）",
+    "流媒体与 AI 列表为品牌说明",
+    "品牌方延迟图数据来源为站长提供的原套餐节点测试（图中注明非独立测试）",
+    "品牌方延迟图中香港04（203 ms）和香港20（207 ms）明显偏高",
+    "品牌方延迟图中日本只看到日本01，且超时，这张图没有日本的延迟数据"
+  ],
+  "testRecords": [
+    {
+      "kind": "client-latency",
+      "label": "品牌方提供的客户端节点延迟图",
+      "provider": "品牌方提供",
+      "date": "2026-11-30 至 2026-12-02 之间",
+      "timeWindow": "14:00–15:00",
+      "location": "中国（未注明省市与运营商）",
+      "content": "客户端显示的节点延迟（ms），不含带宽与下载速度",
+      "headline": "下午 14:00–15:00，梯子云截图中可识别的 49 个节点有 48 个响应，平均延迟 81.8 ms；台湾延迟最低，香港有 2 个节点超过 200 ms，唯一可见的日本节点超时。",
+      "metric": "客户端节点延迟（ms，非下载速度）",
+      "protocol": null,
+      "regions": [
+        {
+          "region": "台湾",
+          "nodes": 10,
+          "responded": 10,
+          "timeout": 0,
+          "avg": 60.1,
+          "min": 57,
+          "max": 66
+        },
+        {
+          "region": "新加坡",
+          "nodes": 8,
+          "responded": 8,
+          "timeout": 0,
+          "avg": 78.9,
+          "min": 75,
+          "max": 82
+        },
+        {
+          "region": "香港",
+          "nodes": 20,
+          "responded": 20,
+          "timeout": 0,
+          "avg": 84.8,
+          "min": 68,
+          "max": 207
+        },
+        {
+          "region": "美国",
+          "nodes": 10,
+          "responded": 10,
+          "timeout": 0,
+          "avg": 100,
+          "min": 97,
+          "max": 105
+        },
+        {
+          "region": "日本",
+          "nodes": 1,
+          "responded": 0,
+          "timeout": 1,
+          "avg": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "summary": {
+        "nodes": 49,
+        "responded": 48,
+        "avg": 81.8,
+        "min": 57,
+        "max": 207,
+        "note": "新加坡01、06 未在图中展示，不计入"
+      },
+      "timeouts": [
+        "日本01"
+      ],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "firefly",
+  "sourceOrder": 11,
+  "name": "Firefly",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "Firefly",
+  "logo": "/images/brands/firefly-logo-icon.webp",
+  "affiliateUrl": "https://vip02.fireflyaff.com/#/?code=xoDD1QBg",
+  "relationship": "affiliate",
+  "founded": "2026 年",
+  "positioning": "IPLC 专线入门机场，月付 ¥25 含 150 GB，主打低延迟与晚高峰稳定",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "49",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 9（2026-07-16 测速图，共 49 个）",
+    "lineType": "IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "1.0x"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows 10 及以上、macOS 10.15 及以上、Android 5.0 及以上、iOS 12.0 及以上",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "Lite",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25,
+        "quarter": 67,
+        "year": 240
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "Plus",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 45,
+        "quarter": 121,
+        "year": 432
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "Blaze",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 85,
+        "quarter": 229,
+        "year": 816
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "Nova",
+      "trafficGB": 1000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 150,
+        "quarter": 400,
+        "year": 1360
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "年付版",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时套餐",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 100
+      },
+      "note": null
+    }
+  ],
+  "discountRules": "没有半年付",
+  "trafficRules": [
+    "周期套餐流量每月重置，未用完的流量不结转到下月",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "YouTube、Netflix、Disney+、HBO",
+    "ai": "ChatGPT、Gemini、Meta AI",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "firefly",
+    "discount": "8 折",
+    "appliesTo": "Lite、Plus、Blaze、Nova",
+    "excludes": "年付版",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "在线客服",
+    "hours": "7×24 小时在线，夜间由 AI 客服值守",
+    "refund": "通过工单申请，以客服答复为准",
+    "trial": "无免费试用，可购买最低月付套餐体验",
+    "payment": "支付宝、USDT"
+  },
+  "strengths": [
+    "IPLC 专线",
+    "不限设备、不限速",
+    "原生 IP"
+  ],
+  "suitableFor": [
+    "常用 AI 办公或深夜追剧的人",
+    "多设备用户",
+    "用量不大想年付的人"
+  ],
+  "limitations": [
+    "没有半年付",
+    "无免费试用",
+    "优惠码使用限制：新用户专享",
+    "优惠码不适用：年付版",
+    "订阅链接不在用户中心直接显示，需联系客服获取",
+    "香港 15 个节点的 OpenAI、Copilot、Gemini 均为失败；Copilot 在全部 49 个节点上均为失败",
+    "香港0001 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+    "异常节点：香港0001 节点速度为 0，新加坡0004 节点只有 6.40 KB/s",
+    "测速读数反映节点带宽上限，不代表日常使用速度"
+  ],
+  "testRecords": [
+    {
+      "kind": "connectivity",
+      "label": "品牌方检测",
+      "provider": "品牌方提供",
+      "date": "2026-07-17",
+      "timeWindow": "11:48",
+      "location": null,
+      "content": "49 个节点；图中 Claude 一列全部没有给出结果，这里不列；香港 15 个节点的 OpenAI、Copilot、Gemini 均为失败；Copilot 在全部 49 个节点上均为失败",
+      "headline": "OpenAI 31/49 解锁，Copilot 0/49 解锁，Gemini 34/49 解锁，Meta AI 49/49 解锁",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    },
+    {
+      "kind": "connectivity",
+      "label": "品牌方检测",
+      "provider": "品牌方提供",
+      "date": "2026-07-17",
+      "timeWindow": "12:11",
+      "location": null,
+      "content": "49 个节点；香港0001 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+      "headline": "YouTube 48/49 解锁，Netflix 49/49 解锁，Disney+ 49/49 解锁",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    },
+    {
+      "kind": "speedtest",
+      "label": "品牌方提供测速",
+      "provider": "品牌方提供",
+      "date": "2026-07-16",
+      "timeWindow": "01:14",
+      "location": "珠海联通 9 Gbps 测试线路",
+      "content": "香港（15 个节点）：平均速度中位数 542 MB/s（约 4,335 Mbps），TLS 延迟中位数 108 ms；台湾（5 个节点）：平均速度中位数 77 MB/s（约 612 Mbps），TLS 延迟中位数 184 ms；日本（10 个节点）：平均速度中位数 45 MB/s（约 357 Mbps），TLS 延迟中位数 134 ms；新加坡（10 个节点）：平均速度中位数 266 MB/s（约 2,126 Mbps），TLS 延迟中位数 104 ms；美国（9 个节点）：平均速度中位数 11 MB/s（约 90 Mbps），TLS 延迟中位数 248 ms；异常节点：香港0001 节点速度为 0，新加坡0004 节点只有 6.40 KB/s；图中共 49 个节点，没有美国0007；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+      "headline": "测试节点：共 49 个",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

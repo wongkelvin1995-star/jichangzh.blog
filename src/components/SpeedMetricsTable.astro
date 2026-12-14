@@ -1,0 +1,47 @@
+---
+// Cloudflare Speed Test 等多节点测速结果的表格版（与图片中的数字一致，便于读取与检索）。
+import type { SpeedtestItem } from '../lib/speedtests';
+interface Props {
+  item: SpeedtestItem;
+}
+const { item } = Astro.props;
+const m = item.metrics ?? [];
+---
+
+{
+  m.length > 0 && (
+    <div class="table-wrap" tabindex="0" role="region" aria-label={`${item.title}数据表`}>
+      <table>
+        <caption>{item.title}：数字照录原图，本站未复核；场景星级为测速工具给出的评估，不是本站评分</caption>
+        <thead>
+          <tr>
+            <th scope="col">节点</th>
+            <th scope="col">测速服务器</th>
+            <th scope="col">时间</th>
+            <th scope="col" class="num">下载</th>
+            <th scope="col" class="num">上传</th>
+            <th scope="col" class="num">延迟</th>
+            <th scope="col" class="num">抖动</th>
+            <th scope="col" class="num">丢包</th>
+            <th scope="col">工具场景评估（流媒体 / 游戏 / 视频通话）</th>
+          </tr>
+        </thead>
+        <tbody>
+          {m.map((r) => (
+            <tr>
+              <th scope="row">{r.node}</th>
+              <td>{r.server}</td>
+              <td class="nowrap">{r.time}</td>
+              <td class="num">{r.download} Mbps</td>
+              <td class="num">{r.upload} Mbps</td>
+              <td class="num">{r.latency} ms</td>
+              <td class="num">{r.jitter} ms</td>
+              <td class="num">{r.loss}</td>
+              <td>{r.streaming} / {r.gaming} / {r.video}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}

@@ -1,0 +1,39 @@
+{
+  "note": "对品牌资料库的补充。只收录有明确来源的资料，导入脚本会在生成品牌数据时应用这些补充。",
+  "overrides": {
+    "wuyou": {
+      "nameEn": "Wuyou Link",
+      "source": "站长 2026-12-12 提供的品牌标志字标“WUYOU LINK”",
+      "fields": {
+        "成立时间": {
+          "value": "2024 年",
+          "source": "站长 2026-12-14 确认：以品牌标志上的“EST. 2024”为准（站长资料库原写 2026 年）"
+        }
+      },
+      "checkedAt": "2026-12-14",
+      "checkedNote": "价格与品牌资料依据站长资料库 2026-12-14 版（站长核实数据与官网套餐页截图，2026-12-14 核对）；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。"
+    },
+    "firefly": {
+      "nameEn": "Firefly",
+      "source": "站长 2026-12-12 提供的品牌标志字标“Firefly”"
+    },
+    "quanqiuyun": {
+      "nameEn": "QuanQiYun",
+      "nameEnPriority": true,
+      "aliases": ["QuanQiu Cloud"],
+      "source": "站长 2026-12-12 提供的品牌标志字标“QUANQIYUN”；2026-12-14 站长确认英文名以标志为准，资料库中的“QuanQiu Cloud”作为别名"
+    },
+    "jilianyun": {
+      "nameEn": "Jilian Cloud",
+      "source": "站长 2026-12-12 提供的品牌标志字标“JILIAN CLOUD”"
+    },
+    "kexinyun": {
+      "nameEn": "Kosing",
+      "source": "站长 2026-12-12 提供的品牌标志字标“Kosing”"
+    },
+    "guangnianti": {
+      "nameEn": "GuangNianTi",
+      "source": "站长 2026-12-12 提供的品牌标志字标“GUANGNIANTI”"
+    }
+  }
+}

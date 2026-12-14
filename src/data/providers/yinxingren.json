@@ -1,0 +1,295 @@
+{
+  "slug": "yinxingren",
+  "sourceOrder": 8,
+  "name": "隐形人",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "Invisible Network",
+  "logo": "/images/brands/yinxingren-logo-icon.webp",
+  "affiliateUrl": "https://varnexa.invisibleaff.com/#/?code=ZpUDThgK",
+  "relationship": "affiliate",
+  "founded": "2026 年",
+  "positioning": "大流量、多套餐的 IEPL 专线机场，入门月付 ¥24 含 144 GB，顶档每月 1600 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10（2026-11-10 站长客户端截图）",
+    "lineType": "全节点 IEPL 专线 + BGP 智能优化",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "周期套餐不限设备；一次性流量包限 1 / 2 / 3 台",
+    "platforms": "Windows、macOS、Linux、iOS、Android",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "白银纪元",
+      "trafficGB": 144,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 24,
+        "quarter": 68.4,
+        "halfyear": 129.6,
+        "year": 244.8
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "黄金序列",
+      "trafficGB": 360,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 48,
+        "quarter": 136.8,
+        "halfyear": 259.2,
+        "year": 489.6
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "铂金至臻",
+      "trafficGB": 750,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 105,
+        "quarter": 299.25,
+        "halfyear": 567,
+        "year": 1071
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "钻石穹顶",
+      "trafficGB": 1600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 185,
+        "quarter": 527.25,
+        "halfyear": 999,
+        "year": 1887
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "星耀风暴",
+      "trafficGB": 80,
+      "trafficUnit": "30days",
+      "prices": {
+        "year": 109
+      },
+      "note": "每 30 天刷新"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "小流量包",
+      "trafficGB": 160,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 229
+      },
+      "note": "限 1 台设备"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "标准流量包",
+      "trafficGB": 420,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 549
+      },
+      "note": "限 2 台设备"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "精英流量包",
+      "trafficGB": 1000,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 1199
+      },
+      "note": "限 3 台设备"
+    },
+    {
+      "group": "独享 / 定制线路",
+      "name": "王者定制版（独享带宽）",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": null
+    }
+  ],
+  "discountRules": "季付 95 折、半年付 9 折、年付 85 折",
+  "trafficRules": [
+    "周期套餐流量每月重置，未用完的流量不结转到下月",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、Prime Video、BBC、Abema、TVer",
+    "ai": "ChatGPT、GitHub Copilot、Hugging Face",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "yxr888",
+    "discount": "8 折",
+    "appliesTo": "全部套餐（个别套餐无法使用时，需联系客服核对）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "24 小时客服专线",
+    "hours": "24 小时在线客服",
+    "refund": "支持不满意退款，适用范围以条款为准",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "全节点 IEPL 专线、1x 倍率、不限速，顶档 1600 GB 约 ¥0.12/GB"
+  ],
+  "suitableFor": [
+    "流量用得多的人",
+    "需要多个出口地区的人",
+    "需要独享带宽的人"
+  ],
+  "limitations": [
+    "一次性流量包限 1 / 2 / 3 台设备",
+    "不同套餐的设备连接规则存在差异，尤其是一次性流量包，购买前应确认设备数量限制及客户端兼容情况",
+    "无免费试用",
+    "退款适用范围以条款为准",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "优惠码使用限制：新用户限用一次；个别套餐无法使用时，需联系客服核对",
+    "周期套餐未用完的流量不结转到下月",
+    "流媒体与 AI 列表为品牌说明",
+    "品牌方延迟图 60 个节点中 3 个超时（日本04、日本05、新加坡08）",
+    "节点名称带 IEPL 字样，不代表独立核验过的线路类型",
+    "2026-11-10 IPCheck 质量评估：在线视频一般｜在线游戏差｜视频会议较差"
+  ],
+  "testRecords": [
+    {
+      "kind": "client-latency",
+      "label": "品牌方提供的客户端节点延迟图",
+      "provider": "品牌方提供",
+      "date": "2026-11-30 至 2026-12-02 之间",
+      "timeWindow": "07:00–08:00",
+      "location": "中国（未注明省市与运营商）",
+      "content": "客户端显示的节点延迟（ms），不含带宽与下载速度",
+      "headline": "早间 07:00–08:00，隐形人 60 个节点中有 57 个响应，平均延迟 74.0 ms；香港 20 个节点全部有响应且都在 65–68 ms，日本延迟最低但有 2 个节点超时。",
+      "metric": "客户端节点延迟（ms，非下载速度）",
+      "protocol": "VLESS",
+      "regions": [
+        {
+          "region": "日本",
+          "nodes": 10,
+          "responded": 8,
+          "timeout": 2,
+          "avg": 54.1,
+          "min": 53,
+          "max": 55
+        },
+        {
+          "region": "香港",
+          "nodes": 20,
+          "responded": 20,
+          "timeout": 0,
+          "avg": 66,
+          "min": 65,
+          "max": 68
+        },
+        {
+          "region": "台湾",
+          "nodes": 10,
+          "responded": 10,
+          "timeout": 0,
+          "avg": 70.1,
+          "min": 67,
+          "max": 78
+        },
+        {
+          "region": "新加坡",
+          "nodes": 10,
+          "responded": 9,
+          "timeout": 1,
+          "avg": 73.4,
+          "min": 72,
+          "max": 75
+        },
+        {
+          "region": "美国",
+          "nodes": 10,
+          "responded": 10,
+          "timeout": 0,
+          "avg": 110.6,
+          "min": 109,
+          "max": 114
+        }
+      ],
+      "summary": {
+        "nodes": 60,
+        "responded": 57,
+        "avg": 74,
+        "min": 53,
+        "max": 114
+      },
+      "timeouts": [
+        "日本04",
+        "日本05",
+        "新加坡08"
+      ],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    },
+    {
+      "kind": "speedtest",
+      "label": "资料库登记的测速记录",
+      "provider": "资料库登记（站长记录）",
+      "date": "2026-11-10",
+      "timeWindow": "11:43",
+      "location": null,
+      "content": "测试工具：IPCheck.ing（Cloudflare 测速），测速服务器 HKG 香港；测试节点：香港03（出口 香港 中西區，Lshiy LLC，AS32167）",
+      "headline": "下载 516.73 Mbps｜上传 336.76 Mbps｜延迟 138.45 ms｜抖动 4.19 ms",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

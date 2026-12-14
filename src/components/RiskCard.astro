@@ -1,0 +1,50 @@
+---
+// 单条风险记录的详细卡片：时间线、原始来源、运营方回应、同名提示与风险提示。
+import { STATUS, EVIDENCE, casePath, type RiskRecord } from '../lib/risk';
+import { providerPath, getProvider } from '../lib/providers';
+interface Props {
+  r: RiskRecord;
+  heading?: 'h2' | 'h3';
+  showCaseLink?: boolean;
+}
+const { r, heading = 'h3', showCaseLink = true } = Astro.props;
+const H = heading;
+const st = STATUS[r.status];
+const ev = EVIDENCE[r.evidence];
+const related = r.relatedProvider ? getProvider(r.relatedProvider) : null;
+---
+
+<div class="tile" id={r.id} style="margin-top:14px">
+  <H style="margin-top:0">{r.name}</H>
+  <p>
+    <span class:list={['badge', st.tone]}>{r.status} {st.label}</span>
+    <span class="badge">{r.evidence} {ev.label}</span>
+    <span class="badge none">最新核查 {r.checkedAt}</span>
+  </p>
+  <p>{r.summary}</p>
+  <dl class="kv">
+    <dt>历史别名</dt><dd>{r.aliases.join('、')}</dd>
+    <dt>事件时间</dt><dd>{r.eventDate || '未注明'}</dd>
+    <dt>公告时间</dt><dd>{r.announceDate || '没有找到运营方公告'}</dd>
+    <dt>事件类型</dt><dd>{r.eventType}</dd>
+    <dt>运营方回应</dt><dd>{r.operatorResponse}</dd>
+    <dt>后续状态</dt><dd>{r.laterStatus}</dd>
+    <dt>同名与识别</dt><dd>{r.identityNote}</dd>
+    <dt>风险提示</dt><dd>{r.advice}</dd>
+  </dl>
+  <h4>事件时间线</h4>
+  <ol>{r.timeline.map((t) => <li><b>{t.date}</b>：{t.text}</li>)}</ol>
+  <h4>原始来源</h4>
+  <ul>
+    {r.sources.map((s) => (
+      <li>
+        <a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a>（{s.type}，{s.date || '日期未注明'}）
+      </li>
+    ))}
+  </ul>
+  <p class="small muted">
+    来源链接指向第三方或运营方页面，本站不对其后续内容负责；社区报告是用户的陈述，不等于已证实的事实。
+    {related && <> 本记录可能涉及本站资料库收录的<a href={providerPath(related.slug)}>{related.name}</a>。</>}
+    {showCaseLink && r.evidence === 'E1' && <> <a href={casePath(r)}>查看{r.name}事件档案</a>。</>}
+  </p>
+</div>

@@ -1,0 +1,415 @@
+---
+// 专题页的数据表：按 URL 选择对应的数据视图。所有数字都由品牌数据源计算，
+// 表格是完整 HTML，不依赖 JavaScript；排序只是渐进增强。
+import {
+  providers, providerPath, entryMonthly, cheapestAnnual, recurringPlans, hasIEPL, hasIPLC, latencyRecords,
+  yuan, perGbText, stats, type Provider,
+} from '../lib/providers';
+import site from '../data/site.json';
+import SpeedtestFigure from './SpeedtestFigure.astro';
+import Logo from './Logo.astro';
+import AffButton from './AffButton.astro';
+import SpeedMetricsTable from './SpeedMetricsTable.astro';
+import { speedtests, speedtestNote, speedtestAnchor } from '../lib/speedtests';
+import { getProvider } from '../lib/providers';
+
+interface Props {
+  url: string;
+}
+const { url } = Astro.props;
+const src = `数据来源：本站品牌资料库，${site.dataCheckedAt} 核对；价格为未使用优惠码的原价。`;
+const na = '暂无资料';
+const link = (p: Provider) => providerPath(p.slug);
+
+const withMonthly = providers.map((p) => ({ p, m: entryMonthly(p), a: cheapestAnnual(p) }));
+const byMonthly = [...withMonthly].sort((x, y) => (x.m?.price ?? 9e9) - (y.m?.price ?? 9e9));
+const byPerGb = [...withMonthly].sort((x, y) => (x.m?.perGb ?? 9e9) - (y.m?.perGb ?? 9e9));
+const byAnnual = [...withMonthly].filter((x) => x.a).sort((x, y) => x.a!.yearPrice - y.a!.yearPrice);
+const iepl = providers.filter(hasIEPL);
+const iplc = providers.filter(hasIPLC);
+const latency = providers.flatMap((p) => latencyRecords(p).map((r) => ({ p, r })));
+/** “2026-11-30 至 2026-12-02 之间” → “2026-11-30～12-02” */
+const shortDate = (d: string | null) => (d ? d.replace(/ 至 (\d{4})-/, (_m, y) => (d.startsWith(y) ? '～' : `～${y}-`)).replace(/ ?之间$/, '') : '未注明');
+const unit = (u: string) => (u === '30days' ? '30 天' : '月');
+---
+
+{
+  url === '/topics/stable-nodes/' && (
+    <section class="section" aria-labelledby="data-latency">
+      <h2 id="data-latency">品牌方提供的客户端节点延迟记录</h2>
+      <p class="section-sub">共 {latency.length} 份记录，全部由品牌方提供，本站未复核。日期写作“2026-11-30～12-02”的，表示截图日期在该区间内。</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="客户端节点延迟记录">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">记录日期</th>
+              <th scope="col">时段（UTC+8）</th>
+              <th scope="col" class="num">有响应 / 节点</th>
+              <th scope="col" class="num">平均延迟</th>
+              <th scope="col" class="num">延迟范围</th>
+              <th scope="col">超时节点</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {latency.map(({ p, r }) => (
+              <tr>
+                <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                <td class="nowrap">{shortDate(r.date)}</td>
+                <td class="nowrap">{r.timeWindow ?? '未注明'}</td>
+                <td class="num">{r.summary!.responded} / {r.summary!.nodes}</td>
+                <td class="num">{r.summary!.avg} ms</td>
+                <td class="num">{r.summary!.min}–{r.summary!.max} ms</td>
+                <td>{r.timeouts.length ? r.timeouts.join('、') : '无'}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="note warn">
+        <p><strong>读表前请注意：</strong>这些数字是客户端显示的节点延迟（毫秒），不是下载速度，也不是在线率；测试地区只写了“中国”，运营商与设备均未注明。六份记录分别取自一天中不同的时段，日期也不完全相同，<strong>不能用来给品牌之间排先后</strong>。单次截图只代表截图那一刻。原图见下方<a href="#speedtest-gallery">测速图档案</a>。</p>
+      </div>
+    </section>
+  )
+}
+
+{
+  url === '/topics/stable-nodes/' && (
+    <section class="section" aria-labelledby="speedtest-gallery">
+      <h2 id="speedtest-gallery">测速图档案</h2>
+      <p class="section-sub">共 {speedtests.length} 张：{speedtests.filter((s) => s.kind === 'client-latency').length} 张客户端节点延迟整理图（按时段排列）与 {speedtests.filter((s) => s.kind === 'speedtest').length} 张 Cloudflare Speed Test 汇总图。点击图片可查看原图。</p>
+      <div class="note warn"><p>{speedtestNote}</p></div>
+      <h3>资料清单</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="测速图资料清单">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">图片</th>
+              <th scope="col">日期</th>
+              <th scope="col">时段（时区）</th>
+              <th scope="col">测试地区 / 设备</th>
+              <th scope="col">工具与线路</th>
+              <th scope="col">图片来源</th>
+            </tr>
+          </thead>
+          <tbody>
+            {speedtests.map((s) => (
+              <tr>
+                <th scope="row"><a href={providerPath(s.slug)}>{getProvider(s.slug).name}</a></th>
+                <td><a href={`#${speedtestAnchor(s)}`}>{s.kind === 'speedtest' ? '四节点测速汇总' : '客户端节点延迟'}</a></td>
+                <td>{s.date}</td>
+                <td class="nowrap">{s.timeWindow}<br /><span class="na">{s.timezone}</span></td>
+                <td>{s.region}；设备{s.device}</td>
+                <td>{s.tool}；{s.line}</td>
+                <td>{s.origin}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h3>客户端节点延迟整理图（按时段）</h3>
+      <div class="st-gallery">
+        {speedtests.filter((s) => s.kind === 'client-latency').map((s) => <SpeedtestFigure item={s} showBrandLink headingLevel="h4" />)}
+      </div>
+      {speedtests.filter((s) => s.kind === 'speedtest').map((s) => (
+        <>
+          <h3>{s.title}</h3>
+          <SpeedMetricsTable item={s} />
+          <SpeedtestFigure item={s} showBrandLink detail={false} headingLevel="h4" />
+        </>
+      ))}
+    </section>
+  )
+}
+
+{
+  (url === '/topics/iepl/' || url === '/topics/iplc/') && (
+    <section class="section" aria-labelledby="data-line">
+      <h2 id="data-line">{url === '/topics/iepl/' ? `资料中写明采用 IEPL 的品牌（${iepl.length} 家）` : `资料中写明采用 IPLC 的品牌（${iplc.length} 家）`}</h2>
+      <p class="section-sub">线路类型为品牌宣称，照录资料原文。{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="线路品牌名单">
+        <table data-sortable>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">线路类型（资料原文）</th>
+              <th scope="col">协议</th>
+              <th scope="col" class="num" data-sort="num">节点数</th>
+              <th scope="col" class="num" data-sort="num">最低月付</th>
+              <th scope="col" class="num" data-sort="num">年付折月价</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(url === '/topics/iepl/' ? iepl : iplc).map((p) => {
+              const m = entryMonthly(p);
+              const a = cheapestAnnual(p);
+              return (
+                <tr>
+                  <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                  <td>{p.network.lineType}</td>
+                  <td>{p.network.protocols.join('、') || na}</td>
+                  <td class="num">{p.network.nodeCount ?? na}</td>
+                  <td class="num" data-v={m?.price ?? ''}>{m ? yuan(m.price) : na}</td>
+                  <td class="num" data-v={a?.perMonth ?? ''}>{a ? yuan(a.perMonth) : na}</td>
+                <td><AffButton provider={p} /></td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  url === '/topics/clash/' && (
+    <section class="section" aria-labelledby="data-clash">
+      <h2 id="data-clash">{providers.length} 家品牌的 Clash 导入与订阅获取方式</h2>
+      <p class="section-sub">以下为品牌资料中的说明，本站未逐一验证导入结果。{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Clash 导入对照">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">可导入 Clash</th>
+              <th scope="col">第三方客户端</th>
+              <th scope="col">订阅链接获取方式</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {providers.map((p) => (
+              <tr>
+                <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                <td>{p.clients.clashImport ?? na}</td>
+                <td>{p.clients.thirdParty ?? na}</td>
+                <td>{p.clients.subscriptionAccess ?? na}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  url === '/topics/clients/' && (
+    <section class="section" aria-labelledby="data-clients">
+      <h2 id="data-clients">各品牌官方客户端支持的系统</h2>
+      <p class="section-sub">{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="官方客户端对照">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">支持系统</th>
+              <th scope="col">使用方式</th>
+              <th scope="col">设备数</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {providers.map((p) => (
+              <tr>
+                <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                <td>{p.clients.platforms ?? na}</td>
+                <td>{p.clients.usage ?? na}</td>
+                <td>{p.clients.devices ?? na}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  url === '/topics/cheap/' && (
+    <section class="section" aria-labelledby="data-cheap">
+      <h2 id="data-cheap">各品牌最低月付与最低年付价格（按月付价从低到高）</h2>
+      <p class="section-sub">{providers.length} 家品牌的最低月付价中位数为 {yuan(stats.medianMonthly)}。{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="最低价格对照">
+        <table data-sortable>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">最低月付套餐</th>
+              <th scope="col" class="num" data-sort="num">月付价</th>
+              <th scope="col" class="num" data-sort="num">每月流量</th>
+              <th scope="col">最低年付套餐</th>
+              <th scope="col" class="num" data-sort="num">年付价</th>
+              <th scope="col" class="num" data-sort="num">每周期流量</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {byMonthly.map(({ p, m, a }) => (
+              <tr>
+                <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                <td>{m?.plan.name ?? na}</td>
+                <td class="num" data-v={m?.price ?? ''}>{m ? yuan(m.price) : na}</td>
+                <td class="num" data-v={m?.gb ?? ''}>{m ? `${m.gb} GB` : na}</td>
+                <td>{a?.plan.name ?? na}</td>
+                <td class="num" data-v={a?.yearPrice ?? ''}>{a ? yuan(a.yearPrice) : na}</td>
+                <td class="num" data-v={a?.gb ?? ''}>{a ? `${a.gb} GB` : na}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  url === '/topics/value/' && (
+    <section class="section" aria-labelledby="data-value">
+      <h2 id="data-value">各品牌入门套餐的每 GB 成本（从低到高）</h2>
+      <p class="section-sub">每 GB 成本 = 套餐价格 ÷ 周期内可用流量；年付按 12 个周期计算。月付入门套餐的每 GB 成本中位数为 {perGbText(stats.medianMonthlyPerGb)}。{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="每 GB 成本对照">
+        <table data-sortable>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">月付入门套餐</th>
+              <th scope="col" class="num" data-sort="num">月付每 GB</th>
+              <th scope="col">最低年付套餐</th>
+              <th scope="col" class="num" data-sort="num">年付每 GB</th>
+              <th scope="col" class="num" data-sort="num">年付折月价</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {byPerGb.map(({ p, m, a }) => (
+              <tr>
+                <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                <td>{m ? `${m.plan.name}（${yuan(m.price)} / ${m.gb} GB）` : na}</td>
+                <td class="num" data-v={m?.perGb ?? ''}>{m ? perGbText(m.perGb) : na}</td>
+                <td>{a ? `${a.plan.name}（${yuan(a.yearPrice)} / 每${unit(a.plan.trafficUnit)} ${a.gb} GB）` : na}</td>
+                <td class="num" data-v={a?.perGb ?? ''}>{a ? perGbText(a.perGb) : na}</td>
+                <td class="num" data-v={a?.perMonth ?? ''}>{a ? yuan(a.perMonth) : na}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  url === '/topics/annual-plans/' && (
+    <section class="section" aria-labelledby="data-annual">
+      <h2 id="data-annual">各品牌最低年付套餐与折月价（按年付价从低到高）</h2>
+      <p class="section-sub">年付折月价 = 年付金额 ÷ 12；{byAnnual.length} 家品牌的折月价中位数为 {yuan(stats.medianAnnualMonthly)}。{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="年付套餐对照">
+        <table data-sortable>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">最低年付套餐</th>
+              <th scope="col" class="num" data-sort="num">年付价</th>
+              <th scope="col" class="num" data-sort="num">折月价</th>
+              <th scope="col" class="num" data-sort="num">每周期流量</th>
+              <th scope="col">流量刷新</th>
+              <th scope="col">套餐备注</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {byAnnual.map(({ p, a }) => (
+              <tr>
+                <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                <td>{a!.plan.name}</td>
+                <td class="num" data-v={a!.yearPrice}>{yuan(a!.yearPrice)}</td>
+                <td class="num" data-v={a!.perMonth}>{yuan(a!.perMonth)}</td>
+                <td class="num" data-v={a!.gb ?? ''}>{a!.gb} GB</td>
+                <td class="nowrap">{a!.plan.trafficUnit === '30days' ? '每 30 天' : '每月'}</td>
+                <td>{a!.plan.note ?? '—'}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  url === '/topics/monthly-plans/' && (
+    <section class="section" aria-labelledby="data-monthly">
+      <h2 id="data-monthly">各品牌全部月付档位</h2>
+      <p class="section-sub">只列按月重置流量、可按月购买的常规套餐，不含独享与定制线路。{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="月付档位对照">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col" class="num">月付档位数</th>
+              <th scope="col">月付档位（套餐名 · 每月流量 · 月付价）</th>
+              <th scope="col">长周期折扣规则</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {providers.map((p) => {
+              const tiers = recurringPlans(p).filter((x) => typeof x.prices.month === 'number').sort((x, y) => x.prices.month! - y.prices.month!);
+              return (
+                <tr>
+                  <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                  <td class="num">{tiers.length}</td>
+                  <td>{tiers.length ? tiers.map((t) => `${t.name} · ${t.trafficGB} GB · ${yuan(t.prices.month)}`).join('；') : '资料中没有月付套餐'}</td>
+                  <td>{p.discountRules ?? na}</td>
+                <td><AffButton provider={p} /></td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  (url === '/topics/ai/' || url === '/topics/streaming/') && (
+    <section class="section" aria-labelledby="data-claims">
+      <h2 id="data-claims">{url === '/topics/ai/' ? '各品牌宣称支持的 AI 服务' : '各品牌宣称支持的流媒体平台'}</h2>
+      <p class="section-sub">以下均为品牌宣称，照录资料原文；可用性会随平台策略变化，本站未验证，也不作保证。{src}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="品牌宣称支持的服务">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">{url === '/topics/ai/' ? '宣称支持的 AI 服务' : '宣称支持的流媒体平台'}</th>
+              <th scope="col">节点地区数</th>
+              <th scope="col">官网</th>
+            </tr>
+          </thead>
+          <tbody>
+            {providers.map((p) => (
+              <tr>
+                <th scope="row"><span class="brand-cell"><Logo provider={p} /><a href={link(p)}>{p.name}</a></span></th>
+                <td>{(url === '/topics/ai/' ? p.services.ai : p.services.streaming) ?? na}</td>
+                <td class="num">{p.network.regions.length || na}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}

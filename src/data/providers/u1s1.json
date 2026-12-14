@@ -1,0 +1,190 @@
+{
+  "slug": "u1s1",
+  "sourceOrder": 20,
+  "name": "U1S1",
+  "fullName": "U1S1（有一说一）",
+  "aliases": [
+    "有一说一"
+  ],
+  "nameEn": "U1S1",
+  "logo": "/images/brands/u1s1-logo-icon.webp",
+  "affiliateUrl": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
+  "relationship": "affiliate",
+  "founded": "2023 年",
+  "positioning": "大流量档位的专线机场，最低 ¥20/月含 120 GB，最高每月 1500 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "俄罗斯"
+    ],
+    "nodeCount": "66",
+    "nodeNote": "香港 20、美国 14、日本 14、新加坡 10、台湾 5、马来西亚 2、俄罗斯 1",
+    "lineType": "BGP 三网智能优化 + IEPL 专线出口",
+    "protocols": [
+      "Shadowsocks",
+      "VLESS"
+    ],
+    "multiplier": "1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、路由器",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "普通人真够了包",
+      "trafficGB": 120,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 20,
+        "quarter": 54,
+        "halfyear": 102,
+        "year": 192
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "你以为用不到包",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 40,
+        "quarter": 108,
+        "halfyear": 204,
+        "year": 384
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "瘾大就拉满包",
+      "trafficGB": 700,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 100,
+        "quarter": 270,
+        "halfyear": 510,
+        "year": 960
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "我全都要包",
+      "trafficGB": 1500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 180,
+        "quarter": 486,
+        "halfyear": 918,
+        "year": 1728
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "就是好用包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "独享/定制",
+      "name": "定制包",
+      "trafficGB": null,
+      "trafficUnit": "other",
+      "prices": {
+        "month": 600
+      },
+      "note": "定制包：流量按需定制，¥600/月"
+    }
+  ],
+  "discountRules": "季付 9 折、半年付 85 折、年付 8 折",
+  "trafficRules": [
+    "每自然月自动重置流量",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO、DAZN",
+    "ai": "ChatGPT、Claude、Midjourney",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "U1S1",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（普通人真够了包、你以为用不到包、瘾大就拉满包、我全都要包）",
+    "excludes": "就是好用包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "工单、在线客服",
+    "hours": "工作时间在线",
+    "refund": "需通过工单咨询",
+    "trial": "需联系客服",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "大流量（最高每月 1500 GB）",
+    "每两个月额外增加 200 兆带宽（品牌说明）"
+  ],
+  "suitableFor": [
+    "流量用得多的人",
+    "需要多出口地区的人",
+    "多台设备一起用的人"
+  ],
+  "limitations": [
+    "客服时间：工作时间在线",
+    "优惠码不适用：就是好用包",
+    "异常节点：美国-10 节点速度为 0，马来西亚-02 节点只有 1.84 KB/s",
+    "测速读数反映节点带宽上限，不代表日常使用速度"
+  ],
+  "testRecords": [
+    {
+      "kind": "speedtest",
+      "label": "品牌方提供测速",
+      "provider": "品牌方提供",
+      "date": "2026-04-04",
+      "timeWindow": "12:55",
+      "location": "珠海联通 9 Gbps 测试线路",
+      "content": "香港（20 个节点）：平均速度中位数 53 MB/s（约 420 Mbps），TLS 延迟中位数 216 ms；台湾（5 个节点）：平均速度中位数 51 MB/s（约 411 Mbps），TLS 延迟中位数 251 ms；日本（10 个节点）：平均速度中位数 50 MB/s（约 398 Mbps），TLS 延迟中位数 254 ms；新加坡（10 个节点）：平均速度中位数 51 MB/s（约 408 Mbps），TLS 延迟中位数 246 ms；美国（10 个节点）：平均速度中位数 27 MB/s（约 216 Mbps），TLS 延迟中位数 344 ms；马来西亚（2 个节点）：平均速度中位数 11 MB/s（约 85 Mbps），TLS 延迟中位数 457 ms；俄罗斯（1 个节点）：平均速度中位数 10 MB/s（约 82 Mbps），TLS 延迟中位数 412 ms；异常节点：美国-10 节点速度为 0，马来西亚-02 节点只有 1.84 KB/s；图中前 3 行是订阅信息，不是节点，没有计入；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+      "headline": "测试节点：共 58 个",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

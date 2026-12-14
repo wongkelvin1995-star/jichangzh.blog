@@ -1,0 +1,190 @@
+{
+  "slug": "shanyue",
+  "sourceOrder": 16,
+  "name": "闪跃",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "FlashLeap",
+  "logo": "/images/brands/shanyue-logo-icon.webp",
+  "affiliateUrl": "https://vip02.flashleapaff.com/#/?code=lD8lLXqy",
+  "relationship": "affiliate",
+  "founded": "2026 年",
+  "positioning": "纯 IPLC 专线机场，主打晚高峰稳定，入门档约 ¥0.16/GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 10（2026-07-18 测速图）",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "全套餐不限设备",
+    "platforms": "Windows、macOS、iOS、Android、Linux",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "闪动 Flicker",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 24,
+        "quarter": 64,
+        "year": 230
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "飞跃 Leap",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 44,
+        "quarter": 118,
+        "year": 422
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "瞬移 Teleport",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 84,
+        "quarter": 226,
+        "year": 806
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "跃迁 Warp",
+      "trafficGB": 1000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 134,
+        "quarter": 369,
+        "year": 1315
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "闪跃年付版",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "周期套餐流量按月重置",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO",
+    "ai": "ChatGPT、Claude、Gemini",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "shanyue",
+    "discount": "8 折",
+    "appliesTo": "闪动、飞跃、瞬移、跃迁",
+    "excludes": "闪跃年付版",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "在线客服、工单",
+    "hours": "工单 24 小时内回复",
+    "refund": "可通过工单申请，以客服答复为准",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "全 IPLC 专线、不限设备、不限速",
+    "品牌方晚高峰测速香港节点平均速度中位数约 540 MB/s"
+  ],
+  "suitableFor": [
+    "长期高频使用 AI 或追剧的人",
+    "在意 IPLC 线路的人",
+    "想一年付一次的人"
+  ],
+  "limitations": [
+    "无免费试用",
+    "优惠码不适用：闪跃年付版",
+    "订阅链接不在用户中心直接显示，需联系客服获取",
+    "异常节点：新加坡 Singapore08 节点平均速度只有 9.60 KB/s",
+    "测速读数反映节点带宽上限，不代表日常使用速度"
+  ],
+  "testRecords": [
+    {
+      "kind": "connectivity",
+      "label": "品牌方检测",
+      "provider": "品牌方提供",
+      "date": "2026-07-18",
+      "timeWindow": "21:19",
+      "location": null,
+      "content": "50 个节点",
+      "headline": "YouTube 50/50 解锁，Netflix 50/50 解锁，Disney+ 50/50 解锁",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    },
+    {
+      "kind": "speedtest",
+      "label": "品牌方提供测速",
+      "provider": "品牌方提供",
+      "date": "2026-07-18",
+      "timeWindow": "21:18",
+      "location": "珠海联通 9 Gbps 测试线路",
+      "content": "香港（15 个节点）：平均速度中位数 540 MB/s（约 4,322 Mbps），TLS 延迟中位数 108 ms；台湾（5 个节点）：平均速度中位数 77 MB/s（约 619 Mbps），TLS 延迟中位数 193 ms；日本（10 个节点）：平均速度中位数 128 MB/s（约 1,028 Mbps），TLS 延迟中位数 136 ms；新加坡（10 个节点）：平均速度中位数 318 MB/s（约 2,547 Mbps），TLS 延迟中位数 109 ms；美国（10 个节点）：平均速度中位数 11 MB/s（约 89 Mbps），TLS 延迟中位数 245 ms；异常节点：新加坡 Singapore08 节点平均速度只有 9.60 KB/s；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+      "headline": "测试节点：共 50 个",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

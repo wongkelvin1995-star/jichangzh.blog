@@ -1,0 +1,1520 @@
+{
+  "researched_at": "2026-12-12",
+  "method": "1) GitHub：用未登录的 REST API 分 4 页拉取 limbopro/Paolujichang 全部 380 条 issue（编号 1–421，state=all），在本地按候选名称/别名匹配标题与正文；对命中的 31 条 issue 再逐条拉取评论（#200 拉了 2 页）；另从 raw.githubusercontent.com 读取仓库 readme.md 中的年度名单。Element、EZYUN、快连 在该仓库标题与正文中均无命中。2) 独立来源：用网页搜索找线索，再逐个打开页面。第三方网页是通过一个「抓取后由模型摘要」的工具读取的，因此这些页面的转述依赖该摘要，未逐字核对原文；Telegram 公开预览页（t.me/s/...）和 Wayback Machine（CDX 接口与具体快照）是直接 HTTP 抓取并解析的，Telegram 时间戳取自页面 datetime 属性，均为 UTC。3) 计数规则：independent_source_count 只计「我实际打开过、且信息不出自 limbopro 仓库」的独立信息源头；官方频道与官方网站合计 1；转述同一份公告或明显转引该仓库 issue 的页面不另计。4) 访问问题：GitHub API 在后期触发未登录限流（403），另一仓库的 issue 改用网页读取；linux.do 帖子 403；inets.io 403；mofacga.top 返回空内容；网页抓取工具无法访问 web.archive.org（改用直接 HTTP）；以下 Telegram 地址公开预览页无任何可见帖子：aifun_cloud、sacyun、teacat1、Teacatcloud、EzYunCloud、duang_cloud、linghunyun、qcjs1、airportbbq（因此 readme 与 issue 中引用的 t.me/airportbbq/... 链接均未能核对）。5) 未打开、仅作为线索的页面：zhaotizi.help/fastlink、clashx.pro/qcjs-review、aijichang.com/8779、secretchina/epochtimes 关于快连的报道、github.com/shanyue2k/jichang-paolu、vpnnew.net 名单；jichangk.blog 只打开了总览页和 yuansu、linghunyun、teacat、aifun 四个详情页，其余品牌仅引用其总览页的一行摘要。6) 说明：jichangk.blog/closures 的条目与本次候选名单高度重合，但该站不给出任何外部来源链接，本文件不把它当作独立核实。",
+  "records": [
+    {
+      "name": "Element元素机场",
+      "aliases": ["Element", "元素机场", "ElementCloud"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://t.me/ElementCloud/615",
+          "type": "official_announcement",
+          "date": "2026-07-08",
+          "title": "Element 频道（@ElementCloud）第 615 帖",
+          "says": "官方频道称因「战略调整」Element 自当日起正式停止运营，剩余服务由 cloudroaming.net 继续提供，数据迁移完成后会再次通知（发帖时间 2026-07-08 01:13 UTC，即北京时间 09:13）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/ElementCloud/616",
+          "type": "official_announcement",
+          "date": "2026-07-08",
+          "title": "Element 频道（@ElementCloud）第 616 帖",
+          "says": "官方频道称数据转移已完成，可用原 Element 账号密码登录 CloudRoaming，周期套餐与余额直接转移、按量套餐按使用比例退至余额，并计划 8 月 1 日彻底关闭站点（发帖时间 2026-07-08 19:05 UTC，即北京时间 7 月 9 日 03:05）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://www.yuansu.app/",
+          "type": "official_announcement",
+          "date": "",
+          "title": "Element 官方公告",
+          "says": "页面以 Element 团队名义刊出与频道一致的停运与转移说明，页面本身未标注日期（2026-12-12 仍可打开）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20260715015351/http://yuansu.app/",
+          "type": "archive",
+          "date": "2026-07-15",
+          "title": "Element 官方公告（Wayback 快照）",
+          "says": "2026-07-15 的存档快照显示同一份停运与转移公告文本。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/yuansu/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "元素机场停运始末：官方公告停运，称用户转至承接平台",
+          "says": "第三方记录页转述频道公告与官网更新时间，并称频道此后无新帖、是否完成迁移及 CloudRoaming 与 Element 是否同一运营方均未能确认；该页未给出外部链接。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/jichang-paolu-lists/",
+          "type": "community",
+          "date": "2026-07-08",
+          "title": "机场跑路名单（持续更新）",
+          "says": "第三方名单把「Element 元素」记在 2026.07.08，状态栏写作「跑路」，未附理由或来源（页面最后更新 2026-12-08）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2026-07-08",
+      "event_type": "官方公告停运",
+      "independent_source_count": 1,
+      "operator_response": "运营方在官方频道与官网公告：因「战略调整」即日起停止运营，剩余服务由 CloudRoaming（cloudroaming.net）承接；同日稍晚称数据转移完成，周期套餐和余额直接转移，按量套餐按比例退回余额，无可用订阅或余额的账号不转移，计划 8 月 1 日关闭站点；联系方式为公告中给出的邮箱。",
+      "later_status": "品牌迁移：官方称用户已转至 CloudRoaming。频道在 2026-07-08 之后无新帖（2026-12-12 查看）；yuansu.app 在 2026-12-12 仍显示停运公告。迁移是否对所有用户实际生效未核实。",
+      "evidence_level": "E1 官方公告原文可访问",
+      "identity_risk": "「Element/元素」是通用词，应以官方频道 @ElementCloud 和域名 yuansu.app 识别；承接方 CloudRoaming 是另一个品牌，两者是否同一运营方无来源可证；第三方记录提到仍有网站把已失效的旧入口当作官网，自称「新地址」的链接无法核实。",
+      "notes": "limbopro 仓库的 issue 标题与正文中没有 Element/元素 的命中。公告全文未提现金退款。第三方名单用「跑路」一词，与官方公告（停运并转移用户）的表述不同，引用时应以公告为准。"
+    },
+    {
+      "name": "EZYUN / EZ云",
+      "aliases": ["EZYUN", "EZ云", "EzYun"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://t.me/EzYunNotify/98",
+          "type": "official_announcement",
+          "date": "2026-10-30",
+          "title": "EZYUN Channel（@EzYunNotify）第 98 帖",
+          "says": "官方频道公告称决定终止 EZYUN 运营（公告原文自称「即日起正式跑路」），理由是 2026 年 5 月转向海外中转后线路问题无法解决且长期亏损，并称无力退款、不提供补偿，提醒用户停止续费充值（发帖 2026-10-30 18:49 UTC，落款 2026 年 10 月 31 日）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/EzYunNotify/99",
+          "type": "official_announcement",
+          "date": "2026-10-31",
+          "title": "EZ云用户迁移公告（@EzYunNotify 第 99 帖，已置顶）",
+          "says": "同一频道约 11 小时后发布迁移公告，称 EZ云有效套餐用户已全部平移到 EdNovas云（ednovas.me），账户、余额和剩余时间保留，原订阅链接失效。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/619",
+          "type": "community",
+          "date": "2026-10-31",
+          "title": "跑路机场难民收容所：EZYUN 机场宣布即日起终止运营",
+          "says": "第三方频道转述 EZYUN 官方频道公告：即日起停止运营，原因为线路恶化与资金不足，官方表示无法退款且无补偿。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://baobaoap.com/airport-paolu.html",
+          "type": "community",
+          "date": "2026-10-31",
+          "title": "机场跑路记录（2022–2026）",
+          "says": "名单把 EZYUN 记为 2026-10-31「停运」，理由与上述频道帖一致；该页自述数据来自 @jcplnanmin 频道（页面更新于 2026-11-29）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/jichang-paolu-lists/",
+          "type": "community",
+          "date": "2026-10-31",
+          "title": "机场跑路名单（持续更新）",
+          "says": "第三方名单把 EZYUN 记在 2026.10.31，未附理由或来源。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jichang_list/5827",
+          "type": "community",
+          "date": "2025-11-20",
+          "title": "机场列表频道：#EZYUN #EZ云 条目",
+          "says": "第三方目录在 2025-11-20 收录该品牌的官网（eyun.org、ezyun.org、dash.eyun.org）、频道 @EzYunNotify 与群组 @EzYunCloud，本次据此定位官方频道。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2026-10-31",
+      "event_type": "官方公告停运",
+      "independent_source_count": 1,
+      "operator_response": "运营方先公告终止运营、无力退款、不提供补偿；随后又公告有效套餐用户已迁移至 EdNovas云并保留账户、余额与剩余时间，要求用户到 ednovas.me 用原邮箱密码登录并更新订阅。",
+      "later_status": "品牌迁移：2026-10-31 官方频道称用户已平移至 EdNovas云。迁移是否实际到账未核实；频道此后无新的公告帖（2026-12-12 查看）。",
+      "evidence_level": "E1 官方公告原文可访问",
+      "identity_risk": "官方域名为 eyun.org / ezyun.org，频道 @EzYunNotify；名称含「EZ/易/云」的服务较多，应按域名与频道识别；迁移目标 EdNovas云 是另一个品牌。",
+      "notes": "limbopro 仓库中没有 EZYUN/EZ云 的命中。两条官方帖口径前后不一致（先称无退款无补偿，后称套餐平移保留），第三方名单只转述了前一条。「跑路」一词出自运营方公告原文，不是本文件的定性。"
+    },
+    {
+      "name": "灵魂云",
+      "aliases": ["灵魂云", "linghunyun", "灵魂云999"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/280",
+          "type": "github_issue",
+          "date": "2026-07-02",
+          "title": "[机场跑路/预警]灵魂云跑路了吗",
+          "says": "用户报告自 2026-06-25 起所有节点无法连接、官网（dash.linghun.me）无法登录，评论中多人称 7 月面板变为 404、9 月 29 日仍不可用；7 月 25 日有用户转贴一份落款「Skyorgo 团队 2026-06-21」的站点迁移通知（来源未核实），仓库维护者加了「已跑路」标签并提醒搜索到的同名网站可能引导注册别的机场。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/292",
+          "type": "github_issue",
+          "date": "2026-07-14",
+          "title": "[机场跑路/预警] 灵魂云跑路",
+          "says": "另一名用户报告约自 2026-06-14 起节点全部无法连接，官网先出现安全预警并变成无关内容的页面，7 月 14 日打开为 404。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangtuijian1.com/pianyijichang/linghunyun",
+          "type": "community",
+          "date": "2026-09-14",
+          "title": "灵魂云官网登录不上？已跑路，最新网址全挂、老域名过期",
+          "says": "第三方评测站称其在 2026-09-14 逐一查询域名：linghunyun.com 已于 2026-08-10 到期，dash.linghun.me 与 linghun999.com 返回 404，迁移通知中的新站打不开，并点名 linghunyun.pro、linghun.app、linghun.cc 为非官方导流站（首发 2026-06-22）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/linghunyun/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "灵魂云停运始末：2026 年 6 月起节点失效、面板无法登录",
+          "says": "第三方记录页称未找到运营方停运公告，把事件归为「确认停止运营」，认为「Skyorgo 团队」通知来源无法核实，并称 6 月出现两个自称官网的非官方站点；该页未给出外部链接。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://wallights.com/airports/blacklist/",
+          "type": "community",
+          "date": "2026-07-14",
+          "title": "2026 机场跑路黑名单与风险预警（持续更新中）",
+          "says": "名单把灵魂云标为「确认跑路」，依据栏直接链接 GitHub issue #280（页面更新于 2026-11-13）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20260521005032/http://linghunyun.com/",
+          "type": "archive",
+          "date": "2026-05-21",
+          "title": "灵魂云（Wayback 快照）",
+          "says": "2026-05-21 的存档快照显示该域名当时仍是标题为「灵魂云」的站点页面，此后 CDX 无更新抓取记录。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2026-06",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "未找到运营方公开的停运说明。GitHub 评论中转贴的通知落款为「Skyorgo 团队」，称原站点无法继续稳定运营、有效套餐已迁移到新站点并对剩余流量和时间翻倍补偿；通知来源未核实，多名用户称该新站点 7 月下旬起也无法访问。",
+      "later_status": "未见恢复。用户报告迁移站点 7 月下旬失效，2026-09-29 仍有人称完全不可用。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "存在同名站点风险：仓库维护者提醒搜索到的「灵魂云」网站可能引导注册其他机场；第三方点名 linghunyun.pro、linghun.app、linghun.cc 为非官方站，并称旧域名 linghunyun.com 已到期。迁移通知中的「Skyorgo/skygo」与 Teacat 用户转述的迁移去向同名（见 Teacat 记录），两者关系无来源可证。",
+      "notes": "各来源对起始日期说法不一（6 月 14 日、6 月 25 日、6 月 30 日、7 月 1 日）。两个第三方站的用户报告部分均引自 GitHub，独立之处在于各自的域名与站点核查，因此独立来源数按 2 计但独立性有限。dash.linghun.me 在 Wayback 无抓取记录。"
+    },
+    {
+      "name": "Teacat 茶猫",
+      "aliases": ["Teacat", "茶猫", "TeaCat"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/259",
+          "type": "github_issue",
+          "date": "2026-06-13",
+          "title": "[机场跑路/预警]Teacat茶猫",
+          "says": "用户报告 2026 年 6 月初起节点大幅减少、随后全部不可用且官网（teacat.cloud）无法登录；评论称 7 月 13 日电报群通知转移到「skygo」、7 月 19 日群被禁言或解散、新站随后也无法使用，仓库维护者 9 月 29 日称「基本已确认跑路」并提醒有假冒的 teacat info 网站会跳转注册别的机场。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/teacat/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "Teacat（茶猫）停运始末：2026 年 6 月起逐步停服",
+          "says": "第三方记录页称未见停运公告，按「确认停止运营」记录，时间线与 GitHub 报告一致，并称一个 .info 同名站不是原官网、Telegram 上多个含 Teacat 名称的群和频道无法确认为官方；该页未给出外部链接。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://zhaotizi.help/teacat",
+          "type": "community",
+          "date": "2026-06-16",
+          "title": "【机场跑路预警】两年老牌“Teacat茶猫”无预警关站，节点全断，老用户再次“踩雷”",
+          "says": "博客文章称据用户反馈 6 月 1 日起节点掉线、6 月中旬全部超时、官网无法登录，未见运营方回应；文章未说明信息出处，也没有作者自测。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://wallights.com/airports/blacklist/",
+          "type": "community",
+          "date": "2026-06-13",
+          "title": "2026 机场跑路黑名单与风险预警（持续更新中）",
+          "says": "名单把 Teacat 标为「确认跑路」，依据栏直接链接 GitHub issue #259。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jichang_list/387",
+          "type": "community",
+          "date": "2022-02-28",
+          "title": "机场列表频道：#Teacat #茶猫 条目",
+          "says": "第三方目录在 2022 年收录的官网包括 teacat999.com、teacat.cloud、teacat1.com，群组为 @Teacatcloud（该群组公开预览页现无可见内容）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20260510234027/http://teacat.cloud/",
+          "type": "archive",
+          "date": "2026-05-10",
+          "title": "Teacat（Wayback 快照）",
+          "says": "2026-05-10 的存档快照显示 teacat.cloud 当时仍是标题为「Teacat」的站点页面，此后 CDX 无更新抓取记录。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2026-06",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "未找到公开的停运公告。据 GitHub 评论中用户转述，2026-07-13 电报群内曾通知用户转移到「skygo」，原通知未能核对。",
+      "later_status": "未见恢复。用户称「skygo」站点 7 月下旬起也无法使用，8 月、9 月仍有人称不可用。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "有假冒站点报告（维护者称一个 teacat info 网站点击登录会跳转注册别的机场）；Telegram 上有多个含 Teacat 名称的群与频道，官方性无法确认（@teacat1 公开页只显示频道名与成员数，无可见帖子）；「茶猫」同时是一个茶饮连锁品牌名，搜索结果会混入无关内容。",
+      "notes": "zhaotizi.help 一文发布于 issue 之后 3 天且细节相近，是否独立于 GitHub 报告无法确认；jichangk 的独立之处在于其对 Telegram 渠道的核查。独立来源数按 2 计但独立性有限。"
+    },
+    {
+      "name": "魔法喵 Magicat",
+      "aliases": ["魔法喵", "Magicat", "mofmiao"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/409",
+          "type": "github_issue",
+          "date": "2026-11-29",
+          "title": "[机场跑路/风险反馈]：魔法喵疑似跑路",
+          "says": "用户报告 2026-11-26 起无法使用、官网停在「维护中」页面，11 月 30 日起有人称 mofacga.top 可登录且节点部分恢复，发帖人当日关闭该帖；12 月 4 日多名用户称账户被延长 15 至 30 天，12 月 6 日有用户称官网与节点种类已恢复。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/410",
+          "type": "github_issue",
+          "date": "2026-11-30",
+          "title": "[机场跑路/风险反馈]：魔法喵（mofmiao）",
+          "says": "用户报告约自 2026-11-23 起节点全部失效，官网与订阅更新地址挂出「预计维护时间 2 天」的通知且长期不更新；评论称 mofacga.top 可用、原账号可登录（该帖仍为 open）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/636",
+          "type": "community",
+          "date": "2026-12-02",
+          "title": "跑路机场难民收容所：2026 年 11 月机场跑路与高风险通报",
+          "says": "第三方频道把魔法喵列为「高风险预警」，描述与 GitHub #410 基本相同，并写明这些机场尚未发布正式停运说明。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jichang_list/3908",
+          "type": "community",
+          "date": "2024-12-13",
+          "title": "机场列表频道：#Magicat #魔法喵 条目",
+          "says": "第三方目录收录的官网有 mofmiao.com、mofacga.com、mofacga.top、magicm.cc 等十个域名，频道 @MagicatOfficial，群组 @Magicattt。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/s/MagicatOfficial",
+          "type": "community",
+          "date": "2026-12-11",
+          "title": "magicatofficial（Telegram 公开预览页）",
+          "says": "该用户名下现在是一个 2026-12-09 新建的频道，唯一一帖把读者引向一个第三方机器人，没有任何机场公告，不能当作官方渠道使用。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://mofacga.top/",
+          "type": "official_announcement",
+          "date": "",
+          "title": "",
+          "says": "",
+          "quotes_official_notice": false,
+          "accessible": false
+        }
+      ],
+      "event_date": "2026-11",
+      "event_type": "临时维护",
+      "independent_source_count": 0,
+      "operator_response": "据 GitHub 用户描述，官网与订阅更新页挂出「网站维护中、预计维护时间 2 天」的页面（本次未能直接打开核对）；12 月 4 日起有用户称账户被补偿 15 至 30 天时长。未找到正式公告文本。",
+      "later_status": "已恢复的迹象：GitHub 用户称 2026-11-30 起经 mofacga.top 可登录、节点部分恢复，12 月 6 日称官网与节点种类恢复；此后没有新的相反报告。依据仅为用户留言。",
+      "evidence_level": "E4 单一社区报告",
+      "identity_risk": "目录收录的官方 Telegram 用户名 @MagicatOfficial、@Magicattt 现在显示的是与机场无关的内容（前者为 2026-12-09 新建频道，后者为名称不同的广告频道），不可据此找官方；域名多且轮换；名称与 2023 年名单中的「魔法学院」以及「千速喵」「速喵」等含「喵」品牌相近，属不同品牌。",
+      "notes": "现有来源不支持把魔法喵记为「停运」：两条 issue 报告的是约一周的不可用，随后有恢复与补偿的用户报告。第三方频道 12 月 2 日的通报内容与 #410 相同，且未反映 11 月 30 日起的恢复，不计为独立来源。两条 issue 涉及约十名不同用户，但都在同一仓库内，证据级别按单一社区来源计。"
+    },
+    {
+      "name": "FastLink",
+      "aliases": ["FastLink", "Fastlink", "FAST-LINK", "快链"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/200",
+          "type": "github_issue",
+          "date": "2026-04-08",
+          "title": "[机场跑路/预警]：FAST-LINK （FASTLINK已经全线崩溃，有极大的跑路风险，请大家尽快弃坑，找客服退款已经没人回复消息）",
+          "says": "发帖人报告 2026-03-25 至 04-08 服务不可用、订阅链接失效、客服两天未回复，并转述站方曾通知 4 月 2 日至 9 日维护；139 条评论显示 4 月 9 日起改为须用官方客户端后部分用户恢复，5 月至 12 月反复出现「全部超时」与「已恢复」的报告，最近几条（12 月 3 日、4 日、8 日）称已恢复。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/413",
+          "type": "github_issue",
+          "date": "2026-12-03",
+          "title": "[机场跑路/风险反馈]：fastlink再次崩溃，windows客户端无法使用",
+          "says": "只有标题有内容、正文是未填写的模板，维护者把讨论引导回 #200。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/98",
+          "type": "github_issue",
+          "date": "2025-07-02",
+          "title": "[机场跑路/预警]：Fastlink跑路预警",
+          "says": "用户报告 2025 年 6 月起反复掉线、联系不上客服，评论断续延续到 2026 年 11 月，其间也有用户称仍在正常使用。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/102",
+          "type": "github_issue",
+          "date": "2025-07-16",
+          "title": "[机场跑路/预警] Fastlink充值流量无法到账",
+          "says": "用户报告已购套餐的月度流量未到账、客服无法解决并最终不再回复。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/8",
+          "type": "github_issue",
+          "date": "2023-12-27",
+          "title": "fastlink可能要跑路了",
+          "says": "2023 年底的预警帖，维护者 2024-01-24 撤回预警，2024-12-27 转述「机场相关方反馈部分地区污染，问题已解决」并关闭（标签为「问题已解决」），之后评论仍有不稳定报告。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/everett7623/airport-recommendations-2026/issues/12",
+          "type": "community",
+          "date": "2026-07-27",
+          "title": "[下架] fastlink目前已基本无法使用",
+          "says": "另一仓库的用户报告约自 2026 年 4 月起订阅链接停用、改用自有客户端后经常断线且人工客服无回应，该仓库维护者 2026-10-05 回复称近期应已恢复正常并关闭该帖。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangtuijian1.com/iplc/fastlink",
+          "type": "community",
+          "date": "2026-09-05",
+          "title": "Fastlink怎么样？跑路没有，但官网照收钱、节点已挂",
+          "says": "第三方评测站称其 2026-09-05 登录后台确认面板可打开、五档套餐在售且可下单，后台唯一公告是提示无法使用者下载最新版客户端，同时引用用户反馈称节点不可用、客服无回应，结论是未确认停运但不建议购买或续费（首发 2026-06-20）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/346",
+          "type": "community",
+          "date": "2024-06-02",
+          "title": "跑路机场难民收容所：Fastlink 疑似跑路（群友投稿）",
+          "says": "2024 年 6 月的群友投稿称官网上不去、订阅无法更新，属于更早的一次预警，此后该品牌仍在运营。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/airportbbq/24504",
+          "type": "community",
+          "date": "",
+          "title": "",
+          "says": "",
+          "quotes_official_notice": false,
+          "accessible": false
+        }
+      ],
+      "event_date": "2026-04",
+      "event_type": "运营异常",
+      "independent_source_count": 2,
+      "operator_response": "未找到 2026 年的公告原文。据 GitHub #200 发帖人转述，站方曾通知 2026-04-02 23:59 至 04-09 23:59 维护；多名用户称此后必须使用官方客户端；第三方评测站称后台唯一公告是让无法使用的用户下载最新版客户端。2024 年 12 月仓库维护者曾转述「机场相关方」称部分地区污染、问题已解决（其引用的 Telegram 链接本次无法打开）。",
+      "later_status": "没有停运公告，且有恢复报告：另一仓库维护者 2026-10-05 称已恢复；GitHub #200 中 2026-12-03、12-04、12-08 均有用户称恢复。同一时期也持续有不可用和客服无回应的报告，状态反复。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "高。多个站点使用 FastLink 名称：机场列表频道分别收录了 fastlink.ws/.so/.cc（频道 @vpnfastlink）、fastlink.me，以及「FastLink / JumpLink」（super.quicklinkapp.top，频道 @fastlinkplus）；GitHub 报告涉及的域名是 fastlink.pro、fastlink.cc、flcnweb08.cc、fastlink-aff02.com 等。@vpnfastlink 公开页只有 2025-04-19 的建频道记录和一条系统提示，无任何公告。记录时必须写明域名。",
+      "notes": "多个独立来源支持的是「2026 年 4 月起长期运营异常」，不支持「已停运」。该品牌自 2023 年底起多次被报告后又恢复（readme 中 2024 年名单记为「跑路预警」）。zhaotizi.help/fastlink 未打开。"
+    },
+    {
+      "name": "iNetS",
+      "aliases": ["iNetS", "inets", "iNetS加速"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/417",
+          "type": "github_issue",
+          "date": "2026-12-05",
+          "title": "[机场跑路/风险反馈]：iNetS",
+          "says": "用户报告 2026-12-05 中午起面板、节点和镜像站全部不可用，联系不上机场方，并称官方 TG 群已解散、其他网站也有多人反馈失联；仓库维护者 12 月 8 日评论「基本确认跑路」，标签为「已跑路」与「观察中」。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/inets_notice/34",
+          "type": "official_announcement",
+          "date": "2026-03-07",
+          "title": "iNetS公告板（@inets_notice）第 34 帖",
+          "says": "官方公告频道的最后一帖只有一句话，宣布群组自即日起解散；此后至 2026-12-12 没有新帖，也没有任何停运或故障说明。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/inets_notice/33",
+          "type": "official_announcement",
+          "date": "2026-02-15",
+          "title": "iNetS公告板（@inets_notice）第 33 帖",
+          "says": "官方称因近期形势变化，重新恢复禁止在 Telegram、QQ、微信等公开群组讨论本站的规定。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://52.mk/airports/inets-io",
+          "type": "community",
+          "date": "2026-12-11",
+          "title": "inets｜机场档案、风险等级与公开证据",
+          "says": "第三方档案站记录其 2026-12-06 对 inets.io 的探测结果为错误，并把状态标为「高风险观察」；所列证据均为 Telegram 链接，未引用 GitHub。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangtuijian1.com/pianyijichang/inets",
+          "type": "community",
+          "date": "2026-09-22",
+          "title": "iNetS机场怎么样？两个官网一个要开代理一个不能开，优惠码全失效",
+          "says": "第三方评测站称其 2026-09-22 登录后台时两个官网均可注册下单、面板公告在 6 月至 7 月有更新，判断当时仍在运营，并称讨论群已于 2026 年 3 月解散、此后通知只发在面板内。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jichang_list/4171",
+          "type": "community",
+          "date": "2025-04-27",
+          "title": "机场列表频道：#iNetS 条目",
+          "says": "第三方目录收录的官网为 inets.io 与 dash.inetslink.de，频道 @inets_notice，群组 @inets_chat。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://linux.do/t/topic/3330032",
+          "type": "community",
+          "date": "",
+          "title": "iNetS是不是跑路了",
+          "says": "",
+          "quotes_official_notice": false,
+          "accessible": false
+        }
+      ],
+      "event_date": "2026-12-05",
+      "event_type": "运营异常",
+      "independent_source_count": 1,
+      "operator_response": "未找到运营方对 12 月故障的任何说明。官方公告频道最后一帖是 2026-03-07 宣布群组解散；此前 2 月 15 日曾宣布禁止公开讨论。",
+      "later_status": "截至 2026-12-10（GitHub 最后一条评论）未见恢复报告。",
+      "evidence_level": "E4 单一社区报告",
+      "identity_risk": "官方域名为 inets.io 与 dash.inetslink.de；名称与 iNet、inet.mom（目录中属另一品牌 FastFox）等相近，需按域名区分。",
+      "notes": "事件发生距调研日仅 7 天，时间过短，不宜写成「长期失联」或「已停运」。issue 所说的「官方 TG 群已解散」对应的是 2026 年 3 月的官方公告，并非 12 月才发生。linux.do 上有标题相同主题的帖子但返回 403，内容未读，若能核对可作为第二个独立社区来源。inets.io 本次返回 403，但 Wayback 在 2026 年 1 月至 7 月对该域名的抓取同样全是 403，因此 403 本身不能说明站点状态。"
+    },
+    {
+      "name": "一元机场",
+      "aliases": ["一元机场", "1元机场", "YiYuanJiChang"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/270",
+          "type": "github_issue",
+          "date": "2026-06-21",
+          "title": "[机场跑路/预警] 一元机场",
+          "says": "用户报告 6 月 17 日起无法使用（填写的域名是 一元机场.com 的 punycode 形式）；60 条评论中交替出现「换到 一元机场.asia 并更新客户端后恢复」与「全红、群没了」两类报告，12 月 7 日和 10 日仍有用户称可用，12 月 8 日有用户称在 .asia 购买的年付套餐近两日无法使用，维护者多次提醒有很多假的一元机场、回复要带网址。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/390",
+          "type": "github_issue",
+          "date": "2026-11-17",
+          "title": "[机场跑路/风险反馈]：一元机场跑路！",
+          "says": "用户称订阅返回空白、电报群解散、官网仍可访问、无人处理问题，未写明网址；维护者把讨论引导到 #270。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/152",
+          "type": "github_issue",
+          "date": "2025-12-15",
+          "title": "[机场跑路/预警]1元机场 一个可用的节点都没有",
+          "says": "针对另一个域名（1元机场.com 的 punycode 形式）的报告：购买年付后没有可用节点、工单无人回复；维护者提醒先确认讨论的是否同一个一元机场。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/67",
+          "type": "github_issue",
+          "date": "2025-01-11",
+          "title": "[机场跑路/预警] 一元机场跑路预警(已解决，流量恢复)",
+          "says": "用户报告套餐月流量由 500G 变为 50G 且在群内被禁言，当日称流量恢复并关闭；之后评论中仍有流量被改和不可用的报告。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/yyjc_channel/196",
+          "type": "official_announcement",
+          "date": "2026-05-23",
+          "title": "一元机场 频道（@yyjc_channel）第 196 帖",
+          "says": "官方频道最后一帖要求用户立即到 一元机场.asia 下载安装最新版客户端；此后至 2026-12-12 没有新帖，也没有停运或故障说明。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/yyjc_channel/194",
+          "type": "official_announcement",
+          "date": "2025-09-27",
+          "title": "一元机场 频道（@yyjc_channel）第 194 帖",
+          "says": "官方称计划在 2025 年内把 Trojan 协议迁移到 VLESS，旧 Trojan 节点自 2025-12-31 起停用，要求用户更新客户端。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://haiwanai.com/paolu/yiyuanjichang-paolu-evidence-20261119/",
+          "type": "community",
+          "date": "2026-11-19",
+          "title": "一元机场跑路了吗？2026年11月节点全红、群组争议与证据核查",
+          "says": "第三方核查文称当日 .asia 等域名经 Cloudflare 正常解析、官方频道可读、群邀请链接仍能打开，因此把「群已解散」视为未证实，结论是「高危」而不是已确认停运，并列出一批同名非官方站点。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangtuijian1.com/pianyijichang/yiyuanjichang",
+          "type": "community",
+          "date": "2026-09-12",
+          "title": "一元机场怎么样？官网认准.asia，节点全红不是跑路",
+          "says": "第三方评测站称其 2026-09-03 登录后台核对，认定 一元机场.asia 为官方频道点名的官网，认为节点全红多因旧域名被墙和协议迁移，结论是未停运但工单响应慢、沟通少，并列出多个同名非官方站点（首发 2026-06-09）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        }
+      ],
+      "event_date": "2026-06",
+      "event_type": "运营异常",
+      "independent_source_count": 3,
+      "operator_response": "未找到针对 2026 年故障的公告。官方频道最后一帖（2026-05-23）是要求更新客户端；更早的 2025-09-27 公告了协议迁移与旧节点停用时间。",
+      "later_status": "没有停运公告。第三方在 2026-09-03 与 2026-11-19 核查时官网域名和官方频道仍在；截至 2026-12-10 仍有用户称可用，同时也有新的不可用报告。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "高。至少有以下不同站点使用同名或近名：一元机场.com（xn--4gq62f52gdss.com）、一元机场.asia、1元机场.com（xn--1-q07a56pdss.com）、yiyuan.co、一元机场.vip；机场列表频道另收录「sjakd一元机场」「新一元机场」（一元机场.run、一元.click）和「多宝一元」；第三方文章对 1元机场.com 属官方旧域还是仿冒站的说法自相矛盾；2023 年还有被称为盗版的「一元者也」。多数用户报告没有写明网址，无法确定指向哪一家。",
+      "notes": "多个独立来源支持的是「2026 年 6 月起反复出现运营异常」，不支持「已停运」。#390 所说的「电报群解散」被第三方核查文认为未证实。readme 的 2023 年名单曾把一元机场记为「摆烂王者」（引用的 Telegram 链接本次无法打开）。在未按域名拆分之前，不宜把这些报告合并成一条停运记录。"
+    },
+    {
+      "name": "极连云／果冻云",
+      "aliases": ["极连云", "果冻云", "JilianCloud", "jilianyun"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/386",
+          "type": "github_issue",
+          "date": "2026-11-12",
+          "title": "[机场跑路/风险反馈]：极连云/果冻云",
+          "says": "用户报告自 2026-08-13 至 11-12 服务完全不可用、一直超时、联系不上机场方（填写的网址为 vip.jilianclou.com 与 jiliancloud.org）；三条评论中一人称部分恢复但只能稳定使用不到半天，一人称 11 月 20 日购买后官方客户端节点全部超时，一人 12 月 10 日称已无法使用。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangtuijian1.com/pianyijichang/jilianyun",
+          "type": "community",
+          "date": "2026-09-30",
+          "title": "极连云机场怎么样？没跑路，官网登录入口实测，优惠码选错多花钱",
+          "says": "第三方评测站称 2026-09-30 官网可注册下单、五档套餐在售，后台置顶公告承认近期线路频繁被拔线、客服回复不及时，套餐说明写明不接受退款；该文认为 jiliancloud.org 只是价格与后台不符的介绍页，全文没有出现「果冻云」。",
+          "quotes_official_notice": true,
+          "accessible": true
+        }
+      ],
+      "event_date": "2026-08",
+      "event_type": "运营异常",
+      "independent_source_count": 1,
+      "operator_response": "据第三方评测站转述，后台置顶公告称近期管控严格、线路频繁被拔线、客服回复不及时，建议提交工单并尽量使用官方客户端；套餐说明写明不接受退款。未找到停运公告。",
+      "later_status": "没有停运公告。2026-09-30 第三方核查时官网仍在售；2026-11 至 12 月 GitHub 上有新的不可用报告。",
+      "evidence_level": "E4 单一社区报告",
+      "identity_risk": "「果冻云」这个别名只出现在 GitHub 发帖人的标题里，其他来源中没有找到对应，两者是否同一品牌无法确认；域名数量多（jilianat.homes、jilianat.my 下多个子域，jlyvipaff.com，vip.jilianclou.com），第三方称 jiliancloud.org 不是下单用的官网；名称与「极速云」「极速大师」等相近。",
+      "notes": "不可用的报告只有 GitHub 一处（1 条 issue 加 3 条评论），另一个来源在 9 月底的核查结论与「停运」相反。现有证据不支持把它记为停运。github.com/shanyue2k/jichang-paolu 的月度名单在搜索结果中显示收录了该 issue 的内容，未打开核对。"
+    },
+    {
+      "name": "快连VPN (LetsVPN) 地区业务调整",
+      "aliases": ["快连", "快连VPN", "LetsVPN"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://letsvpn.world/blog/c130bd",
+          "type": "official_announcement",
+          "date": "2026-04-28",
+          "title": "致快连（LetsVPN）用户",
+          "says": "官方博客称在约 20 天的尝试后确认无法解决连接问题，决定终止面向中国大陆用户的业务运营，已关闭大陆地区全部支付渠道，所有退款统一从 4 月 8 日起算，并在开发自动退款系统。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20260428022627/https://letsvpn.world/blog/c130bd",
+          "type": "archive",
+          "date": "2026-04-28",
+          "title": "LetsVPN - Blog | 致快连（LetsVPN）用户（Wayback 快照）",
+          "says": "2026-04-28 02:26 UTC 的存档快照标题与官方公告一致，正文包含大陆、退款与 4 月 8 日等内容。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://letsvpn.world/blog/dba00f",
+          "type": "official_announcement",
+          "date": "2026-05-01",
+          "title": "关于账户时长冻结、自助退款及后续计费安排的说明",
+          "says": "官方说明用户可冻结账户时长、自助退款入口和进度查询方式，计划 5 月 8 日恢复正常计费，并称变更主要影响中国大陆用户，但因无法判断用户所在地而对全球用户统一从 4 月 8 日起免费处理。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://letsvpn.world/blog/f20bkd",
+          "type": "official_announcement",
+          "date": "2026-05-08",
+          "title": "快连恢复正常运营",
+          "says": "官方称自多伦多时间 5 月 8 日 24:00 起对全球用户恢复标准计费规则，同时声明无法保证中国大陆的服务状态、请用户自行决定，退款继续办理。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://letsvpn.world/blog/h20kxb",
+          "type": "official_announcement",
+          "date": "2026-05-15",
+          "title": "这次没有做好（CEO 的一封道歉信）",
+          "says": "以 CEO 名义发布的信称公司已无法在中国大陆提供 VPN 服务，建议大陆用户尽快办理退款，退款会继续处理，并表示将更换原有的宣传口号。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://chinadigitaltimes.net/chinese/726869.html",
+          "type": "news",
+          "date": "2026-04-28",
+          "title": "4月28日,曾以“永远都能连上”为宣传标语的VPN服务商快连VPN(LetsVPN)在其官方博客发布公告,宣布终止面向中国区的全部业务运营。公告称:",
+          "says": "媒体转述官方博客公告并给出原文链接。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/544",
+          "type": "community",
+          "date": "2026-04-28",
+          "title": "跑路机场难民收容所（第 544 帖）",
+          "says": "第三方频道当天称快连「倒闭了」，这一说法比官方公告的范围（终止中国大陆业务）更宽。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2026-04-28",
+      "event_type": "特定地区业务终止",
+      "independent_source_count": 1,
+      "operator_response": "官方 4 月 28 日公告终止中国大陆业务、关闭大陆支付渠道、退款自 4 月 8 日起算；5 月 1 日说明时长冻结与自助退款；5 月 8 日宣布全球恢复标准计费但不保证大陆可用；5 月 15 日以 CEO 名义致歉并重申不再在中国大陆提供服务、建议大陆用户退款。",
+      "later_status": "品牌未停运：2026-05-08 官方发布「恢复正常运营」（指全球恢复标准计费），但同时声明不保证中国大陆的服务状态；5 月 15 日的信维持「不再在中国大陆提供服务」的口径。官方博客列表第一页最新一篇为 2026-05-27，之后是否有新公告未逐页核查。",
+      "evidence_level": "E1 官方公告原文可访问",
+      "identity_risk": "事件范围是「中国大陆业务终止」，不是品牌整体停运；部分第三方写作「倒闭」或记入「跑路」名单，与官方公告不符。官方域名为 letsvpn.world；本次未核查仿冒下载站。",
+      "notes": "limbopro 仓库中没有快连/LetsVPN 的命中。官方原文没有使用「地区业务调整」这一说法，原文措辞是终止面向中国大陆的业务运营。多家媒体的报道都是转述同一份公告，只计 1 个信息源头。退款是否实际到账没有来源可核对。"
+    },
+    {
+      "name": "NiceCloud 耐思云",
+      "aliases": ["耐思云", "NiceCloud", "Nice Cloud", "Nicepro"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/137",
+          "type": "github_issue",
+          "date": "2025-11-07",
+          "title": "[机场跑路/预警]耐思云节点全崩，官网也打不开了",
+          "says": "用户报告 2025-11-06 起节点全部不可用、官网（a04.nyc03.cc、nicecloud.io、nicepro.cc）打不开、联系不上机场方；17 条评论到 2026 年 1 月仍称不可用，2026 年 5 月有账号留言称「奈思云 naisii.com 才是正版」并被其他用户反驳。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/136",
+          "type": "github_issue",
+          "date": "2025-11-07",
+          "title": "[机场跑路/预警]耐思云节点全崩，官网也打不开了",
+          "says": "同一用户几分钟前提交的重复帖，正文未填写完整，随即关闭。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/nicecloud-vpn-paolu/",
+          "type": "community",
+          "date": "2025-11-18",
+          "title": "耐思云机场跑路了！Nice Cloud 耐思云机场节点不能用了！",
+          "says": "博客称 2025 年 11 月初起节点不可用、所列十余个官网域名均无法访问、未见运营方公告，并提到另一个使用 NiceCloud 名称的机场发表声明称与耐思云无关（声明仅以图片形式出现）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/497",
+          "type": "community",
+          "date": "2025-11-07",
+          "title": "跑路机场难民收容所（第 497 帖）",
+          "says": "第三方频道称耐思云（Nicepro.cc）与苏打云节点全红、官网打不开；发帖时间与 GitHub #136/#137 只差几分钟且措辞相近，可能出自同一线索。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://baobaoap.com/airport-paolu.html",
+          "type": "community",
+          "date": "2025-11-07",
+          "title": "机场跑路记录（2022–2026）",
+          "says": "名单在 2025-11-07 记有「耐思云/Nicepro」，另在 2023-08-03 单独记有一条「NiceCloud」（群解散、流量显示负值），两条是否同一品牌页面未说明。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把耐思云记为 2025 年 11 月初「失联停服」，称没有公告和退款说明（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20251014191059/https://nicecloud.io/",
+          "type": "archive",
+          "date": "2025-10-14",
+          "title": "耐思云（Wayback 快照）",
+          "says": "2025-10-14 的存档快照显示 nicecloud.io 当时仍是标题为「耐思云」的页面，这是 CDX 中该域名最后一次抓取。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-11-06",
+      "event_type": "长期失联",
+      "independent_source_count": 1,
+      "operator_response": "",
+      "later_status": "未见恢复；GitHub 评论到 2026-01-05 仍称不可用。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "高。至少存在三组同名或近名对象：本次事件的耐思云（nicecloud.io、nicepro.cc、nyc03.cc 等域名）；gfwoff 提到的另一个自称与耐思云无关的 NiceCloud；GitHub 评论中自称「正版奈思云」的 naisii.com。另有名单在 2023-08-03 记过一条「NiceCloud」。仓库里还有名称相近的「奈云」（#179、#278、#356），是不同品牌。记录时必须写明域名。",
+      "notes": "独立于仓库的来源只有 gfwoff 一篇（作者自述观察）；jcplnanmin 的帖子疑与 issue 同源，不另计。baobaoap 页面自述数据来自 jcplnanmin。"
+    },
+    {
+      "name": "SAC Cloud",
+      "aliases": ["SAC Cloud", "SAC云", "SAC-Cloud", "sacyun"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/133",
+          "type": "github_issue",
+          "date": "2025-11-01",
+          "title": "[机场跑路/预警]SAC CLOUD",
+          "says": "用户报告 2025-10-30 起所有节点不可用、各备用网址失联（填写的网址为 sachk.189.cam），自有 App 在 10 月 31 日仍可用、11 月 1 日起不可用；4 条评论称官网无法登录。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/sac-cloud-paolu/",
+          "type": "community",
+          "date": "2025-11-02",
+          "title": "SAC云机场跑路了！SAC Cloud 为什么用不了了？",
+          "says": "博主称约 10 月 20 日起订阅节点失效，随后发现官网（hn.189.lol、sacyun.top、sachk.189.cam）无法访问、sacyun.co 域名过期、Telegram 群和频道只剩广告，11 月 5 日更新称全部官网不可访问；文中没有运营方公告。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/491",
+          "type": "community",
+          "date": "2025-11-02",
+          "title": "跑路机场难民收容所（第 491 帖）",
+          "says": "第三方频道称该机场 2020 年开业，「实测」已无法使用，群组被广告占据，首页不可访问。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把 SAC Cloud 记为 2025 年 10 月下旬至 11 月初「失联停服」（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-10",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "",
+      "later_status": "未见恢复报告。目录中的 Telegram 用户名 @sacyun 公开预览页现无任何可见帖子（2026-12-12）。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "「SAC」是常见缩写：机场列表频道里另有「SSR主力机场」（sac.yyenh.cn）和「FIB SAC」等无关条目。应按域名（189.cam、189.lol、sacyun.top、sacyun.co）识别。",
+      "notes": "各来源起始日期不一：gfwoff 正文写约 10 月 20 日、其名单写 10 月 23 日，GitHub 写 10 月 30 日，因此只记到月份。开业年份也有 2019 与 2020 两种说法。"
+    },
+    {
+      "name": "倾城极速 QCJS",
+      "aliases": ["倾城极速", "QCJS", "qcjs"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/124",
+          "type": "github_issue",
+          "date": "2025-09-17",
+          "title": "[机场跑路/预警] 倾城极速",
+          "says": "用户称 7 月站方说遭受攻击后节点全部失效，等到 9 月仍未恢复，工单无人回复，TG 频道最后一条更新停在 8 月 4 日，付款接口和兑换码功能也已失效（网址 qcjs.ovh）；仅 1 条评论（2026 年 9 月）询问是否还能用。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/qcjs_channel/1418",
+          "type": "official_announcement",
+          "date": "2025-08-03",
+          "title": "倾城极速 Channel 2025（@qcjs_channel）第 1418 帖",
+          "says": "官方频道最后一帖称节点陆续恢复中，要求务必使用 meta 核客户端，暂不受理其他客户端的工单；此后至 2026-12-12 没有任何新帖（发帖 2025-08-03 16:47 UTC，即北京时间 8 月 4 日 00:47）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/qcjs_channel/1417",
+          "type": "official_announcement",
+          "date": "2025-07-18",
+          "title": "倾城极速 Channel 2025（@qcjs_channel）第 1417 帖",
+          "says": "官方称为应对「特殊时期」将向所有用户提供应急专线，成本超过原方案两倍但短期内不涨价，并称日本、台湾已部署完成。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/jichang-paolu-lists/",
+          "type": "community",
+          "date": "2025-08-04",
+          "title": "机场跑路名单（持续更新）",
+          "says": "第三方名单把倾城极速记在 2025.08.04，未附理由或来源。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把倾城极速记为 2025 年 7 月底至 8 月初「确认停止运营」，称没有停运公告、频道在 8 月 3 日之后沉默（未打开其详情页）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20250909180040/https://qcjs.ovh/",
+          "type": "archive",
+          "date": "2025-09-09",
+          "title": "倾城极速（Wayback 快照）",
+          "says": "2025-09-09 的存档快照显示 qcjs.ovh 当时仍返回标题为「倾城极速」的页面，这是 CDX 中最后一次抓取。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-08",
+      "event_type": "长期失联",
+      "independent_source_count": 1,
+      "operator_response": "没有停运公告。官方频道 2025-07-12 称「特殊时期」强制启用每人专属订阅域名，7 月 18 日称提供应急专线，8 月 3 日称节点陆续恢复中，此后不再更新。GitHub 用户所说的「7 月称遭受攻击」在本次读到的最后几帖中没有对应文字。",
+      "later_status": "未见恢复；官方频道自 2025-08-03 起无更新（2026-12-12 查看）。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "官方频道为 @qcjs_channel；搜索结果中另有 @qcjs1（标题为「倾城极速官方频道」），其公开页无可见内容，官方性未确认。",
+      "notes": "用户侧的不可用报告只有 GitHub 一条 issue；独立之处在于官方频道沉默可直接核对，以及两个第三方名单的收录。搜索结果中另有 clashx.pro/qcjs-review 与 aijichang.com/8779 两篇评测提到 2025 年 8 月的不可用，未打开。"
+    },
+    {
+      "name": "AiFun 爱翻",
+      "aliases": ["AiFun", "AIFUN", "爱翻", "爱翻机场", "AIFUN Cloud"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/104",
+          "type": "github_issue",
+          "date": "2025-07-18",
+          "title": "[机场跑路/预警]AIFUN机场全红",
+          "says": "用户报告约 2025-07-15 起节点全红、工单无人回复（dash.afun.la）；评论中有用户转述官方电报频道的公告是先停止服务、后续双倍赔偿，2026 年 8 月有用户称原网站已改名为「速影Syin」且旧账号无法登录，维护者称自 2025 年 8 月起已停了很久。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/103",
+          "type": "github_issue",
+          "date": "2025-07-17",
+          "title": "[机场跑路/预警]AIFUN",
+          "says": "用户报告 7 月 16 日晚起官网（afun.la）无法打开、客户面板加载缓慢，提交后随即关闭。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/aifan-vpn-paolu/",
+          "type": "community",
+          "date": "2025-07-17",
+          "title": "爱翻机场节点不可用，是跑路了？",
+          "says": "博客在 2025.07.17 的更新中称该机场发布了暂停服务的通知，节点不可用、官网仍可打开但新用户无法选购套餐、恢复时间未知；同文还记录了 2025-03-20 一次持续半天后恢复的全节点故障（文章首发 2025-03-20）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/aifun/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "AiFun（爱翻）停运始末：宣布暂停服务后一直未恢复",
+          "says": "第三方记录页称官方频道在 2025-07-17 凌晨发出一句话公告，表示服务暂时停止、整顿完成后双倍补偿，此后没有恢复、补偿或迁移，并称原官网与面板地址已由他人持有；该页未给出外部链接。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/s/aifun_cloud",
+          "type": "official_announcement",
+          "date": "",
+          "title": "",
+          "says": "",
+          "quotes_official_notice": false,
+          "accessible": false
+        },
+        {
+          "url": "https://web.archive.org/web/20260817231213/https://afun.la/",
+          "type": "archive",
+          "date": "2026-08-17",
+          "title": "速影-专为 AI 与流媒体打造的全球加速网络（Wayback 快照）",
+          "says": "2026-08-17 的存档快照显示 afun.la 已是名为「速影Syin」的另一个品牌页面，而 2025-05-14 的快照标题还是「AIFUN」。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-07-16",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "据 gfwoff、jichangk 与 GitHub 用户转述：2025-07-17 前后官方电报频道发布暂停服务的通知，称整顿完成后双倍补偿，未给出恢复时间。通知原文本次无法访问（gfwoff 给出的官方频道 @aifun_cloud 公开页无可见帖子，Wayback 也没有该频道帖子页的存档）。",
+      "later_status": "未见恢复或补偿的报告。域名 afun.la 在 2026 年 8 月的存档中显示为「速影Syin」；GitHub 用户称旧账号无法在该站登录，新站与原运营方的关系没有来源可证。",
+      "evidence_level": "E2 他人转述的官方公告",
+      "identity_risk": "原域名 afun.la 现在承载另一个品牌（速影Syin），不能把该站当作 AiFun 的延续；机场列表频道另收录了 aifun.ink（标注为「玲音VPN」，2026-04-30），属不同条目。记录时应写明事件对应的是 2025 年的 afun.la / dash.afun.la。",
+      "notes": "运营方公告的内容是「暂停服务」而不是「停运」，停运是此后长期未恢复形成的结果，因此事件类型记为长期失联、证据级别按转述的官方公告计。GitHub 评论里关于该机场与同行纠纷的说法未采信、未记录。"
+    },
+    {
+      "name": "快帆云",
+      "aliases": ["快帆云", "kfyun", "kfcloud"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/81",
+          "type": "github_issue",
+          "date": "2025-02-26",
+          "title": "[快帆云预警]",
+          "says": "发帖人称官网（kfyun.uk）无法打开、服务无法使用；46 条评论中数十名用户称 2025-02-26 起节点和官网全部不可用、发邮件无回复，个别用户称通过支付平台投诉拿到退款，仓库标签为「已跑路」。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://lemontalking.info/archives/2754",
+          "type": "community",
+          "date": "2025-03-07",
+          "title": "快帆云机场kfyun不能用了？快帆云机场跑路了？快帆云官网无法打开?推荐替代",
+          "says": "一篇为其他加速器做推广的文章称据电报用户反馈，2025-02-26 节点全部不可用、客服联系不上、kfyun.uk 等三个官网打不开，没有运营方声明。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://baobaoap.com/airport-paolu.html",
+          "type": "community",
+          "date": "2025-04-27",
+          "title": "机场跑路记录（2022–2026）",
+          "says": "名单把快帆云记在 2025-04-27，备注为直接停止服务、未说明原因；日期与其他来源的 2 月 26 日不一致。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把快帆云记为 2025 年 2 月 26 日下午起「失联停服」，称没有公告、退款或运营方回应（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20250922180253/https://kfyun.uk/",
+          "type": "archive",
+          "date": "2025-09-22",
+          "title": "快帆云 - 高性价比机场、免费看奈飞、迪士尼（Wayback 快照）",
+          "says": "2025-09-22 的存档快照里 kfyun.uk 仍返回与 2025-02-22 快照大小相同的入口导航页，说明引导页当时还在，但不能说明服务可用。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-02-26",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "",
+      "later_status": "未见恢复报告；GitHub 评论到 2025 年 5 月仍称不可用。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "名称与仓库里的千帆云、蓝帆云、扬帆云以及更早名单中的速帆云相近，属不同品牌；另有名称相同的「快帆」加速器类产品，需要区分（这一点没有专门核查来源）。应按域名 kfyun.uk、kfcloud.store、kfcloud.buzz 识别。",
+      "notes": "issue 正文和 readme 表格把日期写成 02.26.2024，结合 issue 创建时间与评论，应为 2025-02-26 的笔误。两个仓库外来源质量有限：一篇是推广文，另一份名单日期不一致。"
+    },
+    {
+      "name": "FCCloud",
+      "aliases": ["FCCloud", "FCC", "Fccloud"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/76",
+          "type": "github_issue",
+          "date": "2025-02-09",
+          "title": "Fccloud疑似跑路了",
+          "says": "用户称春节后只有约三分之一节点可用，2 月 9 日晚全部不可用，工单一天未回（官网 www.fccloud3.com）；评论称 2 月底地址改过一次后已彻底无法进入。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/77",
+          "type": "github_issue",
+          "date": "2025-02-10",
+          "title": "SFCloud和FCCloud疑似跑路",
+          "says": "用户称两家工单不回、无法连接，并猜测两家实为一家；7 条评论称节点全部不可用，仓库标签为「已跑路」。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://www.cuanmu.com/blog/efcloud-outage-migration-2025-01-25/",
+          "type": "community",
+          "date": "2025-01-30",
+          "title": "【机场跑路】EFCloud、SFCloud与FCCloud跑路，用户迁移新机场",
+          "says": "博客把 EFCloud、SFCloud、FCCloud 合并记录，称 2025-01-25 起三者官网无法访问、订阅失效，并贴出一份落款为运营者「朋友」的通知截图，内容是运营者失联、用户可迁移到 XSUS。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://baobaoap.com/airport-paolu.html",
+          "type": "community",
+          "date": "2025-02-11",
+          "title": "机场跑路记录（2022–2026）",
+          "says": "名单把「SFCloud/FCCloud」记在 2025-02-11，备注为网站打不开、节点全部不可用、工单无人回复。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/s/fccloud",
+          "type": "official_announcement",
+          "date": "2024-10-01",
+          "title": "FCCloud（@fccloud）频道",
+          "says": "目录收录的官方频道最后一条可见帖子是 2024-10-01 的节日问候，没有任何停运或迁移公告；该帖与 EFCloud 频道同一天的同文帖子只相差 2 秒。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把 FCCloud 记为 2025 年 2 月「确认停止运营」，称没有公告、3 月 20 日前面板已无法访问（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-02",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "没有找到 FCCloud 自己的公告。流传的迁移通知是以 EFCloud 运营者「朋友」名义发出的（见 EFCloud 记录），是否同样适用于 FCCloud 用户，只有 cuanmu 一文这样记录。",
+      "later_status": "未见恢复报告。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "高。FCCloud、SFCloud、EFCloud 在多处被并称为同一运营方，这是社区说法，没有运营方自述可证（两个官方频道在同一时刻发同文帖子只是旁证）；仓库里还有名称相近的 FSCloud（#57、#129）与 spcloud（#75），属不同条目；2024-07 的 #27「FC 疑似跑路」正文为空，所指不明。",
+      "notes": "日期有两种口径：GitHub 与 baobaoap 为 2025 年 2 月 9 日至 11 日，cuanmu 把三家合并记在 1 月 25 日，readme 记为 02.09.2025。Wayback CDX 显示 www.fccloud3.com 在 2025-02-26 的一次抓取返回 504（只看了抓取记录，未读快照内容）。"
+    },
+    {
+      "name": "ACA 学园都市机场",
+      "aliases": ["ACA", "学园都市机场", "Academy City Airport", "Academic City Airport"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/68",
+          "type": "github_issue",
+          "date": "2025-01-14",
+          "title": "[机场跑路/预警]ACA已跑路",
+          "says": "用户报告自 2025-01-12 起不可用（网址 acaisbest.com），正文几乎只有名称、网址和日期；2 条评论为用户感叹，仓库标签为「已跑路」。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/aca-academic-city-airport-paolu/",
+          "type": "community",
+          "date": "2025-01-14",
+          "title": "ACA （Academic City Airport）机场跑路了？",
+          "says": "博主称当日观察到大部分节点失效，多个官网（acaisbest.com、aca.best、aca.dog）无法访问或证书过期，仍有少数节点可用，并称没有看到任何官方通知。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/432",
+          "type": "community",
+          "date": "2025-01-13",
+          "title": "跑路机场难民收容所（第 432 帖）",
+          "says": "第三方频道在 GitHub issue 出现的前一天称 aca 与 MisakaF emby 疑似已停止服务。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/ACA_Channel/157",
+          "type": "official_announcement",
+          "date": "2024-12-20",
+          "title": "Academy City Airport（@ACA_Channel）第 157 帖",
+          "says": "官方频道最后一条可见帖子是 2024-12-20 关于教育邮箱套餐的通知，此后没有新帖，也没有停运公告（2026-12-12 查看）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把 ACA 记为 2025 年 1 月中旬「确认停止运营」，称没有公告、频道在 2024-12-20 后停止发帖（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20241216014615/https://www.acaisbest.com/",
+          "type": "archive",
+          "date": "2024-12-16",
+          "title": "Academy City Airport（Wayback 快照）",
+          "says": "2024-12-16 的存档快照显示 acaisbest.com 当时仍是标题为「Academy City Airport」的页面，这是 CDX 中最后一次抓取。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-01",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "",
+      "later_status": "未见恢复报告；官方频道自 2024-12-20 起无更新。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "「ACA」是常见缩写，应以中文名「学园都市机场」、频道 @ACA_Channel 和域名 acaisbest.com、aca.best、aca.dog 识别；英文名有 Academy 与 Academic 两种写法；关联服务 MisakaF Emby 是同一时间被一并报告的。",
+      "notes": "三个来源的日期集中在 2025-01-12 至 01-14。gfwoff 当天还观察到少数节点可用，之后没有更新。"
+    },
+    {
+      "name": "EFCloud",
+      "aliases": ["EFCloud", "EFC", "EF Cloud", "efcloud"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/70",
+          "type": "github_issue",
+          "date": "2025-01-20",
+          "title": "efcloud 老板消失 用户迁移新机场",
+          "says": "发帖人称原运营者已失联、用户正在迁移到新机场（网址 efc.homes）；77 条评论称迁移目标是 XSUS，且迁移后时长被大幅缩短（例如一年或两年只折成一至三个月），2025 年 9 月有用户称迁移时间已过。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/74",
+          "type": "github_issue",
+          "date": "2025-02-05",
+          "title": "[机场跑路/预警]：efcloud 机场",
+          "says": "用户称所有节点连续十多天超时；评论称订阅可以转到 XSUS，但折算后的时长很短。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/efcloud-paolu/",
+          "type": "community",
+          "date": "2025-02-10",
+          "title": "EFCloud 机场跑路了？EFCloud 节点失效是怎么了？",
+          "says": "博客转载一份落款为运营者「朋友」的通知，内容是运营者无法联系、服务器到期后服务将停止、有效套餐用户可免费迁移到 XSUS、若 EFCloud 恢复可回归；文章把通知日期写作 2025-01-09，与其他来源不一致。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://www.cuanmu.com/blog/efcloud-outage-migration-2025-01-25/",
+          "type": "community",
+          "date": "2025-01-30",
+          "title": "【机场跑路】EFCloud、SFCloud与FCCloud跑路，用户迁移新机场",
+          "says": "博客贴出同一份通知的截图和全文，称 2025-01-25 起官网无法访问、订阅失效，并称迁移后只按原订阅价值的一部分折算（该比例不在通知原文内）。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/434",
+          "type": "community",
+          "date": "2025-01-20",
+          "title": "跑路机场难民收容所（第 434 帖）",
+          "says": "第三方频道称运营者失联、由所谓「朋友」接手并迁移套餐；发帖时间在 GitHub #70 之后约 1 小时且措辞相近，可能出自同一线索。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/efcloud/1046",
+          "type": "official_announcement",
+          "date": "2025-01-07",
+          "title": "EFCloud（@efcloud）频道第 1046 帖",
+          "says": "官方频道最后一帖只有一个群邀请链接，此后没有新帖；频道内没有停运或迁移公告（2026-12-12 查看）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2025-01",
+      "event_type": "品牌迁移",
+      "independent_source_count": 1,
+      "operator_response": "原运营方本人没有公开说明。流传的通知以运营者「朋友」的名义发出：称运营者失联、服务器陆续到期，有效套餐用户可免费迁移到 XSUS，到期或无套餐用户续费有折扣，待提现佣金会处理，若 EFCloud 恢复可回归。通知最初发布在哪个渠道，两篇转载都没有说明。",
+      "later_status": "用户被引导迁移到 XSUS；GitHub 评论称迁移窗口已结束（2025 年 9 月）。XSUS 自身在 2025 至 2026 年也有异常报告（仓库 #116、#198），cuanmu 称其 2025 年 5 月发过停运预警后又恢复。efcloud.cc 在 2026 年 5 月的 Wayback 快照是只有一行跳转文字的占位页。",
+      "evidence_level": "E2 他人转述的官方公告",
+      "identity_risk": "与 FCCloud、SFCloud 被社区并称为同一运营方（未证实）；通知的署名人不是运营者本人；迁移目标 XSUS 是另一个品牌。域名有 efcloud.cc、efcloud3.cc、efc.homes、efcloud.bio 等多个。",
+      "notes": "日期口径不一：gfwoff 写 1 月 9 日，GitHub 与 readme 为 1 月 20 日至 21 日，cuanmu 与 baobaoap 为 1 月 25 日，因此只记到月份。两篇博客转载的是同一份通知，只计 1 个信息源头。readme 的 2025 年名单把它记为「机场转让/用户套餐时长减半」。"
+    },
+    {
+      "name": "DuangCloud",
+      "aliases": ["DuangCloud", "DC", "Duang"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/44",
+          "type": "github_issue",
+          "date": "2024-09-01",
+          "title": "DuangCloud跑路，官网进不去，节点全红，TG群里两个李鬼机器人",
+          "says": "发帖称官网进不去、节点全红、TG 群里只剩两个冒充的机器人；29 条评论记录了 2024-10-16 起官网与服务恢复、有用户称提工单后获补一个月，11 月下旬再次全部不可用且工单无人回复，12 月 14 日有用户称官网也打不开。",
+          "quotes_official_notice": true,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/duangcloud-paolu/",
+          "type": "community",
+          "date": "2024-12-14",
+          "title": "DuangCloud 机场跑路了？",
+          "says": "博客称 2024 年 9 月出现大面积断连、10 月一度恢复、之后再次大面积不可用且官网（duangweb.com）无法访问，发文时官方频道没有更新，并提到一个自称由原团队运营的新机场 LMout 的说法无法核实。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/duangcloud_channel/416",
+          "type": "official_announcement",
+          "date": "2024-08-09",
+          "title": "DuangCloud Channel（@duangcloud_channel）第 416 帖",
+          "says": "官方频道最后一条运营方帖子是 2024-08-09 关于订阅域名被污染已更新的通知，之后只有一条 2026-04-25 的 Telegram 系统提示（频道所有者已 18 个月未活跃），没有停运公告。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把 DuangCloud 记为 2024 年 11 月下旬「失联停服」，并注明 9 月初曾有一次中断（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20250321092713/https://duangweb.com/",
+          "type": "archive",
+          "date": "2025-03-21",
+          "title": "DuangCloud 引导页（Wayback 快照）",
+          "says": "2025-03-21 的存档快照里 duangweb.com 仍返回标题为「DuangCloud 引导页」的跳转页，说明引导页当时还在，但不能说明服务可用。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2024-11",
+      "event_type": "长期失联",
+      "independent_source_count": 1,
+      "operator_response": "没有找到停运公告。GitHub 评论提到 2024 年 10 月恢复期间官网曾有「提工单补时长」并称会负责的公告，后来有用户称该公告已消失；公告原文本次未能找到。",
+      "later_status": "2024-09-01 首次中断，10 月 16 日前后恢复，11 月下旬再次全部不可用，12 月 14 日起有用户称官网无法打开；此后未见恢复报告。gfwoff 提到的 LMout 与原团队的关系没有来源可证。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "发帖人称群内出现冒充的机器人；评论中有用户怀疑 .net 域名的站点是钓鱼站、.com 才是原站；官方频道有 @duangcloud_channel（gfwoff 所列）与目录收录的 @duang_cloud 两个用户名，后者公开页无可见内容；自称原团队的 LMout 属另一品牌。",
+      "notes": "这是「中断、恢复、再次中断」的两段式事件，各名单分别记作 2024-09-01（readme、baobaoap）、2024 年 11 月下旬（jichangk）和 2024-12-14（gfwoff 名单）；本文件的 event_date 取第二次中断开始的月份。评论中关于运营者个人遭遇的传言没有来源支持，未记录。"
+    },
+    {
+      "name": "BoomCloud",
+      "aliases": ["BoomCloud", "boomcloud"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/13",
+          "type": "github_issue",
+          "date": "2024-05-09",
+          "title": "boomcloud跑路",
+          "says": "用户称老账号无法用官方 Windows 客户端登录、官网删掉了获取配置的按钮；评论称新账号付款后订单未过审即被取消、工单无人回复，2024-06-05 有用户称节点已全部不可用。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/boomcloud-paolu/",
+          "type": "community",
+          "date": "2024-05-11",
+          "title": "BoomCloud 机场跑路了？",
+          "says": "博客称用户反馈订阅信息被删除，官网（boomssz.com）当日仍能打开但多个页面出错、没有可用订阅；其后一条未注明日期的更新称官网与子站 V2Club 均已无法访问；文中没有运营方公告。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://baobaoap.com/airport-paolu.html",
+          "type": "community",
+          "date": "2024-05-10",
+          "title": "机场跑路记录（2022–2026）",
+          "says": "名单在 2024-05-10 记有 BoomCloud（老账号无法登录、官网删除配置入口），并在 2024-06-06 另记 V2club 为其子站；描述与 GitHub issue 基本相同。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把 BoomCloud 记为 2024 年 5 月上旬起「确认停止运营」，称没有公告、6 月初有全部节点失效的报告（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2024-05",
+      "event_type": "长期失联",
+      "independent_source_count": 1,
+      "operator_response": "",
+      "later_status": "未见恢复报告。readme 的 2024 年名单把 BoomCloud 记为「跑路预警」（05.09.2024），把子站「v2Club/蓝岸」记为「跑路」（06.09.2024，对应仓库 #18、#20，本次只看了标题）。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "子站 V2Club/蓝岸 在仓库里有单独的 issue，容易与主站混记；gfwoff 提醒可能有人冒用其他已停运品牌的名称招揽用户；名称含「Boom」的服务不止一家，应以域名 boomssz.com 识别。",
+      "notes": "独立于仓库的来源只有 gfwoff 一篇（作者自述观察加用户反馈）；baobaoap 的条目与 issue 内容相同，不另计。Wayback CDX 显示 boomssz.com 在 2025-02-24 的抓取返回 522（只看了抓取记录）。"
+    },
+    {
+      "name": "萌喵加速 Nirvana",
+      "aliases": ["萌喵加速", "萌喵", "Nirvana", "MeoMiao"],
+      "found": true,
+      "sources": [
+        {
+          "url": "https://github.com/limbopro/Paolujichang/issues/14",
+          "type": "github_issue",
+          "date": "2024-05-12",
+          "title": "萌喵加速好像跑路了",
+          "says": "发帖只有一句话；3 条评论称用户中心一直返回 500、认为已停止服务，有用户称买了两年套餐。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://gfwoff.org/meomiao-vpn-paolu/",
+          "type": "community",
+          "date": "2024-05-13",
+          "title": "萌喵加速机场跑路了？",
+          "says": "博主称 2024-05-13 官网（portal.meomiao.xyz）可以打开但用户面板进不去、节点仍可用，当时判断风险不高；其后一条未注明日期的更新称官网和节点都已不可用；文中没有运营方公告。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://t.me/jcplnanmin/332",
+          "type": "community",
+          "date": "2024-05-13",
+          "title": "跑路机场难民收容所（第 332 帖）",
+          "says": "用户投稿称当天发现流量被异常消耗、客服不回复、群组已设为私密数月、用户中心一直登录不上。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://jichangk.blog/closures/",
+          "type": "community",
+          "date": "2026-10-28",
+          "title": "跑路机场名单：2024—2026 已核实停运事件与避坑方法",
+          "says": "总览页把萌喵加速记为 2024 年 5 月中下旬「确认停止运营」，称没有公告、到 2024 年 10 月面板已无法访问（未打开其详情页）。",
+          "quotes_official_notice": false,
+          "accessible": true
+        },
+        {
+          "url": "https://web.archive.org/web/20260714184748/https://portal.meomiao.xyz/",
+          "type": "archive",
+          "date": "2026-07-14",
+          "title": "meomiao.xyz（Wayback 快照）",
+          "says": "2026-07-14 的存档快照里 portal.meomiao.xyz 只返回一个仅含域名文字的占位页。",
+          "quotes_official_notice": false,
+          "accessible": true
+        }
+      ],
+      "event_date": "2024-05",
+      "event_type": "长期失联",
+      "independent_source_count": 2,
+      "operator_response": "",
+      "later_status": "未见恢复报告。readme 的 2024 年名单记为「萌喵 | 跑路 | 05.13.2024」。",
+      "evidence_level": "E3 多个相互独立的社区报告",
+      "identity_risk": "「Nirvana」可译作「涅槃」：仓库 #228 的「涅槃云」（zero.revival.baby，2026-04）是另一个站点，没有来源显示它与萌喵加速有关，不应合并；名称与魔法喵、千速喵、速喵等含「喵」的品牌相近。",
+      "notes": "三个来源的首次报告集中在 2024-05-12 至 05-13，其中 gfwoff 当天观察到节点仍可用，「全部不可用」的时间点没有来源给出确切日期。readme 另有一处把萌喵加速-Nirvana 列在更早的一次上游拔线受影响名单中，属于另一事件。"
+    }
+  ],
+  "additional_leads": [
+    {
+      "name": "飞鸟云",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/421",
+      "date": "2026-12-11",
+      "title": "[机场跑路/风险反馈]：飞鸟云疑似跑路"
+    },
+    {
+      "name": "速蜂 swift-bee",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/419",
+      "date": "2026-12-07",
+      "title": "[机场跑路/风险反馈]：速蜂swift-bee机场疑似跑路"
+    },
+    {
+      "name": "天行DPN",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/418",
+      "date": "2026-12-06",
+      "title": "[机场跑路/风险反馈]：天行DPN 疑似跑路"
+    },
+    {
+      "name": "随便云",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/372",
+      "date": "2026-11-02",
+      "title": "[机场跑路/风险反馈]：随便云机场跑路"
+    },
+    {
+      "name": "全球通",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/366",
+      "date": "2026-10-28",
+      "title": "[机场跑路/风险反馈]：全球通疑似跑路"
+    },
+    {
+      "name": "蜜雪冰城",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/358",
+      "date": "2026-10-19",
+      "title": "[机场跑路/风险反馈]：蜜雪冰城"
+    },
+    {
+      "name": "蟒蛇机场",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/334",
+      "date": "2026-09-23",
+      "title": "[机场跑路/风险反馈]：蟒蛇机场跑路"
+    },
+    {
+      "name": "TNTCloud",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/325",
+      "date": "2026-09-07",
+      "title": "[机场异常/风险反馈]：TNTCLOUD疑似跑路"
+    },
+    {
+      "name": "万达云",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/245",
+      "date": "2026-05-26",
+      "title": "万达云跑路了  用不了了"
+    },
+    {
+      "name": "龙猫云",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/307",
+      "date": "2026-08-18",
+      "title": "[机场跑路/预警] 龙猫云机场"
+    },
+    {
+      "name": "泡芙云",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/306",
+      "date": "2026-08-17",
+      "title": "【机场跑路】泡芙云（my.paofu.io）疑似停止运营：全节点失效、TG群解散、工单无人处理"
+    },
+    {
+      "name": "星云机场",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/295",
+      "date": "2026-07-18",
+      "title": "[机场跑路/预警] 星云机场已经跑了"
+    },
+    {
+      "name": "流量光",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/206",
+      "date": "2026-04-10",
+      "title": "[机场跑路/预警] 流量光机场跑路了。机场节点全挂了、网站登录不上去，显示：该账户已被停止使用"
+    },
+    {
+      "name": "一云梯",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/194",
+      "date": "2026-03-30",
+      "title": "[机场跑路/预警]一云梯跑路"
+    },
+    {
+      "name": "奈云（咕嘎云）",
+      "issue_url": "https://github.com/limbopro/Paolujichang/issues/179",
+      "date": "2026-03-07",
+      "title": "[机场跑路/预警]奈云 已改名咕嘎云"
+    }
+  ]
+}

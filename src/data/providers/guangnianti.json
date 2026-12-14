@@ -1,0 +1,166 @@
+{
+  "slug": "guangnianti",
+  "sourceOrder": 22,
+  "name": "光年梯",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "GuangNianTi",
+  "logo": "/images/brands/guangnianti-logo-icon.webp",
+  "affiliateUrl": "https://ggmq.gntaff.com/#/?code=ntDL4Jt7",
+  "relationship": "affiliate",
+  "founded": "2025 年",
+  "positioning": "低单价专线机场，入门版 ¥18/月含 110 GB，约 ¥0.16/GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "马来西亚",
+      "美国"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "共 6 个地区，50+ 个节点",
+    "lineType": "IPLC / IEPL 专线，独享专线为 IEPL",
+    "protocols": [
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS（Intel 与 Apple Silicon）、iOS、Android、路由器",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "入门版",
+      "trafficGB": 110,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 18,
+        "quarter": 50,
+        "halfyear": 90,
+        "year": 160
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "晋级版",
+      "trafficGB": 220,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 34,
+        "quarter": 100,
+        "halfyear": 180,
+        "year": 320
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "专业版",
+      "trafficGB": 450,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 68,
+        "quarter": 200,
+        "halfyear": 375,
+        "year": 667
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "至尊版",
+      "trafficGB": 900,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 130,
+        "quarter": 390,
+        "halfyear": 702,
+        "year": 1248
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "年付限时套餐",
+      "trafficGB": 50,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 89
+      },
+      "note": null
+    },
+    {
+      "group": "独享/定制",
+      "name": "独享私人专线节点（IEPL）",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": "独立带宽与公网 IP"
+    }
+  ],
+  "discountRules": "两年付 7 折、三年付 6 折",
+  "trafficRules": [
+    "季付及以上每 30 天自动重置流量",
+    "晚高峰不限速，最高 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、TikTok（使用原生 IP）",
+    "ai": "ChatGPT",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "GN888",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（入门版、晋级版、专业版、至尊版），可与年付优惠叠加",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官网在线客服",
+    "hours": null,
+    "refund": "不提供退款",
+    "trial": "需联系客服",
+    "payment": "支付宝、微信支付、USDT"
+  },
+  "strengths": [
+    "单价低，官方客户端支持路由器和 Apple Silicon Mac"
+  ],
+  "suitableFor": [
+    "看重每 GB 单价的人",
+    "预算有限想先买一个月的人",
+    "需要独享 IP 的人"
+  ],
+  "limitations": [
+    "不提供退款",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

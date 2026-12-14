@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-14T07:16:12.519Z",
+  "passed": true,
+  "results": [
+    {
+      "name": "seo",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "links",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "content",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "providers",
+      "errors": 0,
+      "warnings": 10
+    },
+    {
+      "name": "risk",
+      "errors": 0,
+      "warnings": 2
+    }
+  ]
+}

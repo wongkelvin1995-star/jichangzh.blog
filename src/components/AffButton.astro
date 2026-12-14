@@ -1,0 +1,12 @@
+---
+// 表格里的紧凑推广链接按钮：统一 rel="sponsored nofollow"，按钮上写明“推广链接”。
+import type { Provider } from '../lib/providers';
+interface Props {
+  provider: Provider;
+}
+const { provider } = Astro.props;
+---
+
+<a class="aff-btn" href={provider.affiliateUrl} rel="sponsored nofollow noopener" target="_blank" data-aff={provider.slug} aria-label={`前往${provider.name}官网（推广链接，新窗口打开）`}
+  >前往官网<span class="aff-tag">推广链接</span></a
+>

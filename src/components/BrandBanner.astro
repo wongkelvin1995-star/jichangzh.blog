@@ -1,0 +1,31 @@
+---
+// 品牌标志横幅：<figure> + 说明文字，英文文件名、中英文 alt、明确宽高，便于搜索引擎识别图片内容。
+import { brandLogo, logoReceivedAt, type Provider } from '../lib/providers';
+interface Props {
+  provider: Provider;
+  eager?: boolean;
+  caption?: boolean;
+  maxHeight?: number;
+}
+const { provider, eager = false, caption = true, maxHeight = 180 } = Astro.props;
+const bl = brandLogo(provider.slug);
+const alt = bl ? `${provider.name}${bl.en ? `（${bl.en}）` : ''}品牌标志横幅` : '';
+---
+
+{
+  bl && (
+    <figure class="brand-banner">
+      <img
+        src={bl.banner}
+        alt={alt}
+        width={bl.bannerWidth}
+        height={bl.bannerHeight}
+        loading={eager ? 'eager' : 'lazy'}
+        fetchpriority={eager ? 'high' : undefined}
+        decoding="async"
+        style={`max-height:${maxHeight}px`}
+      />
+      {caption && <figcaption>{provider.name}{bl.en ? `（${bl.en}）` : ''}品牌标志，由站长于 {logoReceivedAt} 提供。</figcaption>}
+    </figure>
+  )
+}

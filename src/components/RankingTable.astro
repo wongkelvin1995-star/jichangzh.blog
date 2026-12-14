@@ -1,0 +1,106 @@
+---
+// 编辑推荐榜（首页 TOP 12 / 排行榜页 34 家）。
+// 不横向滚动：主表只保留 8 栏，节点、客户端、晚高峰记录、定位与优缺点收进每行下方的“展开详情”，
+// 全部内容都在 HTML 中，搜索引擎可以读取。字段缺失时显示“暂无资料”，不填补估计值。
+import Logo from './Logo.astro';
+import AffButton from './AffButton.astro';
+import {
+  top12, ranking, getProvider, providerPath, entryMonthly, cheapestAnnual, eveningRecord, latencyRecords, yuan, tierBadgeClass,
+  type Provider,
+} from '../lib/providers';
+
+interface Props {
+  slugs?: string[];
+  caption?: string;
+  eagerLogos?: number;
+  /** true：列出全部 34 家；默认只列 TOP 12 */
+  all?: boolean;
+}
+const { slugs, caption, eagerLogos = 0, all = false } = Astro.props;
+const rows = (all ? ranking : top12).filter((e) => !slugs || slugs.includes(e.slug)).map((e) => ({ e, p: getProvider(e.slug) }));
+const short = (s: string) => s.split('：')[0].replace(/[。；;]$/, '');
+const clip = (s: string, n = 46) => (s.length > n ? s.slice(0, n) + '…' : s);
+
+function evening(p: Provider): string {
+  const r = eveningRecord(p);
+  if (r && r.summary) {
+    return `${r.date} ${r.timeWindow} 客户端节点延迟记录：${r.summary.nodes} 个节点中 ${r.summary.responded} 个有响应，平均 ${r.summary.avg} ms（${r.provider}，本站未复核）`;
+  }
+  if (r) return `${r.date} ${r.timeWindow} 有一条${r.provider}的记录（本站未复核）`;
+  const other = latencyRecords(p)[0];
+  return other ? `暂无晚高峰记录（另有 ${other.timeWindow} 时段的品牌方记录）` : '暂无晚高峰记录';
+}
+function clientText(p: Provider): string {
+  const parts = [];
+  if (p.clients.platforms) parts.push(p.clients.platforms.replace(/（[^）]*）/g, ''));
+  if (p.clients.clashImport) parts.push(`Clash 导入：${p.clients.clashImport}`);
+  return parts.join('；') || '暂无资料';
+}
+---
+
+<div class="table-wrap rank-wrap" role="region" aria-label={caption ?? (all ? '34 家编辑推荐排名' : 'TOP 12 编辑推荐榜')}>
+  <table class="rank-table">
+    {caption && <caption>{caption}</caption>}
+    <thead>
+      <tr>
+        <th scope="col">排名</th>
+        <th scope="col">品牌</th>
+        <th scope="col">分级</th>
+        <th scope="col" class="num">最低月付</th>
+        <th scope="col" class="num">最低年付</th>
+        <th scope="col">套餐流量</th>
+        <th scope="col">线路类型（品牌宣称）</th>
+        <th scope="col">官网</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map(({ e, p }, i) => {
+          const m = entryMonthly(p);
+          const a = cheapestAnnual(p);
+          return (
+            <>
+              <tr class="rank-row">
+                <td><span class="rank-no">{String(e.rank).padStart(2, '0')}</span></td>
+                <th scope="row">
+                  <span class="brand-cell">
+                    <Logo provider={p} eager={i < eagerLogos} />
+                    <a href={providerPath(p.slug)}>{p.name}</a>
+                  </span>
+                </th>
+                <td class="nowrap">{e.tier ? <span class:list={['badge', tierBadgeClass(e.tier)]}>{e.tier}</span> : null} {e.level}</td>
+                <td class="num">{m ? yuan(m.price) : <span class="na">暂无资料</span>}</td>
+                <td class="num">{a ? <>{yuan(a.yearPrice)}<br /><span class="na">折月 {yuan(a.perMonth)}</span></> : <span class="na">暂无资料</span>}</td>
+                <td>
+                  {m && <span class="nowrap-line">月付 {m.gb} GB</span>}
+                  {a && <span class="nowrap-line">年付 {a.gb} GB{a.plan.trafficUnit === '30days' ? '/30天' : '/月'}</span>}
+                </td>
+                <td class="line-cell">{p.network.lineType ? clip(p.network.lineType, 40) : <span class="na">暂无资料</span>}</td>
+                <td><AffButton provider={p} /></td>
+              </tr>
+              <tr class="rank-more">
+                <td colspan="8">
+                  <details>
+                    <summary>{p.name}：节点、客户端、晚高峰记录与优缺点</summary>
+                    <dl class="rank-dl">
+                      <dt>节点数量</dt><dd>{p.network.nodeCount ?? '暂无资料'}{p.network.nodeNote ? `（${p.network.nodeNote}）` : ''}</dd>
+                      <dt>线路类型</dt><dd>{p.network.lineType ?? '暂无资料'}</dd>
+                      <dt>客户端兼容性</dt><dd>{clientText(p)}</dd>
+                      <dt>晚高峰测试记录</dt><dd>{evening(p)}</dd>
+                      <dt>品牌核心定位</dt><dd>{p.positioning ?? '暂无资料'}</dd>
+                      <dt>优点</dt><dd>{p.strengths.slice(0, 2).map(short).join('；') || '暂无资料'}</dd>
+                      <dt>限制</dt><dd>{p.limitations.slice(0, 2).map((s) => clip(s)).join('；') || '资料中未列出'}</dd>
+                      <dt>资料核查状态</dt><dd>{p.dataStatus.level}；{p.dataStatus.checkedAt} 核对；测试数据未复核</dd>
+                    </dl>
+                    <p class="small"><a href={providerPath(p.slug)}>查看{p.name}完整品牌档案</a></p>
+                  </details>
+                </td>
+              </tr>
+            </>
+          );
+        })
+      }
+    </tbody>
+  </table>
+</div>
+<p class="aff-legend">“前往官网”为推广链接（新窗口打开），通过它注册或购买时本站可能获得返利；排名是编辑推荐顺序，不是实测成绩。</p>

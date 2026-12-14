@@ -1,0 +1,191 @@
+{
+  "slug": "dalaoyun",
+  "sourceOrder": 5,
+  "name": "大佬云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "DalaoYun",
+  "logo": "/images/brands/dalaoyun-logo-icon.webp",
+  "affiliateUrl": "https://a01vipaff.dalaoyunaff.com/#/?code=9xplPtHj",
+  "relationship": "affiliate",
+  "founded": "2026 年",
+  "positioning": "2026 年新上线的低价专线机场，最低月付 ¥19.99，全节点 1x、不限设备",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10",
+    "lineType": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "周期套餐全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "初云·福利版",
+      "trafficGB": 120,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 19.99
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "初云·进阶版",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "凌云·基础版",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 43,
+        "quarter": 123,
+        "year": 408
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "御云·高级版",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 73,
+        "quarter": 210,
+        "year": 696
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "年付活动包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "闲云·随心包",
+      "trafficGB": 78,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 99
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "悠云·长享包",
+      "trafficGB": 160,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 199
+      },
+      "note": null
+    }
+  ],
+  "discountRules": "没有半年付",
+  "trafficRules": [
+    "周期套餐流量每月重置，未用完的流量不结转到下月",
+    "晚高峰不限速，单节点最高 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、TikTok",
+    "ai": "ChatGPT、Claude",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "dly888",
+    "discount": "7 折",
+    "appliesTo": "所有套餐",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "用户中心工单、Crisp 在线客服（在官网或客户端内咨询）",
+    "hours": "真人即时客服，相关资讯需通过永久官网询问",
+    "refund": "需联系客服申请退款",
+    "trial": "官方不提供试用",
+    "payment": "仅支持支付宝"
+  },
+  "strengths": [
+    "月付 ¥19.99 起（120 GB），晚高峰不限速，不限设备"
+  ],
+  "suitableFor": [
+    "预算有限、想先买一个月试试的人",
+    "多设备用户",
+    "用量不大想年付的人"
+  ],
+  "limitations": [
+    "仅支持支付宝",
+    "官方不提供试用",
+    "退款需联系客服申请",
+    "没有半年付",
+    "优惠码使用限制：一次性使用",
+    "第三方客户端需购买套餐后联系客服开通",
+    "周期套餐流量每月重置，未用完的流量不结转到下月",
+    "品牌方测速异常节点：日本 05、06、09 三个节点没有延迟读数，速度为 0",
+    "测速为品牌方提供；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度"
+  ],
+  "testRecords": [
+    {
+      "kind": "speedtest",
+      "label": "品牌方提供测速",
+      "provider": "品牌方提供",
+      "date": "2026-09-23",
+      "timeWindow": "15:13",
+      "location": "珠海联通 9 Gbps 测试线路",
+      "content": "测试工具：MiaoKo 测速机器人（32 线程），VLESS 协议；测试节点：共 60 个",
+      "headline": "香港（20 个节点）：平均速度中位数 22 MB/s（约 179 Mbps），TLS 延迟中位数 28 ms / 台湾（10 个节点）：平均速度中位数 24 MB/s（约 190 Mbps），TLS 延迟中位数 66 ms / 日本（10 个节点）：平均速度中位数 13 MB/s（约 103 Mbps），TLS 延迟中位数 76 ms / 新加坡（10 个节点）：平均速度中位数 23 MB/s（约 181 Mbps），TLS 延迟中位数 69 ms / 美国（10 个节点）：平均速度中位数 22 MB/s（约 178 Mbps），TLS 延迟中位数 181 ms",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

@@ -1,0 +1,23 @@
+---
+// 常见问题索引：每个问题只在其所属页面上完整展示，这里只做导航，不重复答案，因此 noindex。
+import SimplePage from '../components/SimplePage.astro';
+import { faqAll, faqCategories } from '../lib/faq';
+import { linkTitle } from '../lib/links';
+const url = '/faq/';
+const toc = faqCategories.map((c, i) => ({ id: `c${i + 1}`, text: c }));
+---
+
+<SimplePage url={url} kicker="常见问题" toc={toc} lede={`${faqAll.length} 个常见问题按八类排列。每个问题只在一个最相关的页面上解答，点击即可跳到答案所在的位置。`} authorCard={false}>
+  {
+    faqCategories.map((c, i) => (
+      <section class="section" aria-labelledby={`c${i + 1}`}>
+        <h2 id={`c${i + 1}`}>{c}（{faqAll.filter((f) => f.category === c).length} 题）</h2>
+        <ul class="link-list">
+          {faqAll.filter((f) => f.category === c).map((f) => (
+            <li><a href={`${f.host}#q-${f.id}`}>{f.q}</a><span class="meta">解答位置：{linkTitle(f.host)}</span></li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</SimplePage>

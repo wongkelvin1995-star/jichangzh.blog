@@ -1,0 +1,124 @@
+---
+import Base from '../../layouts/Base.astro';
+import RankingTable from '../../components/RankingTable.astro';
+import Faq from '../../components/Faq.astro';
+import AuthorCard from '../../components/AuthorCard.astro';
+import site from '../../data/site.json';
+import editorial from '../../data/rankings/editorial.json';
+import { ranking, getProvider, otherProviders, providerPath, tierProviders, entryMonthly, cheapestAnnual, yuan, providerCount, bands, bandNote, tierBadgeClass } from '../../lib/providers';
+import { pageMeta, crumbsFor } from '../../lib/seo';
+import { faqFor } from '../../lib/faq';
+import { graph, website, organization, person, breadcrumbList, webPage, itemList, faqPage } from '../../lib/schema';
+
+const url = '/ranking/';
+const meta = pageMeta(url);
+const crumbs = crumbsFor(url);
+const faqs = faqFor(url);
+const tierClass: Record<string, string> = { 'S+': 'tier-sp', S: 'tier-s', 'A+': 'tier-ap', A: 'tier-a' };
+const toc = [
+  { id: 'basis', text: '排序依据与披露' },
+  { id: 'full', text: `${providerCount} 家编辑推荐排名` },
+  { id: 'tiers', text: 'TOP 12 四级分级总览' },
+  { id: 'others', text: '第 13–34 位的排名分级' },
+  { id: 'how', text: '如何使用这份榜单' },
+  ...(faqs.length ? [{ id: 'faq', text: '常见问题' }] : []),
+];
+const jsonld = graph(
+  website(), organization(), person(), breadcrumbList(url, crumbs),
+  webPage({ url, title: meta.title, description: meta.description, type: 'CollectionPage', published: site.launched, modified: meta.updated }),
+  itemList(url, `${site.year} 年度 ${providerCount} 家机场编辑推荐顺序`, ranking.map((e) => ({ name: getProvider(e.slug).name, url: providerPath(e.slug) }))),
+  faqs.length ? faqPage(url, faqs) : null,
+);
+---
+
+<Base url={url} title={meta.title} description={meta.description} crumbs={crumbs} jsonld={jsonld} toc={toc}>
+  <article>
+    <header class="page-head">
+      <span class="kicker">{site.year} 年度排行榜</span>
+      <h1>{meta.h1}</h1>
+      <p class="lede">这份机场排行榜回答的是“编辑会先推荐谁”，而不是“谁测出来最好”。下面先说明顺序是怎么来的，再给出全部 {providerCount} 家的逐项资料对照，以及 TOP 12 的四个分级入口。</p>
+      <p class="byline">
+        <span>作者：<a href={site.author.path} rel="author">{site.author.name}</a></span>
+        <span>发布时间：<time datetime={site.launched}>{site.launched}</time></span>
+        <span>最后更新：<time datetime={meta.updated}>{meta.updated}</time></span>
+      </p>
+    </header>
+
+    <section class="section" aria-labelledby="basis">
+      <h2 id="basis">排序依据与披露</h2>
+      <div class="note gold">
+        <p>{editorial.basis}</p>
+      </div>
+      <p>换句话说，榜单的先后是一种编辑判断，读者有权知道它不是什么：它不是统一条件下的测速排名，不是在线率排名，也不是用户投票。榜单里每个数字（价格、流量、节点数量）都来自 {site.dataCheckedAt} 核对的品牌资料，可以在各自的品牌档案里逐项查到；而线路类型、解锁能力这类内容属于品牌宣称。</p>
+      <p>如果将来补齐了连续监测数据，本站会按<a href="/methodology/">机场测评标准</a>另行发布测试成绩榜，并与这份编辑推荐榜分开展示。</p>
+    </section>
+
+    <section class="section" aria-labelledby="full">
+      <h2 id="full">{providerCount} 家编辑推荐排名</h2>
+      <p class="section-sub">第 1–12 位为 TOP 12（S+ 至 A 分级），第 13–{providerCount} 位按排名分段标为 B+ 至 E。价格为未使用优惠码的原价；点每行下方的“展开”查看节点、客户端与优缺点。</p>
+      <RankingTable all caption={`${site.year} 年度 ${providerCount} 家机场编辑推荐顺序`} eagerLogos={4} />
+    </section>
+
+    <section class="section" aria-labelledby="tiers">
+      <h2 id="tiers">四级分级总览</h2>
+      <p class="section-sub">S+、S、A+、A 是对 TOP 12 的编辑分类，每级三家，各有独立的对比页。</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="四级分级总览">
+        <table>
+          <thead>
+            <tr><th scope="col">分级</th><th scope="col">品牌</th><th scope="col" class="num">最低月付区间</th><th scope="col" class="num">最低年付区间</th><th scope="col">对比页</th></tr>
+          </thead>
+          <tbody>
+            {editorial.tiers.map((t) => {
+              const ps = tierProviders(t.id);
+              const ms = ps.map((p) => entryMonthly(p)?.price).filter((x): x is number => typeof x === 'number');
+              const as = ps.map((p) => cheapestAnnual(p)?.yearPrice).filter((x): x is number => typeof x === 'number');
+              return (
+                <tr>
+                  <th scope="row"><span class:list={['badge', tierClass[t.id]]}>{t.id}</span> {t.short}</th>
+                  <td>{ps.map((p, i) => <>{i > 0 && '、'}<a href={providerPath(p.slug)}>{p.name}</a></>)}</td>
+                  <td class="num">{yuan(Math.min(...ms))}–{yuan(Math.max(...ms))}</td>
+                  <td class="num">{yuan(Math.min(...as))}–{yuan(Math.max(...as))}</td>
+                  <td><a href={t.path}>{t.id} 级对比</a></td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p>四个级别的价格区间相互重叠：分级并不是按价格高低划分的，A 级的入门价也不比 S+ 级低多少。各级别之间的实际差别，在对比页里按线路、档位、退款与资料中的检测记录逐项说明。</p>
+    </section>
+
+    <section class="section" aria-labelledby="others">
+      <h2 id="others">第 13–{providerCount} 位的排名分级</h2>
+      <p>{bandNote}</p>
+      <div class="table-wrap" role="region" aria-label="第 13–34 位排名分级">
+        <table>
+          <thead><tr><th scope="col">分级</th><th scope="col">排名</th><th scope="col">品牌</th></tr></thead>
+          <tbody>
+            {bands.map((b) => (
+              <tr>
+                <th scope="row"><span class:list={['badge', tierBadgeClass(b.id)]}>{b.id}</span></th>
+                <td class="nowrap">{b.ranks}</td>
+                <td>{ranking.filter((e) => e.tier === b.id).map((e, i) => <>{i > 0 && '、'}<a href={providerPath(e.slug)}>{getProvider(e.slug).name}</a></>)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>这 {otherProviders.length} 家的套餐同样纳入了<a href="/pricing/">机场价格比较</a>，逐项资料与缺失字段见<a href="/providers/">{providerCount}家机场资料库</a>中的各自档案。</p>
+    </section>
+
+    <section class="section" aria-labelledby="how">
+      <h2 id="how">如何使用这份榜单</h2>
+      <ol>
+        <li>先用榜单缩小范围，挑出两三家候选，再到品牌档案里看限制与注意事项，而不是只看排名。</li>
+        <li>用<a href="/compare/">机场比较</a>对照表核对价格以外的条件：订阅链接怎么获取、有没有试用、退款怎么写、支持哪些付款方式。</li>
+        <li>对新接触的品牌先月付一个月，在自己常用的时段和网络环境下观察，再决定是否换成长周期。</li>
+        <li>预付长周期之前，查一下<a href="/risk/">跑路机场名单</a>，并了解常见的<a href="/risk/signals/">机场跑路前兆</a>。</li>
+      </ol>
+    </section>
+
+    <Faq items={faqs} />
+    <AuthorCard />
+  </article>
+</Base>

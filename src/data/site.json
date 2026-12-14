@@ -1,0 +1,23 @@
+{
+  "name": "机场综合",
+  "nameEn": "Airport Comprehensive Review",
+  "url": "https://jichangzh.blog",
+  "lang": "zh-CN",
+  "year": 2026,
+  "tagline": "2026 年度机场综合横评 · 品牌资料库 · 风险预警",
+  "launched": "2026-12-12",
+  "dataCheckedAt": "2026-12-14",
+  "providersUpdated": "2026-12-14",
+  "ogImage": "/images/og-default.png",
+  "logo": "/images/logo.png",
+  "author": {
+    "name": "凯文",
+    "path": "/author/kelvin/",
+    "avatar": "/images/author/kelvin-avatar.webp",
+    "email": "wongkelvin1995@gmail.com",
+    "bioMinimal": "凯文，网络爱好者，机场综合的作者与编辑，关注机场品牌资料、套餐价格与运营风险。",
+    "bioShort": "凯文是一名网络爱好者，在机场综合担任作者与编辑，负责 34 家机场品牌资料的整理、套餐价格的统一口径换算，以及停运与风险记录的来源核查。重视资料来源与信息时效；本站的品牌链接均为推广链接，相关关系在页面上明确披露。",
+    "nameEn": "Kelvin"
+  },
+  "disclosureShort": "披露：本站收录的品牌均附有推广链接，读者通过链接注册或购买时，本站可能获得返利。榜单为编辑推荐顺序，不是实测成绩排名。"
+}

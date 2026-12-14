@@ -1,0 +1,221 @@
+{
+  "slug": "langwang",
+  "sourceOrder": 7,
+  "name": "浪网",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "WaveNet",
+  "logo": "/images/brands/langwang-logo-icon.webp",
+  "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=FYTbyfNp",
+  "relationship": "affiliate",
+  "founded": "2026 年 7 月",
+  "positioning": "大流量档位的 IEPL 专线机场，月付 ¥30 起，商业档每月 2 TB（官方标注）",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10（后台节点统计）",
+    "lineType": "企业级 IEPL 专线 + 三网优化 + 智能负载均衡",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows 10 及以上、macOS 10.15 及以上、iOS 12.0 及以上、Android 5.0 及以上",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "入门",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 30,
+        "quarter": 85.5,
+        "halfyear": 162,
+        "year": 306
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "进阶",
+      "trafficGB": 400,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 70,
+        "quarter": 199.5,
+        "halfyear": 378,
+        "year": 714
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "高端",
+      "trafficGB": 800,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 120,
+        "quarter": 342,
+        "halfyear": 648,
+        "year": 1224
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "商业",
+      "trafficGB": 2000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 200,
+        "quarter": 570,
+        "halfyear": 1080,
+        "year": 2040
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "年付标准",
+      "trafficGB": 80,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 119
+      },
+      "note": "全 IPLC 专线"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "小流量包",
+      "trafficGB": 180,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 239
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "标准流量包",
+      "trafficGB": 450,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 569
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "精英流量包",
+      "trafficGB": 900,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 1099
+      },
+      "note": null
+    },
+    {
+      "group": "独享 / 定制线路",
+      "name": "定制线路包",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": "独享专线、独立公网 IP，约 2–3 个工作日交付"
+    }
+  ],
+  "discountRules": "季付 95 折、半年付 9 折、年付 85 折",
+  "trafficRules": [
+    "流量从购买当日起按月重置，未用完的流量不结转到下月",
+    "当月流量用完可以复购，也支持叠加流量包（价格以官网为准）",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO、YouTube",
+    "ai": "ChatGPT、Gemini",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "lw888",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐",
+    "excludes": "年付标准",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "Telegram 真人客服、工单",
+    "hours": "在后台咨询客服；客服未第一时间回复时，可提交工单",
+    "refund": "需联系客服",
+    "trial": "需联系客服",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "四档都有月付、季付、半年付、年付，最高每月 2 TB；全节点 1x 倍率、不限设备"
+  ],
+  "suitableFor": [
+    "流量用量大的人",
+    "团队用户",
+    "需要定制线路的人",
+    "多设备用户"
+  ],
+  "limitations": [
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "退款需联系客服",
+    "试用需联系客服",
+    "优惠码不适用：年付标准；使用限制：新用户首单专享",
+    "未用完的流量不结转到下月",
+    "流媒体与 AI 列表为品牌说明",
+    "商业档每月 2 TB 为官方标注",
+    "2026-11-10 IPCheck 质量评估：在线视频良好｜在线游戏较差｜视频会议较差"
+  ],
+  "testRecords": [
+    {
+      "kind": "speedtest",
+      "label": "资料库登记的测速记录",
+      "provider": "资料库登记（站长记录）",
+      "date": "2026-11-10",
+      "timeWindow": "13:31",
+      "location": null,
+      "content": "测试工具：IPCheck.ing（Cloudflare 测速），测速服务器 HKG 香港；测试节点：香港节点（出口 香港 中西區，Lshiy LLC，AS32167）",
+      "headline": "下载 218.92 Mbps｜上传 3.47 Mbps｜延迟 112.75 ms｜抖动 48.49 ms",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

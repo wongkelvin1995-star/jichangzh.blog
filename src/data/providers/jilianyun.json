@@ -1,0 +1,178 @@
+{
+  "slug": "jilianyun",
+  "sourceOrder": 21,
+  "name": "极连云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "JiLian Cloud",
+  "logo": "/images/brands/jilianyun-logo-icon.webp",
+  "affiliateUrl": "https://kdjhao.jlyvipaff.com/#/?code=Y3Wiil8j",
+  "relationship": "affiliate",
+  "founded": "2024 年",
+  "positioning": "面向跨境电商、外贸与跨国公司的多地区专线机场，最低月付 ¥18 含 100 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "韩国",
+      "德国",
+      "法国",
+      "英国",
+      "泰国",
+      "土耳其"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10、泰国 1、德国 1、法国 1、英国 1、土耳其 1（马来西亚、韩国官网未标数量）",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "Shadowsocks（SS / AEAD）"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不限速"
+  },
+  "clients": {
+    "devices": "不限客户端数量",
+    "platforms": "Windows、macOS、iOS、Android",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "基础套餐",
+      "trafficGB": 100,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 18,
+        "quarter": 51.3,
+        "halfyear": 97.2,
+        "year": 183.6
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "进阶套餐",
+      "trafficGB": 200,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 32,
+        "quarter": 91.2,
+        "halfyear": 172.8,
+        "year": 326.4
+      },
+      "note": "长周期价由月付价按季付 95 折、半年付 9 折、年付 85 折推算（2026-12-14 修正），实际价格以官网结算页为准"
+    },
+    {
+      "group": "周期套餐",
+      "name": "旗舰套餐",
+      "trafficGB": 500,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 61,
+        "quarter": 173.85,
+        "halfyear": 329.4,
+        "year": 622.2
+      },
+      "note": "长周期价由月付价按季付 95 折、半年付 9 折、年付 85 折推算（2026-12-14 修正），实际价格以官网结算页为准"
+    },
+    {
+      "group": "周期套餐",
+      "name": "尊享套餐",
+      "trafficGB": 1000,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 122,
+        "quarter": 347.7,
+        "halfyear": 658.8,
+        "year": 1244.4
+      },
+      "note": "长周期价由月付价按季付 95 折、半年付 9 折、年付 85 折推算（2026-12-14 修正），实际价格以官网结算页为准"
+    },
+    {
+      "group": "年付小包",
+      "name": "限时年付套餐体验",
+      "trafficGB": 60,
+      "trafficUnit": "30days",
+      "prices": {
+        "year": 96
+      },
+      "note": "官网提示：福建、新疆用户谨慎下单，不保证能用"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时套餐",
+      "trafficGB": 600,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 399
+      },
+      "note": "一次性购买，购买后不自动重置"
+    }
+  ],
+  "discountRules": "季付 95 折、半年付 9 折、年付 85 折（按基础套餐标价推算；进阶、旗舰、尊享的长周期价由月付价按此折扣计算，2026-12-14 修正）",
+  "trafficRules": [
+    "季付以上从购买日起每 30 天自动更新流量",
+    "晚高峰不限速，最大 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "解锁各大流媒体；使用原生 IP；跨境 / 社交：TikTok",
+    "ai": "ChatGPT",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "JLY888",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（基础套餐、进阶套餐、旗舰套餐、尊享套餐）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官网在线客服",
+    "hours": null,
+    "refund": "不接受退款",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信支付、USDT"
+  },
+  "strengths": [
+    "最低月付 ¥18",
+    "地区多（含欧洲、东南亚）",
+    "最大 2.5Gbps"
+  ],
+  "suitableFor": [
+    "跨境电商与外贸用户",
+    "预算有限的人",
+    "需要多出口地区的人"
+  ],
+  "limitations": [
+    "不接受退款",
+    "无免费试用",
+    "限时年付套餐体验：官网提示：福建、新疆用户谨慎下单，不保证能用",
+    "马来西亚、韩国官网未标数量",
+    "订阅链接不在用户中心直接显示，需联系客服获取",
+    "节点测速：暂无测试记录"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

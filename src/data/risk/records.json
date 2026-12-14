@@ -1,0 +1,1083 @@
+{
+  "updatedAt": "2026-12-12",
+  "pendingCount": 16,
+  "pendingNote": "另有 16 条线索尚未完成核实或证据不足，暂不公开名称。",
+  "records": [
+    {
+      "id": "element-2026",
+      "name": "Element 元素机场",
+      "aliases": [
+        "Element",
+        "元素机场",
+        "ElementCloud"
+      ],
+      "year": 2026,
+      "eventDate": "2026-07-08",
+      "announceDate": "2026-07-08",
+      "eventType": "官方公告停止运营，用户迁移至其他品牌",
+      "status": "R01",
+      "evidence": "E1",
+      "sources": [
+        {
+          "title": "Element 官方频道停运公告",
+          "url": "https://t.me/ElementCloud/615",
+          "date": "2026-07-08",
+          "type": "官方频道"
+        },
+        {
+          "title": "Element 官方频道数据转移说明",
+          "url": "https://t.me/ElementCloud/616",
+          "date": "2026-07-08",
+          "type": "官方频道"
+        },
+        {
+          "title": "官网停运公告页存档",
+          "url": "https://web.archive.org/web/20260715015351/http://yuansu.app/",
+          "date": "2026-07-15",
+          "type": "网页存档"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-07-08",
+          "text": "官方频道公告因“战略调整”即日起停止运营，剩余服务由另一品牌 CloudRoaming 承接。"
+        },
+        {
+          "date": "2026-07-08",
+          "text": "同日稍晚公告数据转移完成：周期套餐与余额直接转移，按量套餐按使用比例退回余额，计划 8 月 1 日关闭站点。"
+        },
+        {
+          "date": "2026-07-15",
+          "text": "网页存档显示官网刊出同一份停运与转移公告。"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "本站核查：官方频道此后没有新帖，官网仍显示停运公告。"
+        }
+      ],
+      "operatorResponse": "运营方在官方频道与官网发布停运公告，并说明了余额与套餐的转移方式和联系邮箱。",
+      "laterStatus": "运营方称用户已转至 CloudRoaming；迁移是否对所有用户实际生效，本站未核实。",
+      "identityNote": "应以官方频道 @ElementCloud 和域名 yuansu.app 识别。承接方 CloudRoaming 是另一个品牌，两者是否同一运营方没有来源可证。第三方记录提到有网站自称 Element“新地址”，无法核实。",
+      "checkedAt": "2026-12-12",
+      "summary": "2026-07-08 官方频道发布停止运营公告，并称用户数据已转移至另一品牌 CloudRoaming。截至 2026-12-12，官方频道没有新的公告，官网仍显示停运说明。",
+      "advice": "原用户处理余额时，只按官方公告给出的方式操作；不要相信自称 Element 新官网的链接。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "ezyun-2026",
+      "name": "EZYUN（EZ云）",
+      "aliases": [
+        "EZYUN",
+        "EZ云",
+        "EzYun"
+      ],
+      "year": 2026,
+      "eventDate": "2026-10-31",
+      "announceDate": "2026-10-31",
+      "eventType": "官方公告终止运营，随后公告迁移至其他品牌",
+      "status": "R01",
+      "evidence": "E1",
+      "sources": [
+        {
+          "title": "EZYUN 官方公告频道终止运营公告",
+          "url": "https://t.me/EzYunNotify/98",
+          "date": "2026-10-31",
+          "type": "官方频道"
+        },
+        {
+          "title": "EZYUN 官方公告频道迁移公告",
+          "url": "https://t.me/EzYunNotify/99",
+          "date": "2026-10-31",
+          "type": "官方频道"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-31",
+          "text": "官方公告频道发布终止运营公告，称原因为线路恶化与资金不足，并表示无法退款、不提供补偿。"
+        },
+        {
+          "date": "2026-10-31",
+          "text": "约 11 小时后发布迁移公告，称有效套餐用户已平移至另一品牌 EdNovas云，账户、余额与剩余时间保留，原订阅链接失效。"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "本站核查：频道此后没有新的公告。"
+        }
+      ],
+      "operatorResponse": "运营方先公告终止运营、无力退款；随后公告用户迁移至 EdNovas云，要求用户以原邮箱密码登录新站并更新订阅。",
+      "laterStatus": "迁移是否实际到账，本站未核实。",
+      "identityNote": "官方频道为 @EzYunNotify，域名 eyun.org / ezyun.org。名称含“EZ”“云”的服务较多，应按域名与频道识别；迁移目标 EdNovas云 是另一个品牌。",
+      "checkedAt": "2026-12-12",
+      "summary": "2026-10-31 官方公告频道先后发布终止运营公告和迁移公告：终止运营公告称无法退款，迁移公告称有效套餐用户已转至另一品牌 EdNovas云。",
+      "advice": "原用户如需迁移，只按官方频道公告中给出的方式操作，并保存原订单记录。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "linghunyun-2026",
+      "name": "灵魂云",
+      "aliases": [
+        "灵魂云",
+        "linghunyun"
+      ],
+      "year": 2026,
+      "eventDate": "2026-06",
+      "announceDate": "",
+      "eventType": "节点与面板长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #280",
+          "url": "https://github.com/limbopro/Paolujichang/issues/280",
+          "date": "2026-07-02",
+          "type": "社区报告"
+        },
+        {
+          "title": "GitHub 社区报告 #292",
+          "url": "https://github.com/limbopro/Paolujichang/issues/292",
+          "date": "2026-07-14",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方评测站域名核查记录",
+          "url": "https://jichangtuijian1.com/pianyijichang/linghunyun",
+          "date": "2026-09-14",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-06",
+          "text": "两名用户分别报告约自 6 月中下旬起节点全部无法连接、面板无法登录。"
+        },
+        {
+          "date": "2026-07",
+          "text": "用户称面板返回 404；一份落款“Skyorgo 团队”的迁移通知被转贴，来源未核实，用户称迁移站点 7 月下旬也无法访问。"
+        },
+        {
+          "date": "2026-09-14",
+          "text": "第三方核查称原域名之一已于 8 月 10 日到期，其余官网地址返回 404。"
+        },
+        {
+          "date": "2026-09-29",
+          "text": "仍有用户称完全不可用。"
+        }
+      ],
+      "operatorResponse": "未找到运营方公开说明。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "存在同名站点：第三方点名 linghunyun.pro、linghun.app、linghun.cc 为非官方站点。",
+      "checkedAt": "2026-12-12",
+      "summary": "多名用户报告约自 2026 年 6 月中下旬起节点与面板长期无法访问，流传的迁移通知来源未核实，迁移站点也被报告无法使用。没有找到运营方的停运公告。",
+      "advice": "不要在搜索到的“灵魂云”网站付款或登录，这些站点与原服务的关系无法确认。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "teacat-2026",
+      "name": "Teacat 茶猫",
+      "aliases": [
+        "Teacat",
+        "茶猫",
+        "TeaCat"
+      ],
+      "year": 2026,
+      "eventDate": "2026-06",
+      "announceDate": "",
+      "eventType": "节点与官网长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #259",
+          "url": "https://github.com/limbopro/Paolujichang/issues/259",
+          "date": "2026-06-13",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://zhaotizi.help/teacat",
+          "date": "2026-06-16",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-06 上旬",
+          "text": "用户报告节点大幅减少，随后全部不可用，官网无法登录。"
+        },
+        {
+          "date": "2026-07-13",
+          "text": "据用户转述，电报群通知用户转移到“skygo”，原通知未能核对。"
+        },
+        {
+          "date": "2026-07 下旬",
+          "text": "用户称新站点也无法使用。"
+        },
+        {
+          "date": "2026-09",
+          "text": "仍有用户称不可用。"
+        }
+      ],
+      "operatorResponse": "未找到运营方公开的停运说明。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "有自称 Teacat 的 .info 站点被用户报告为跳转注册其他服务；Telegram 上有多个含 Teacat 名称的群组与频道，官方性无法确认。",
+      "checkedAt": "2026-12-12",
+      "summary": "用户报告 2026 年 6 月起节点与官网逐步不可用，据转述曾有迁移通知，但迁移站点也被报告失效。没有找到运营方的停运公告。",
+      "advice": "不要在自称 Teacat 的新网站付款。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "magicat-2026",
+      "name": "魔法喵 Magicat",
+      "aliases": [
+        "魔法喵",
+        "Magicat"
+      ],
+      "year": 2026,
+      "eventDate": "2026-11-23",
+      "announceDate": "",
+      "eventType": "约一周无法使用，之后用户报告恢复",
+      "status": "R08",
+      "evidence": "E4",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #409",
+          "url": "https://github.com/limbopro/Paolujichang/issues/409",
+          "date": "2026-11-29",
+          "type": "社区报告"
+        },
+        {
+          "title": "GitHub 社区报告 #410",
+          "url": "https://github.com/limbopro/Paolujichang/issues/410",
+          "date": "2026-11-30",
+          "type": "社区报告"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-23 至 11-26",
+          "text": "用户报告节点失效，官网与订阅更新页显示“维护中、预计 2 天”。"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "有用户称可通过新域名登录，节点部分恢复。"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "多名用户称账户获补偿 15 至 30 天时长。"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "有用户称官网与节点已恢复。"
+        }
+      ],
+      "operatorResponse": "据用户描述，官网曾挂出维护通知；未找到正式公告文本。",
+      "laterStatus": "用户报告已恢复，此后没有相反报告；依据仅为用户留言。",
+      "identityNote": "域名多且轮换；第三方目录列出的官方 Telegram 用户名目前显示无关内容，不能据此寻找官方渠道。",
+      "checkedAt": "2026-12-12",
+      "summary": "用户报告 2026 年 11 月下旬出现约一周的维护与中断，随后报告恢复并获补偿时长。现有依据只有用户留言，暂按待进一步核实记录，不认定为停运。",
+      "advice": "在使用的读者留意官方维护公告；在情况明朗前不建议预付长周期。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "fastlink-2026",
+      "name": "FastLink",
+      "aliases": [
+        "FastLink",
+        "Fastlink"
+      ],
+      "year": 2026,
+      "eventDate": "2026-03-25",
+      "announceDate": "",
+      "eventType": "服务反复中断，客服响应慢，未见停运公告",
+      "status": "R03",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #200",
+          "url": "https://github.com/limbopro/Paolujichang/issues/200",
+          "date": "2026-04-08",
+          "type": "社区报告"
+        },
+        {
+          "title": "GitHub 社区报告 #98",
+          "url": "https://github.com/limbopro/Paolujichang/issues/98",
+          "date": "2025-07-02",
+          "type": "社区报告"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-06",
+          "text": "用户报告反复掉线、联系不上客服，其间也有用户称仍在正常使用。"
+        },
+        {
+          "date": "2026-03-25 至 04-08",
+          "text": "用户报告服务不可用、订阅失效；据转述站方曾通知 4 月 2 日至 9 日维护。"
+        },
+        {
+          "date": "2026-04-09 以后",
+          "text": "用户称改为必须使用官方客户端，部分用户恢复；此后不可用与已恢复的报告交替出现。"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "仍有用户称已恢复，同期也有不可用报告。"
+        }
+      ],
+      "operatorResponse": "未找到 2026 年的公告原文；据用户转述，站方曾发布维护通知并要求使用官方客户端。",
+      "laterStatus": "状态反复，没有停运公告。",
+      "identityNote": "多个不同站点使用 FastLink 名称。本记录对应 GitHub 报告中的站点，不能据此判断其他同名服务。",
+      "checkedAt": "2026-12-12",
+      "summary": "2026 年 3 月下旬起出现较长时间的中断，此后恢复与不可用的报告交替出现，客服响应慢。没有停运公告，按运营异常观察记录。",
+      "advice": "名称相同的服务不止一家，请按域名核对；状态反复期间不建议预付长周期。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "inets-2026",
+      "name": "iNetS",
+      "aliases": [
+        "iNetS",
+        "inets"
+      ],
+      "year": 2026,
+      "eventDate": "2026-12-05",
+      "announceDate": "",
+      "eventType": "面板与节点无法访问，事件发生不足两周",
+      "status": "R08",
+      "evidence": "E4",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #417",
+          "url": "https://github.com/limbopro/Paolujichang/issues/417",
+          "date": "2026-12-05",
+          "type": "社区报告"
+        },
+        {
+          "title": "iNetS 官方公告频道最后一帖",
+          "url": "https://t.me/inets_notice/34",
+          "date": "2026-03-07",
+          "type": "官方频道"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-03-07",
+          "text": "官方公告频道最后一帖宣布群组解散，此后没有新帖。"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "用户报告面板、节点与镜像站全部不可用，联系不上运营方。"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "截至此日未见恢复报告。"
+        }
+      ],
+      "operatorResponse": "未找到运营方对 12 月故障的任何说明。",
+      "laterStatus": "事件发生时间很短，尚无法判断是否会恢复。",
+      "identityNote": "官方域名为 inets.io 与 dash.inetslink.de；名称相近的服务需按域名区分。",
+      "checkedAt": "2026-12-12",
+      "summary": "用户报告 2026-12-05 起面板与节点全部无法访问、联系不上运营方；目前只有单一来源，事件发生时间也很短，暂按待进一步核实记录。",
+      "advice": "在使用的读者保存订单与付款记录，暂不续费。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "yiyuan-2026",
+      "name": "一元机场",
+      "aliases": [
+        "一元机场",
+        "1元机场"
+      ],
+      "year": 2026,
+      "eventDate": "2026-06-17",
+      "announceDate": "",
+      "eventType": "服务反复中断，未见停运公告",
+      "status": "R03",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #270",
+          "url": "https://github.com/limbopro/Paolujichang/issues/270",
+          "date": "2026-06-21",
+          "type": "社区报告"
+        },
+        {
+          "title": "GitHub 社区报告 #390",
+          "url": "https://github.com/limbopro/Paolujichang/issues/390",
+          "date": "2026-11-17",
+          "type": "社区报告"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-17",
+          "text": "用户报告无法使用。"
+        },
+        {
+          "date": "2026-06 至 12",
+          "text": "报告交替出现“更换新域名并更新客户端后恢复”和“全部不可用、群组解散”两类情况。"
+        },
+        {
+          "date": "2026-09、2026-11",
+          "text": "第三方核查时官网与官方频道仍在。"
+        }
+      ],
+      "operatorResponse": "未找到针对 2026 年故障的公告；官方频道最后一帖（2026-05-23）是要求更新客户端。",
+      "laterStatus": "截至 2026-12-10，仍同时有可用与不可用的报告。",
+      "identityNote": "至少五个不同站点使用“一元机场”或近似名称。本记录对应 GitHub 报告中的站点，不能据此判断其他同名服务。",
+      "checkedAt": "2026-12-12",
+      "summary": "2026 年 6 月起出现中断，此后恢复与不可用的报告交替出现，官网仍在。没有停运公告，按运营异常观察记录。",
+      "advice": "同名站点很多，付款前务必核对域名与官方频道。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "letsvpn-2026",
+      "name": "快连VPN（LetsVPN）",
+      "aliases": [
+        "快连",
+        "快连VPN",
+        "LetsVPN"
+      ],
+      "year": 2026,
+      "eventDate": "2026-04-28",
+      "announceDate": "2026-04-28",
+      "eventType": "官方公告终止面向中国大陆的业务运营（品牌未停运）",
+      "status": "R09",
+      "evidence": "E1",
+      "sources": [
+        {
+          "title": "快连官方博客公告",
+          "url": "https://letsvpn.world/blog/c130bd",
+          "date": "2026-04-28",
+          "type": "官方公告"
+        },
+        {
+          "title": "上述公告的网页存档",
+          "url": "https://web.archive.org/web/20260428022627/https://letsvpn.world/blog/c130bd",
+          "date": "2026-04-28",
+          "type": "网页存档"
+        },
+        {
+          "title": "快连官方博客：恢复标准计费说明",
+          "url": "https://letsvpn.world/blog/f20bkd",
+          "date": "2026-05-08",
+          "type": "官方公告"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-04-28",
+          "text": "官方博客公告终止面向中国大陆用户的业务运营，关闭大陆地区全部支付渠道，退款统一从 4 月 8 日起算。"
+        },
+        {
+          "date": "2026-05-01",
+          "text": "官方说明账户时长冻结与自助退款的方式。"
+        },
+        {
+          "date": "2026-05-08",
+          "text": "官方公告全球恢复标准计费，同时声明无法保证中国大陆的服务状态。"
+        },
+        {
+          "date": "2026-05-15",
+          "text": "官方以 CEO 名义重申不再在中国大陆提供服务，建议大陆用户退款。"
+        }
+      ],
+      "operatorResponse": "官方通过博客连续发布终止大陆业务、退款办理与恢复计费的说明。",
+      "laterStatus": "品牌在其他地区继续运营；终止范围是中国大陆业务。",
+      "identityNote": "官方域名为 letsvpn.world。部分第三方把该事件写作“倒闭”或列入“跑路”名单，与官方公告不符。",
+      "checkedAt": "2026-12-12",
+      "summary": "2026-04-28 官方公告终止面向中国大陆用户的业务运营并办理退款；5 月 8 日起其他地区恢复标准计费。这是特定地区业务终止，不是品牌停运。",
+      "advice": "中国大陆用户如需退款，只通过官方博客说明的渠道办理；留意仿冒的下载站与“退款代办”。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "nicecloud-2025",
+      "name": "NiceCloud 耐思云",
+      "aliases": [
+        "耐思云",
+        "NiceCloud",
+        "Nicepro"
+      ],
+      "year": 2025,
+      "eventDate": "2025-11-06",
+      "announceDate": "",
+      "eventType": "节点与官网长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #137",
+          "url": "https://github.com/limbopro/Paolujichang/issues/137",
+          "date": "2025-11-07",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://gfwoff.org/nicecloud-vpn-paolu/",
+          "date": "2025-11-18",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-11-06",
+          "text": "用户报告节点全部不可用、多个官网无法打开、联系不上运营方。"
+        },
+        {
+          "date": "2025-11-18",
+          "text": "第三方博客称所列十余个官网域名均无法访问，未见公告。"
+        },
+        {
+          "date": "2026-01-05",
+          "text": "仍有用户称不可用。"
+        }
+      ],
+      "operatorResponse": "未找到运营方说明。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "至少三组同名或近名对象，其中一个使用 NiceCloud 名称的服务曾声明与耐思云无关。本记录对应域名 nicecloud.io、nicepro.cc、nyc03.cc。",
+      "checkedAt": "2026-12-12",
+      "summary": "用户报告 2025-11-06 起节点与多个官网长期无法访问，未见运营方公告，也没有恢复报告。",
+      "advice": "同名服务较多，请按域名区分，不要据此判断其他使用相近名称的服务。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "saccloud-2025",
+      "name": "SAC Cloud",
+      "aliases": [
+        "SAC Cloud",
+        "SAC云",
+        "sacyun"
+      ],
+      "year": 2025,
+      "eventDate": "2025-10-30",
+      "announceDate": "",
+      "eventType": "节点与官网长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #133",
+          "url": "https://github.com/limbopro/Paolujichang/issues/133",
+          "date": "2025-11-01",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://gfwoff.org/sac-cloud-paolu/",
+          "date": "2025-11-02",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-10-20 前后",
+          "text": "第三方博客称订阅节点开始失效。"
+        },
+        {
+          "date": "2025-10-30",
+          "text": "用户报告所有节点不可用、备用网址失联。"
+        },
+        {
+          "date": "2025-11-01",
+          "text": "用户称自有 App 也已不可用；第三方称部分域名过期、群组只剩广告。"
+        }
+      ],
+      "operatorResponse": "未找到运营方说明。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "“SAC”是常见缩写，应按域名 189.cam、189.lol、sacyun.top 识别。",
+      "checkedAt": "2026-12-12",
+      "summary": "2025 年 10 月下旬起节点、App 与官网相继无法访问，各来源给出的起始日期在 10 月 20 日至 30 日之间，未见公告与恢复。",
+      "advice": "注意名称相近的其他服务，按域名区分。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "qcjs-2025",
+      "name": "倾城极速 QCJS",
+      "aliases": [
+        "倾城极速",
+        "QCJS"
+      ],
+      "year": 2025,
+      "eventDate": "2025-08",
+      "announceDate": "",
+      "eventType": "官方频道停更，用户报告长期不可用",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "倾城极速官方频道最后一帖",
+          "url": "https://t.me/qcjs_channel/1418",
+          "date": "2025-08-03",
+          "type": "官方频道"
+        },
+        {
+          "title": "GitHub 社区报告 #124",
+          "url": "https://github.com/limbopro/Paolujichang/issues/124",
+          "date": "2025-09-17",
+          "type": "社区报告"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-07",
+          "text": "官方频道称进入“特殊时期”，强制启用专属订阅域名并部署应急线路。"
+        },
+        {
+          "date": "2025-08-03",
+          "text": "官方频道最后一帖称节点陆续恢复中，此后再无更新。"
+        },
+        {
+          "date": "2025-09-17",
+          "text": "用户报告节点仍全部失效、工单无人回复、付款接口失效。"
+        }
+      ],
+      "operatorResponse": "官方频道最后的说明是节点陆续恢复中；此后没有停运或恢复公告。",
+      "laterStatus": "官方频道自 2025-08-03 起无更新（2026-12-12 查看）。",
+      "identityNote": "官方频道为 @qcjs_channel；另有标题相似的频道，官方性未确认。",
+      "checkedAt": "2026-12-12",
+      "summary": "官方频道 2025 年 8 月初称节点陆续恢复后停止更新，用户 9 月报告服务仍全部不可用、工单无人处理。",
+      "advice": "不要相信自称倾城极速新频道或新官网的链接。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "aifun-2025",
+      "name": "AiFun 爱翻",
+      "aliases": [
+        "AiFun",
+        "爱翻",
+        "AIFUN Cloud"
+      ],
+      "year": 2025,
+      "eventDate": "2025-07-16",
+      "announceDate": "2025-07-17",
+      "eventType": "据转述官方公告暂停服务，此后未恢复",
+      "status": "R02",
+      "evidence": "E2",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #104",
+          "url": "https://github.com/limbopro/Paolujichang/issues/104",
+          "date": "2025-07-18",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录（含暂停通知转述）",
+          "url": "https://gfwoff.org/aifan-vpn-paolu/",
+          "date": "2025-07-17",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-07-15",
+          "text": "用户报告节点全部不可用、工单无人回复。"
+        },
+        {
+          "date": "2025-07-17",
+          "text": "据多处转述，官方电报频道发布暂停服务通知，称整顿完成后双倍补偿；原通知现已无法访问。"
+        },
+        {
+          "date": "2026-08",
+          "text": "存档显示原官网域名已显示为另一品牌。"
+        }
+      ],
+      "operatorResponse": "据转述，运营方称暂停服务、整顿后双倍补偿，未给出恢复时间。",
+      "laterStatus": "未见恢复或补偿报告。",
+      "identityNote": "原域名 afun.la 现由另一品牌使用，不能视为 AiFun 的延续；另有名称相近的不同条目。",
+      "checkedAt": "2026-12-12",
+      "summary": "2025 年 7 月中旬服务中断，据转述官方曾公告暂停服务并承诺补偿，此后没有恢复；原官网域名现由其他品牌使用。",
+      "advice": "不要在原域名上登录或付款。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "kuaifan-2025",
+      "name": "快帆云",
+      "aliases": [
+        "快帆云",
+        "kfyun",
+        "kfcloud"
+      ],
+      "year": 2025,
+      "eventDate": "2025-02-26",
+      "announceDate": "",
+      "eventType": "节点与官网长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #81",
+          "url": "https://github.com/limbopro/Paolujichang/issues/81",
+          "date": "2025-02-26",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://lemontalking.info/archives/2754",
+          "date": "2025-03-07",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-02-26",
+          "text": "数十名用户报告节点与官网全部不可用、邮件无回复。"
+        },
+        {
+          "date": "2025-05",
+          "text": "仍有用户称不可用；个别用户称通过支付平台投诉取得退款。"
+        }
+      ],
+      "operatorResponse": "未找到运营方声明。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "名称与千帆云、蓝帆云、扬帆云等相近，属不同品牌；应按域名 kfyun.uk、kfcloud.store 识别。",
+      "checkedAt": "2026-12-12",
+      "summary": "2025-02-26 起大量用户报告节点与官网全部不可用，没有运营方声明。部分名单记载的日期与多数来源不一致。",
+      "advice": "名称相近的服务较多，请按域名区分。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "fccloud-2025",
+      "name": "FCCloud",
+      "aliases": [
+        "FCCloud",
+        "FCC"
+      ],
+      "year": 2025,
+      "eventDate": "2025-02-09",
+      "announceDate": "",
+      "eventType": "节点与官网长期无法访问，未见自身公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #76",
+          "url": "https://github.com/limbopro/Paolujichang/issues/76",
+          "date": "2025-02-09",
+          "type": "社区报告"
+        },
+        {
+          "title": "GitHub 社区报告 #77",
+          "url": "https://github.com/limbopro/Paolujichang/issues/77",
+          "date": "2025-02-10",
+          "type": "社区报告"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-02 上旬",
+          "text": "用户称春节后只有约三分之一节点可用。"
+        },
+        {
+          "date": "2025-02-09",
+          "text": "节点全部不可用，工单无回复。"
+        },
+        {
+          "date": "2025-02 下旬",
+          "text": "用户称官网地址更换一次后彻底无法进入。"
+        }
+      ],
+      "operatorResponse": "未找到 FCCloud 自己的公告。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "社区常把 FCCloud、SFCloud、EFCloud 并称为同一运营方，此说法未经证实；另有名称相近的 FSCloud 等不同条目。",
+      "checkedAt": "2026-12-12",
+      "summary": "2025 年 2 月节点逐步失效，2 月 9 日起全部不可用、工单无人回复，官网随后无法进入。",
+      "advice": "不要根据社区说法把它与其他名称相近的服务混为一谈。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "aca-2025",
+      "name": "ACA 学园都市机场",
+      "aliases": [
+        "ACA",
+        "学园都市机场"
+      ],
+      "year": 2025,
+      "eventDate": "2025-01-12",
+      "announceDate": "",
+      "eventType": "节点与官网长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #68",
+          "url": "https://github.com/limbopro/Paolujichang/issues/68",
+          "date": "2025-01-14",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://gfwoff.org/aca-academic-city-airport-paolu/",
+          "date": "2025-01-14",
+          "type": "第三方网站"
+        },
+        {
+          "title": "ACA 官方频道最后一帖",
+          "url": "https://t.me/ACA_Channel/157",
+          "date": "2024-12-20",
+          "type": "官方频道"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-12-20",
+          "text": "官方频道最后一条可见帖子，此后无更新。"
+        },
+        {
+          "date": "2025-01-12",
+          "text": "用户报告服务不可用。"
+        },
+        {
+          "date": "2025-01-14",
+          "text": "第三方博客称大部分节点失效、多个官网无法访问或证书过期，未见官方通知。"
+        }
+      ],
+      "operatorResponse": "未找到运营方说明。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "“ACA”是常见缩写，应以中文名、频道 @ACA_Channel 和域名 acaisbest.com 等识别。",
+      "checkedAt": "2026-12-12",
+      "summary": "2025 年 1 月中旬多个来源报告大部分节点失效、官网无法访问；官方频道自 2024-12-20 起没有更新。",
+      "advice": "注意同名缩写的其他服务。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "efcloud-2025",
+      "name": "EFCloud",
+      "aliases": [
+        "EFCloud",
+        "EFC"
+      ],
+      "year": 2025,
+      "eventDate": "2025-01",
+      "announceDate": "2025-01",
+      "eventType": "经他人转述的迁移通知，用户被引导至其他品牌",
+      "status": "R07",
+      "evidence": "E2",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #70",
+          "url": "https://github.com/limbopro/Paolujichang/issues/70",
+          "date": "2025-01-20",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客转载的迁移通知",
+          "url": "https://gfwoff.org/efcloud-paolu/",
+          "date": "2025-02-10",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-01",
+          "text": "一份落款为运营者“朋友”的通知流传：称运营者失联、服务器陆续到期，有效套餐用户可迁移至另一品牌 XSUS。各来源记载的通知日期在 1 月 9 日至 25 日之间。"
+        },
+        {
+          "date": "2025-01 至 02",
+          "text": "用户反映迁移后折算的时长大幅缩短。"
+        },
+        {
+          "date": "2025-09",
+          "text": "有用户称迁移窗口已结束。"
+        }
+      ],
+      "operatorResponse": "原运营者本人没有公开说明；通知以他人名义发出，最初发布渠道不明。",
+      "laterStatus": "用户被引导迁移至 XSUS（另一品牌，其自身也有异常记录）。",
+      "identityNote": "与 FCCloud、SFCloud 被社区并称为同一运营方，未经证实。",
+      "checkedAt": "2026-12-12",
+      "summary": "2025 年 1 月运营者失联，一份以其“朋友”名义发出的通知引导用户迁移到另一品牌，用户反映迁移折算的时长大幅缩短。",
+      "advice": "对“代为迁移”“代为退款”类通知保持警惕，核实发布者身份后再操作。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "duangcloud-2024",
+      "name": "DuangCloud",
+      "aliases": [
+        "DuangCloud",
+        "Duang"
+      ],
+      "year": 2024,
+      "eventDate": "2024-11",
+      "announceDate": "",
+      "eventType": "两次中断后长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #44",
+          "url": "https://github.com/limbopro/Paolujichang/issues/44",
+          "date": "2024-09-01",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://gfwoff.org/duangcloud-paolu/",
+          "date": "2024-12-14",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-08-09",
+          "text": "官方频道最后一条运营方帖子（订阅域名更新通知）。"
+        },
+        {
+          "date": "2024-09-01",
+          "text": "首次大面积中断。"
+        },
+        {
+          "date": "2024-10 中旬",
+          "text": "官网与服务一度恢复。"
+        },
+        {
+          "date": "2024-11 下旬",
+          "text": "再次全部不可用，工单无人回复；12 月中旬起用户称官网无法打开。"
+        }
+      ],
+      "operatorResponse": "未找到停运公告；用户称恢复期间曾有补时长的公告，后来已消失。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "用户报告有冒充的机器人和疑似钓鱼的域名；自称原团队的新品牌与原服务的关系无法核实。",
+      "checkedAt": "2026-12-12",
+      "summary": "2024 年 9 月首次中断、10 月一度恢复，11 月下旬再次全部不可用，此后官网无法访问。",
+      "advice": "不要相信自称由原团队运营的新服务。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "boomcloud-2024",
+      "name": "BoomCloud",
+      "aliases": [
+        "BoomCloud"
+      ],
+      "year": 2024,
+      "eventDate": "2024-05",
+      "announceDate": "",
+      "eventType": "删除配置入口后服务中断，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #13",
+          "url": "https://github.com/limbopro/Paolujichang/issues/13",
+          "date": "2024-05-09",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://gfwoff.org/boomcloud-paolu/",
+          "date": "2024-05-11",
+          "type": "第三方网站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-05-09",
+          "text": "用户报告官网删除了获取配置的入口、老账号无法登录客户端、新订单被取消。"
+        },
+        {
+          "date": "2024-06-05",
+          "text": "用户称节点全部不可用。"
+        }
+      ],
+      "operatorResponse": "未找到运营方公告。",
+      "laterStatus": "未见恢复报告；其子站 V2Club 另有单独的社区报告。",
+      "identityNote": "名称含“Boom”的服务不止一家，应以域名 boomssz.com 识别。",
+      "checkedAt": "2026-12-12",
+      "summary": "2024 年 5 月官网删除配置入口、订单被取消，6 月初节点全部不可用，没有运营方公告。",
+      "advice": "注意名称相近的其他服务。",
+      "relatedProvider": null,
+      "published": true
+    },
+    {
+      "id": "meomiao-2024",
+      "name": "萌喵加速 Nirvana",
+      "aliases": [
+        "萌喵加速",
+        "萌喵",
+        "Nirvana"
+      ],
+      "year": 2024,
+      "eventDate": "2024-05-12",
+      "announceDate": "",
+      "eventType": "用户中心与节点长期无法访问，未见停运公告",
+      "status": "R02",
+      "evidence": "E3",
+      "sources": [
+        {
+          "title": "GitHub 社区报告 #14",
+          "url": "https://github.com/limbopro/Paolujichang/issues/14",
+          "date": "2024-05-12",
+          "type": "社区报告"
+        },
+        {
+          "title": "第三方博客记录",
+          "url": "https://gfwoff.org/meomiao-vpn-paolu/",
+          "date": "2024-05-13",
+          "type": "第三方网站"
+        },
+        {
+          "title": "第三方频道用户投稿",
+          "url": "https://t.me/jcplnanmin/332",
+          "date": "2024-05-13",
+          "type": "第三方频道"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-05-12",
+          "text": "用户报告用户中心持续报错、无法登录。"
+        },
+        {
+          "date": "2024-05-13",
+          "text": "第三方博客称官网可打开、节点仍可用；用户投稿称客服不回复、群组已设为私密。"
+        },
+        {
+          "date": "其后",
+          "text": "第三方博客更新称官网与节点都已不可用。"
+        }
+      ],
+      "operatorResponse": "未找到运营方公告。",
+      "laterStatus": "未见恢复报告。",
+      "identityNote": "“Nirvana”可译作“涅槃”，2026 年出现的“涅槃云”是另一站点，没有来源显示两者有关。",
+      "checkedAt": "2026-12-12",
+      "summary": "2024 年 5 月中旬用户中心无法登录、客服无回应，随后官网与节点相继不可用，没有运营方公告。",
+      "advice": "不要把名称相近的其他服务与它混为一谈。",
+      "relatedProvider": null,
+      "published": true
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-12",
+      "text": "建立风险档案：对候选记录逐条追溯来源，公开 20 条。其中 3 条有可访问的官方公告原文（E1），2 条为转述的官方通知（E2），13 条为多个独立社区报告（E3），2 条只有单一来源，标为“待进一步核实”（R08）。"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "候选名单中的“快连VPN地区业务调整”按官方公告措辞记为“终止面向中国大陆的业务运营”（R09），品牌本身没有停运。"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "“FastLink”“一元机场”没有停运依据，记为运营异常观察（R03）；“魔法喵”有用户报告已恢复，“iNetS”只有单一来源，二者记为待进一步核实（R08），均未认定为停运。"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "另有 16 条线索尚未完成核实或证据不足，暂不公开名称。"
+    }
+  ]
+}

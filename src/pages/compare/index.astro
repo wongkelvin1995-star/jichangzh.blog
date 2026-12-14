@@ -1,0 +1,111 @@
+---
+import SimplePage from '../../components/SimplePage.astro';
+import Logo from '../../components/Logo.astro';
+import AffButton from '../../components/AffButton.astro';
+import site from '../../data/site.json';
+import { topProviders, providerPath, editorialOf, foundedYear } from '../../lib/providers';
+import { itemList } from '../../lib/schema';
+
+const url = '/compare/';
+const ps = topProviders;
+const na = '暂无资料';
+const count = (f: (p: (typeof ps)[number]) => boolean) => ps.filter(f).length;
+const needCS = count((p) => /客服/.test(p.clients.subscriptionAccess ?? ''));
+const noTrial = count((p) => /无免费试用|不提供试用/.test(p.support.trial ?? ''));
+const wechat = count((p) => /微信/.test(p.support.payment ?? '') && !/微信[^；。]*需联系/.test(p.support.payment ?? ''));
+const usdt = count((p) => /USDT/.test(p.support.payment ?? ''));
+const y2026 = count((p) => foundedYear(p) === site.year);
+const noRefund = ps.filter((p) => /不支持退款/.test(p.support.refund ?? ''));
+const toc = [
+  { id: 'network', text: '线路、协议与节点' },
+  { id: 'clients', text: '客户端与订阅' },
+  { id: 'service', text: '试用、退款与付款' },
+  { id: 'summary', text: '对照表说明了什么' },
+];
+---
+
+<SimplePage url={url} kicker="品牌逐项对照" toc={toc} lede="机场比较不能只看价格，决定使用体验和售后风险的往往是另一些条件：线路怎么写、订阅链接怎么拿、能不能退款、支持哪些付款方式。这里把 TOP 12 品牌的这些条件放在一起对照。" extraSchema={[itemList(url, 'TOP 12 品牌对照', ps.map((p) => ({ name: p.name, url: providerPath(p.slug) })))]}>
+  <section class="section" aria-labelledby="network">
+    <h2 id="network">线路、协议与节点</h2>
+    <p class="section-sub">线路类型为品牌宣称，照录资料原文；资料核对于 {site.dataCheckedAt}。</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="线路协议节点对照">
+      <table>
+        <thead>
+          <tr><th scope="col">品牌</th><th scope="col">成立时间</th><th scope="col">线路类型</th><th scope="col">协议</th><th scope="col" class="num">节点</th><th scope="col">节点地区</th><th scope="col">倍率</th><th scope="col">官网</th></tr>
+        </thead>
+        <tbody>
+          {ps.map((p, i) => (
+            <tr>
+              <th scope="row"><span class="brand-cell"><Logo provider={p} eager={i < 6} /><a href={providerPath(p.slug)}>{p.name}</a></span></th>
+              <td class="nowrap">{p.founded ?? na}</td>
+              <td>{p.network.lineType ?? na}</td>
+              <td>{p.network.protocols.join('、') || na}</td>
+              <td class="num">{p.network.nodeCount ?? na}</td>
+              <td>{p.network.regions.length > 6 ? `${p.network.regions.slice(0, 6).join('、')} 等 ${p.network.regions.length} 个地区` : p.network.regions.join('、')}</td>
+              <td>{p.network.multiplier ?? na}</td>
+              <td><AffButton provider={p} /></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="aff-legend">“前往官网”为推广链接（新窗口打开），通过它注册或购买时本站可能获得返利。</p>
+  </section>
+
+  <section class="section" aria-labelledby="clients">
+    <h2 id="clients">客户端与订阅</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="客户端与订阅对照">
+      <table>
+        <thead>
+          <tr><th scope="col">品牌</th><th scope="col">支持系统</th><th scope="col">设备数</th><th scope="col">第三方客户端</th><th scope="col">订阅链接获取</th></tr>
+        </thead>
+        <tbody>
+          {ps.map((p) => (
+            <tr>
+              <th scope="row"><a href={providerPath(p.slug)}>{p.name}</a></th>
+              <td>{p.clients.platforms ?? na}</td>
+              <td>{p.clients.devices ?? na}</td>
+              <td>{p.clients.thirdParty ?? na}</td>
+              <td>{p.clients.subscriptionAccess ?? na}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="service">
+    <h2 id="service">试用、退款与付款</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="售后条件对照">
+      <table>
+        <thead>
+          <tr><th scope="col">品牌</th><th scope="col">编辑分级</th><th scope="col">试用</th><th scope="col">退款</th><th scope="col">付款方式</th><th scope="col">客服</th></tr>
+        </thead>
+        <tbody>
+          {ps.map((p) => (
+            <tr>
+              <th scope="row"><a href={providerPath(p.slug)}>{p.name}</a></th>
+              <td class="nowrap">{editorialOf(p.slug)!.tier} · {editorialOf(p.slug)!.level}</td>
+              <td>{p.support.trial ?? na}</td>
+              <td>{p.support.refund ?? na}</td>
+              <td>{p.support.payment ?? na}</td>
+              <td>{[p.support.channels, p.support.hours].filter(Boolean).join('；') || na}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="summary">
+    <h2 id="summary">对照表说明了什么</h2>
+    <ul>
+      <li><strong>订阅链接基本都要找客服。</strong>12 家里有 {needCS} 家的第三方订阅需要联系客服获取或开通。这不影响官方客户端的使用，但习惯自己管理规则的读者要把它算进“上手成本”。原因见<a href="/articles/subscription-link-restrictions/">第三方订阅链接为什么有申请限制</a>。</li>
+      <li><strong>试用很少。</strong>{noTrial} 家写明没有免费试用，其余几家要问客服。第一次购买时，一个月的月付就是实际的试用方式。</li>
+      <li><strong>退款条款普遍模糊。</strong>多数写的是“联系客服”“以答复为准”；{noRefund.length > 0 ? `${noRefund.map((p) => p.name).join('、')}写明不支持退款。` : ''}条款越模糊，越不适合一次预付长周期。</li>
+      <li><strong>付款方式有差别。</strong>资料显示 {usdt} 家可用 USDT；可以直接用微信支付的有 {wechat} 家，另有品牌的微信支付需要联系客服。加密货币付款一般不可撤销，出现问题时很难追回。</li>
+      <li><strong>运营时间普遍不长。</strong>12 家里有 {y2026} 家成立于 {site.year} 年。运营时间短不是缺陷，但意味着没有多少历史可以参考，见<a href="/articles/long-term-operation-ability/">如何判断长期运营能力</a>。</li>
+    </ul>
+    <p>这张表只对照 TOP 12。其余品牌的同类信息在各自档案里，入口见<a href="/providers/">品牌资料库</a>；套餐价格请看<a href="/pricing/">机场价格比较</a>；榜单顺序的依据见<a href="/ranking/">年度机场排行榜</a>。</p>
+  </section>
+</SimplePage>

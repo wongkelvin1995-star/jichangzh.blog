@@ -1,0 +1,256 @@
+{
+  "slug": "wuyou",
+  "sourceOrder": 10,
+  "name": "无忧",
+  "fullName": "无忧连接",
+  "aliases": [
+    "无忧连接"
+  ],
+  "nameEn": "WuyouLink",
+  "logo": "/images/brands/wuyou-logo-icon.webp",
+  "affiliateUrl": "https://wep01.worryfreeaff.com/#/?code=PQKobbDW",
+  "relationship": "affiliate",
+  "founded": "2024 年",
+  "positioning": "低门槛入门机场，月付 ¥25 起含 160 GB，年付 MINI ¥79，主打跨境电商与 TikTok",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 10（2026-07-18 测速图）",
+    "lineType": "IPLC 专线（舒心为高级 IPLC，省心、MINI 为黄金 IPLC，随心、忘忧与永久不限时包为钻石 IPLC）；顶级专线·钻石无忧链接为 IEPL 专线，单节点峰值 2.5 Gbps",
+    "protocols": [
+      "VLESS",
+      "Trojan",
+      "Hysteria2"
+    ],
+    "multiplier": "全线 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "舒心链接",
+      "trafficGB": 160,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25,
+        "quarter": 67,
+        "halfyear": 127,
+        "year": 240
+      },
+      "note": "高级 IPLC"
+    },
+    {
+      "group": "周期套餐",
+      "name": "省心链接",
+      "trafficGB": 350,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 45,
+        "quarter": 121,
+        "halfyear": 229,
+        "year": 432
+      },
+      "note": "黄金 IPLC"
+    },
+    {
+      "group": "周期套餐",
+      "name": "随心链接",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 77,
+        "quarter": 207,
+        "halfyear": 392,
+        "year": 739
+      },
+      "note": "钻石 IPLC"
+    },
+    {
+      "group": "周期套餐",
+      "name": "忘忧链接",
+      "trafficGB": 1000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 117,
+        "quarter": 315,
+        "halfyear": 596,
+        "year": 1123
+      },
+      "note": "钻石 IPLC"
+    },
+    {
+      "group": "周期套餐",
+      "name": "顶级专线·钻石无忧链接",
+      "trafficGB": 150,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 79,
+        "quarter": 230,
+        "halfyear": 450,
+        "year": 800
+      },
+      "note": "IEPL 专线，原生 IP（品牌宣称）；每 30 天刷新流量"
+    },
+    {
+      "group": "年付小包",
+      "name": "MINI·年付链接",
+      "trafficGB": 50,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 79
+      },
+      "note": "黄金 IPLC 专线；每月自动刷新流量"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "100G 永久不限时·无忧链接",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 98
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "300G 永久不限时·无忧链接",
+      "trafficGB": 300,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 268
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "1TB 永久不限时·无忧链接",
+      "trafficGB": 1000,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 680
+      },
+      "note": null
+    },
+    {
+      "group": "独享 / 定制线路",
+      "name": "无忧专业级定制套餐",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": "专属定制节点、独享原生 IP、独立带宽，线路与地区需联系客服确认"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "周期套餐流量每月重置，未用完的流量不结转到下月",
+    "顶级专线·钻石无忧链接每 30 天刷新流量",
+    "MINI·年付链接每月自动刷新流量",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Hulu、HBO、Disney+、YouTube、TikTok；跨境 / 社交：支持 TikTok 跨区直连与直播",
+    "ai": "ChatGPT、Gemini",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "wuyou666",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（舒心链接、省心链接、随心链接、忘忧链接、顶级专线·钻石无忧链接）",
+    "excludes": "MINI·年付链接",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "在线客服",
+    "hours": "7×24 小时在线，夜间由 AI 客服值守",
+    "refund": "依实际订单条件处理，以客服答复为准",
+    "trial": "无免费试用，可购买常规月付套餐体验",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "门槛低",
+    "全线 1x 倍率",
+    "不限设备",
+    "支持 TikTok 跨区直连与直播"
+  ],
+  "suitableFor": [
+    "预算有限想先试一个月的人",
+    "跨境电商与 TikTok 用户",
+    "需要备用机场的人"
+  ],
+  "limitations": [
+    "无免费试用",
+    "优惠码不适用：MINI·年付链接",
+    "香港 HKG - 01 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+    "异常节点：新加坡 SIN - 02 节点平均速度只有 17.59 KB/s",
+    "测速读数反映节点带宽上限，不代表日常使用速度"
+  ],
+  "testRecords": [
+    {
+      "kind": "connectivity",
+      "label": "品牌方检测",
+      "provider": "品牌方提供",
+      "date": "2026-07-18",
+      "timeWindow": "21:47",
+      "location": null,
+      "content": "50 个节点；香港 HKG - 01 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+      "headline": "YouTube 49/50 解锁，Netflix 50/50 解锁，Disney+ 50/50 解锁",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    },
+    {
+      "kind": "speedtest",
+      "label": "品牌方提供测速",
+      "provider": "品牌方提供",
+      "date": "2026-07-18",
+      "timeWindow": "21:40",
+      "location": "珠海联通 9 Gbps 测试线路",
+      "content": "香港（15 个节点）：平均速度中位数 540 MB/s（约 4,320 Mbps），TLS 延迟中位数 105 ms；台湾（5 个节点）：平均速度中位数 80 MB/s（约 642 Mbps），TLS 延迟中位数 181 ms；日本（10 个节点）：平均速度中位数 94 MB/s（约 748 Mbps），TLS 延迟中位数 139 ms；新加坡（10 个节点）：平均速度中位数 192 MB/s（约 1,540 Mbps），TLS 延迟中位数 128 ms；美国（10 个节点）：平均速度中位数 13 MB/s（约 104 Mbps），TLS 延迟中位数 245 ms；异常节点：新加坡 SIN - 02 节点平均速度只有 17.59 KB/s；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+      "headline": "测试节点：共 50 个",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料依据站长资料库 2026-12-14 版（站长核实数据与官网套餐页截图，2026-12-14 核对）；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": [
+      "成立时间：站长 2026-12-14 确认：以品牌标志上的“EST. 2024”为准（站长资料库原写 2026 年）"
+    ]
+  }
+}

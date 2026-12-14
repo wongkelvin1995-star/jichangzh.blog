@@ -1,0 +1,49 @@
+---
+import SimplePage from '../components/SimplePage.astro';
+import site from '../data/site.json';
+import { providerCount } from '../lib/providers';
+import { publishedRecords } from '../lib/risk';
+const url = '/about/';
+const toc = [
+  { id: 'why', text: '为什么做这个网站' },
+  { id: 'what', text: '网站有什么' },
+  { id: 'how', text: '资料怎样来、怎样标注' },
+  { id: 'money', text: '网站靠什么运营' },
+  { id: 'not', text: '本站不是什么' },
+];
+---
+
+<SimplePage url={url} kicker="关于本站" toc={toc} lede={`机场综合（${site.nameEn}）是由凯文运营的机场品牌资料与风险观察博客，${site.launched} 上线，以“${site.year} 年度综合横评”为主题组织内容。`}>
+  <section class="section" aria-labelledby="why">
+    <h2 id="why">为什么做这个网站</h2>
+    <p>选机场时，读者面对的是几十家定价接近、宣传用语相似的品牌：几乎家家都写“专线”“不限设备”“晚高峰不降速”，年付小包也大多在百元以内。真正能区分它们的信息——每 GB 实际花多少钱、订阅链接怎么拿、能不能退款、品牌运营了多久、有没有停运记录——分散在各家的套餐页和社区讨论里，很难放在一起比较。</p>
+    <p>机场综合想做的，是把这些可以核对的事实整理到同一个口径下，并把不能核对的部分如实标出来。</p>
+  </section>
+  <section class="section" aria-labelledby="what">
+    <h2 id="what">网站有什么</h2>
+    <ul>
+      <li><a href="/providers/">{providerCount} 家品牌资料库</a>，每家都有独立档案。</li>
+      <li><a href="/pricing/">价格比较中心</a>：全部套餐的月付、年付折月价与每 GB 成本。</li>
+      <li><a href="/ranking/">年度排行榜</a>：{providerCount} 家编辑推荐顺序，前 12 家附四级分级。</li>
+      <li><a href="/risk/">风险预警档案</a>：{publishedRecords.length} 条附原始来源的停运、失联与业务调整记录。</li>
+      <li>线路、客户端、价格与风险知识的<a href="/articles/">原创文章</a>和专题。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="how">
+    <h2 id="how">资料怎样来、怎样标注</h2>
+    <p>品牌资料来自站长提供的品牌资料库，{site.dataCheckedAt} 核对。品牌自述的内容标为“品牌宣称”，品牌方提供的测试记录注明来源与日期并说明未经本站复核，缺失的字段写“暂无资料”。本站目前没有做过自己的测试，所以不发布评分。详见<a href="/methodology/">测评标准</a>与<a href="/sources/">资料来源</a>。</p>
+  </section>
+  <section class="section" aria-labelledby="money">
+    <h2 id="money">网站靠什么运营</h2>
+    <p>本站收录的品牌都带有推广链接，读者通过这些链接注册或购买时，本站可能获得返利，这是网站的收入来源。榜单的先后由编辑确定，本站与榜单内的品牌都存在这种关系，因此榜单不应被理解为独立测评。推广链接的标注方式见<a href="/disclosure/">利益披露</a>。本站不接受付费发布风险记录，也不接受付费撤下风险记录。</p>
+  </section>
+  <section class="section" aria-labelledby="not">
+    <h2 id="not">本站不是什么</h2>
+    <ul>
+      <li>不是政府机构、行业协会或任何官方认证机构，也不是独立的第三方评测机构。</li>
+      <li>不是任何机场品牌的官网或代理，不提供购买、客服或退款服务。</li>
+      <li>内容不构成任何保证；价格与优惠以品牌结算页为准。请遵守所在国家或地区的法律法规及相关平台的服务条款。</li>
+    </ul>
+    <p>作者介绍见<a href={site.author.path}>凯文</a>，反馈请见<a href="/contact/">联系方式</a>。</p>
+  </section>
+</SimplePage>

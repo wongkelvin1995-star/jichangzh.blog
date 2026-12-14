@@ -1,0 +1,23 @@
+---
+import type { FaqItem } from '../lib/faq';
+interface Props {
+  items: { q: string; a: string; id?: string }[] | FaqItem[];
+  title?: string;
+  id?: string;
+}
+const { items, title = '常见问题', id = 'faq' } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <section class="section" aria-labelledby={id}>
+      <h2 id={id}>{title}</h2>
+      {items.map((f) => (
+        <div class="faq-item" id={f.id ? `q-${f.id}` : undefined}>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
+    </section>
+  )
+}

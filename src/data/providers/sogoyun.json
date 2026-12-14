@@ -1,0 +1,201 @@
+{
+  "slug": "sogoyun",
+  "sourceOrder": 17,
+  "name": "Sogo云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "SOGO Cloud",
+  "logo": "/images/brands/sogoyun-logo-icon.webp",
+  "affiliateUrl": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM",
+  "relationship": "affiliate",
+  "founded": "2026 年",
+  "positioning": "IEPL 专线机场，入门 ¥25 含 150 GB，另有 4 档不限时流量包",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "55",
+    "nodeNote": "香港 20、台湾 5、日本 10、新加坡 10、美国 10（其他地区需联系客服增加）",
+    "lineType": "IEPL 专线 + 三网 BGP 优化",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、主流软路由",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "基础版",
+      "trafficGB": 150,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 25,
+        "quarter": 65,
+        "halfyear": 120,
+        "year": 250
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "优选版",
+      "trafficGB": 350,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 45,
+        "quarter": 125,
+        "halfyear": 245,
+        "year": 485
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "强化版",
+      "trafficGB": 550,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 80,
+        "quarter": 230,
+        "halfyear": 450,
+        "year": 850
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "顶配版",
+      "trafficGB": 1100,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 150,
+        "quarter": 440,
+        "halfyear": 870,
+        "year": 1750
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "小包·年付版",
+      "trafficGB": 60,
+      "trafficUnit": "30days",
+      "prices": {
+        "year": 98
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "基础餐不限时版",
+      "trafficGB": 120,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 120
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "优选餐不限时版",
+      "trafficGB": 250,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 220
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "强化餐不限时版",
+      "trafficGB": 500,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 450
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "至尊餐不限时版",
+      "trafficGB": 1000,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 850
+      },
+      "note": null
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "每 30 天刷新流量",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO Max、Hulu、YouTube Premium",
+    "ai": "ChatGPT、Claude、Midjourney",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "SOGO10000",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（基础版、优选版、强化版、顶配版）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "工单",
+    "hours": "24 小时在线客服",
+    "refund": "不支持退款",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "IEPL 专线 + 三网 BGP 优化",
+    "全节点 1x 倍率",
+    "支持主流软路由"
+  ],
+  "suitableFor": [
+    "多设备用户",
+    "偶尔使用的人",
+    "需要软路由的人"
+  ],
+  "limitations": [
+    "不支持退款",
+    "无免费试用",
+    "其他地区需联系客服增加",
+    "订阅链接不在用户中心直接显示，需联系客服获取",
+    "节点测速：暂无测试记录"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

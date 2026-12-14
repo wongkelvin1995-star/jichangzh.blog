@@ -1,0 +1,199 @@
+{
+  "slug": "yifanyun",
+  "sourceOrder": 25,
+  "name": "一翻云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "1fly",
+  "logo": "/images/brands/yifanyun-logo-icon.webp",
+  "affiliateUrl": "https://wzjc.1flyunaff.cc/#/?code=6kvuXWSh",
+  "relationship": "affiliate",
+  "founded": "2026 年 4 月",
+  "positioning": "全 IEPL 专线、超低单价机场，轻享版 ¥20/月含 150 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "英国"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "共 6 个地区，50+ 个节点",
+    "lineType": "全 IEPL 专线",
+    "protocols": [
+      "Hysteria 2",
+      "VLESS-Reality",
+      "Shadowsocks（SS）"
+    ],
+    "multiplier": "以各节点实际标注及官方说明为准"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、Linux、路由器",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "轻享版",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 20,
+        "quarter": 55,
+        "halfyear": 98,
+        "year": 168,
+        "twoyear": 298,
+        "threeyear": 398
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "舒享版",
+      "trafficGB": 350,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 35,
+        "quarter": 98,
+        "halfyear": 178,
+        "year": 298,
+        "twoyear": 538,
+        "threeyear": 698
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "尊享版",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 55,
+        "quarter": 155,
+        "halfyear": 288,
+        "year": 498,
+        "twoyear": 888,
+        "threeyear": 1188
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "极致版",
+      "trafficGB": 1200,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 95,
+        "quarter": 268,
+        "halfyear": 498,
+        "year": 888,
+        "twoyear": 1588,
+        "threeyear": 2188
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "98¥·年付小包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 98,
+        "twoyear": 188,
+        "threeyear": 268
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "轻享版·不限时包",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 100
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "舒享版·不限时包",
+      "trafficGB": 250,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 200
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "尊享版·不限时包",
+      "trafficGB": 500,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 400
+      },
+      "note": "流量不过期，用完为止"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "不限速，官方称单节点 2Gbps、晚高峰 0 丢包"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu、TikTok（使用原生住宅 IP）",
+    "ai": "ChatGPT、Copilot、Gemini",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "1FLYYUN",
+    "discount": "9 折",
+    "appliesTo": "四个常规套餐全部周期，以及三个不限时包（使用限制：新用户专享）",
+    "excludes": "98¥·年付小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "Telegram 客服（https://t.me/yifancloud）、在线客服；Telegram 频道：https://t.me/yifan_cloud",
+    "hours": null,
+    "refund": "根据具体套餐及购买条款执行，特殊情况可联系官方客服协商处理",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信支付、USDT（以实际结算页面为准）"
+  },
+  "strengths": [
+    "轻享版每 GB 约 ¥0.13，长周期最长三年付，不限时包永久不过期"
+  ],
+  "suitableFor": [
+    "看重每 GB 单价的人",
+    "多设备与重度流量用户",
+    "偶尔使用的人"
+  ],
+  "limitations": [
+    "无免费试用",
+    "优惠码新用户专享",
+    "优惠码不适用：98¥·年付小包",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

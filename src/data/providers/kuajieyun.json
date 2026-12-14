@@ -1,0 +1,195 @@
+{
+  "slug": "kuajieyun",
+  "sourceOrder": 15,
+  "name": "跨界云",
+  "fullName": null,
+  "aliases": [
+    "跨界"
+  ],
+  "nameEn": "KuaJie",
+  "logo": "/images/brands/kuajieyun-logo-icon.webp",
+  "affiliateUrl": "https://vip02.kuajieaff.com/#/?code=RRYaGiux",
+  "relationship": "affiliate",
+  "founded": "2023 年",
+  "positioning": "大流量 IPLC 专线机场，顶档每月 1800 GB 月付 ¥130，入门 ¥20 含 120 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 10（2026-07-19 测速图）",
+    "lineType": "IPLC 专线",
+    "protocols": [
+      "VLESS",
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "multiplier": "所有节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限登录设备数",
+    "platforms": "Windows 10 及以上、macOS 10.15 及以上、iOS 12.0 及以上、Android 5.0 及以上",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "轻云 Lite",
+      "trafficGB": 120,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 20,
+        "quarter": 54,
+        "year": 192
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "跃云 Leap",
+      "trafficGB": 330,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 40,
+        "year": 384
+      },
+      "note": "没有季付"
+    },
+    {
+      "group": "周期套餐",
+      "name": "凌云 Soar",
+      "trafficGB": 830,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 90,
+        "year": 864
+      },
+      "note": "没有季付"
+    },
+    {
+      "group": "周期套餐",
+      "name": "无界 Infinity",
+      "trafficGB": 1800,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 130,
+        "year": 1248
+      },
+      "note": "没有季付"
+    },
+    {
+      "group": "年付小包",
+      "name": "跨界年付版",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "周期套餐从购买日起按月重置流量，未用完的流量不结转到下月",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Hulu、HBO、Disney+、DAZN",
+    "ai": "ChatGPT、Gemini、Claude",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "kuajie",
+    "discount": "8 折",
+    "appliesTo": "全部周期套餐",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "在线客服",
+    "hours": "上班时间可咨询",
+    "refund": "可通过工单申请，以客服答复为准",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信"
+  },
+  "strengths": [
+    "每 GB 单价低",
+    "所有节点 1x 倍率",
+    "不限设备",
+    "不限速"
+  ],
+  "suitableFor": [
+    "流量用得多的人",
+    "多设备用户",
+    "想先小额试用的人"
+  ],
+  "limitations": [
+    "跃云 Leap、凌云 Soar、无界 Infinity 没有季付",
+    "无免费试用",
+    "客服时间：上班时间可咨询",
+    "优惠码使用限制：新用户专享",
+    "订阅链接不在用户中心直接显示，需联系客服获取",
+    "异常节点：台湾 TWN03 节点速度为 0",
+    "测速读数反映节点带宽上限，不代表日常使用速度"
+  ],
+  "testRecords": [
+    {
+      "kind": "connectivity",
+      "label": "品牌方检测",
+      "provider": "品牌方提供",
+      "date": "2026-07-19",
+      "timeWindow": "16:07",
+      "location": null,
+      "content": "50 个节点",
+      "headline": "YouTube 50/50 解锁，Netflix 50/50 解锁，Disney+ 50/50 解锁",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    },
+    {
+      "kind": "speedtest",
+      "label": "品牌方提供测速",
+      "provider": "品牌方提供",
+      "date": "2026-07-19",
+      "timeWindow": "16:18",
+      "location": "珠海联通 9 Gbps 测试线路",
+      "content": "香港（15 个节点）：平均速度中位数 514 MB/s（约 4,116 Mbps），TLS 延迟中位数 107 ms；台湾（5 个节点）：平均速度中位数 68 MB/s（约 544 Mbps），TLS 延迟中位数 173 ms；日本（10 个节点）：平均速度中位数 137 MB/s（约 1,099 Mbps），TLS 延迟中位数 137 ms；新加坡（10 个节点）：平均速度中位数 205 MB/s（约 1,641 Mbps），TLS 延迟中位数 93 ms；美国（10 个节点）：平均速度中位数 12 MB/s（约 96 Mbps），TLS 延迟中位数 245 ms；异常节点：台湾 TWN03 节点速度为 0；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+      "headline": "测试节点：共 50 个",
+      "metric": null,
+      "protocol": null,
+      "regions": null,
+      "summary": null,
+      "timeouts": [],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

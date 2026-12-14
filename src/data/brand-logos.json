@@ -1,0 +1,506 @@
+{
+  "note": "品牌标志来源：站长于 2026-12-12 提供（桌面 LOGO 文件夹，原件备份在 source-materials/logos/2026-12-12/）。iconBox 为方形图标的裁切区域 [x, y, 宽, 高]；bannerBox 为横幅的裁切区域，省略则使用整张图；compose 为从原图取多个区域拼成横幅。",
+  "receivedAt": "2026-12-12",
+  "logos": {
+    "lingdongyun": {
+      "file": "01_灵动云.webp",
+      "en": "LingDongYun",
+      "iconBox": [
+        66,
+        66,
+        236,
+        236
+      ],
+      "icon": "/images/brands/lingdongyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/lingdongyun-logo.webp",
+      "bannerWidth": 799,
+      "bannerHeight": 400,
+      "og": "/images/og/lingdongyun.jpg"
+    },
+    "muguang": {
+      "file": "02_暮光加速.webp",
+      "en": "Twilight",
+      "iconBox": [
+        95,
+        35,
+        335,
+        330
+      ],
+      "icon": "/images/brands/muguang-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/muguang-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 267,
+      "og": "/images/og/muguang.jpg"
+    },
+    "weifeng": {
+      "file": "03_微风网络_Breezenet.webp",
+      "en": "Breezenet",
+      "iconBox": [
+        14,
+        36,
+        128,
+        128
+      ],
+      "icon": "/images/brands/weifeng-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/weifeng-logo.webp",
+      "bannerWidth": 337,
+      "bannerHeight": 205,
+      "og": "/images/og/weifeng.jpg"
+    },
+    "flycat": {
+      "file": "04_飞猫云.webp",
+      "en": "FlyCat",
+      "iconBox": [
+        55,
+        15,
+        510,
+        380
+      ],
+      "icon": "/images/brands/flycat-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/flycat-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 267,
+      "og": "/images/og/flycat.jpg"
+    },
+    "dalaoyun": {
+      "file": "05_大佬云.webp",
+      "en": "DaLaoYun",
+      "iconBox": [
+        68,
+        90,
+        234,
+        234
+      ],
+      "icon": "/images/brands/dalaoyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/dalaoyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 400,
+      "og": "/images/og/dalaoyun.jpg"
+    },
+    "flyv": {
+      "file": "06_飞V.webp",
+      "en": "FlyV",
+      "iconBox": [
+        52,
+        68,
+        236,
+        236
+      ],
+      "compose": {
+        "width": 720,
+        "height": 260,
+        "parts": [
+          {
+            "box": [
+              52,
+              68,
+              236,
+              236
+            ],
+            "left": 14,
+            "top": 12
+          },
+          {
+            "box": [
+              362,
+              40,
+              346,
+              92
+            ],
+            "left": 300,
+            "top": 84
+          }
+        ]
+      },
+      "note": "原图为带标语与按钮的广告横幅，横幅只取 V 图标与“飞V / FlyV”字标重新拼合",
+      "icon": "/images/brands/flyv-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/flyv-logo.webp",
+      "bannerWidth": 720,
+      "bannerHeight": 260,
+      "og": "/images/og/flyv.jpg"
+    },
+    "yinxingren": {
+      "file": "07_隐形人.webp",
+      "en": "Invisible",
+      "iconBox": [
+        0,
+        0,
+        400,
+        400
+      ],
+      "light": true,
+      "icon": "/images/brands/yinxingren-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/yinxingren-logo.webp",
+      "bannerWidth": 400,
+      "bannerHeight": 400,
+      "og": "/images/og/yinxingren.jpg"
+    },
+    "langwang": {
+      "file": "08_浪网_WaveNet.webp",
+      "en": "WaveNet",
+      "iconBox": [
+        58,
+        38,
+        326,
+        326
+      ],
+      "icon": "/images/brands/langwang-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/langwang-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 343,
+      "og": "/images/og/langwang.jpg"
+    },
+    "wuyou": {
+      "file": "09_无忧.webp",
+      "en": "Wuyou Link",
+      "iconBox": [
+        432,
+        68,
+        336,
+        331
+      ],
+      "icon": "/images/brands/wuyou-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/wuyou-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/wuyou.jpg"
+    },
+    "firefly": {
+      "file": "10_Firefly.webp",
+      "en": "Firefly",
+      "iconBox": [
+        285,
+        120,
+        140,
+        180
+      ],
+      "bannerBox": [
+        260,
+        105,
+        680,
+        210
+      ],
+      "note": "横幅裁去四角的装饰小字",
+      "icon": "/images/brands/firefly-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/firefly-logo.webp",
+      "bannerWidth": 680,
+      "bannerHeight": 210,
+      "og": "/images/og/firefly.jpg",
+      "bg": "#0b0c10"
+    },
+    "quanqiuyun": {
+      "file": "11_全球云.webp",
+      "en": "QuanQiYun",
+      "iconBox": [
+        110,
+        48,
+        254,
+        254
+      ],
+      "icon": "/images/brands/quanqiuyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/quanqiuyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 323,
+      "og": "/images/og/quanqiuyun.jpg"
+    },
+    "weituyun": {
+      "file": "12_唯兔云_V2云.webp",
+      "en": "WeiTuYun",
+      "iconBox": [
+        62,
+        84,
+        244,
+        244
+      ],
+      "icon": "/images/brands/weituyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/weituyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 400,
+      "og": "/images/og/weituyun.jpg"
+    },
+    "lingmao": {
+      "file": "13_灵猫.webp",
+      "en": "LingMao",
+      "iconBox": [
+        12,
+        44,
+        122,
+        122
+      ],
+      "icon": "/images/brands/lingmao-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/lingmao-logo.webp",
+      "bannerWidth": 338,
+      "bannerHeight": 212,
+      "og": "/images/og/lingmao.jpg"
+    },
+    "shanyue": {
+      "file": "14_闪跃_FlashLeap.webp",
+      "en": "FlashLeap",
+      "iconBox": [
+        14,
+        44,
+        124,
+        124
+      ],
+      "icon": "/images/brands/shanyue-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/shanyue-logo.webp",
+      "bannerWidth": 337,
+      "bannerHeight": 212,
+      "og": "/images/og/shanyue.jpg"
+    },
+    "tiziyun": {
+      "file": "15_梯子云_LadderCloud.webp",
+      "en": "TiZiYun",
+      "iconBox": [
+        65,
+        75,
+        184,
+        184
+      ],
+      "icon": "/images/brands/tiziyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/tiziyun-logo.webp",
+      "bannerWidth": 669,
+      "bannerHeight": 334,
+      "og": "/images/og/tiziyun.jpg"
+    },
+    "xingdaomeng": {
+      "file": "16_星岛梦_StarDream.webp",
+      "en": "StarDream",
+      "iconBox": [
+        18,
+        30,
+        274,
+        274
+      ],
+      "icon": "/images/brands/xingdaomeng-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/xingdaomeng-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/xingdaomeng.jpg"
+    },
+    "guangsuyun": {
+      "file": "17_光速云_LightSpeed.webp",
+      "en": "LightSpeed",
+      "iconBox": [
+        50,
+        40,
+        350,
+        260
+      ],
+      "icon": "/images/brands/guangsuyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/guangsuyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/guangsuyun.jpg"
+    },
+    "u1s1": {
+      "file": "18_U1S1_有一说一.webp",
+      "en": "U1S1",
+      "iconBox": [
+        68,
+        22,
+        304,
+        304
+      ],
+      "icon": "/images/brands/u1s1-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/u1s1-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/u1s1.jpg"
+    },
+    "jilianyun": {
+      "file": "19_极连云.webp",
+      "en": "Jilian Cloud",
+      "iconBox": [
+        95,
+        55,
+        325,
+        230
+      ],
+      "icon": "/images/brands/jilianyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/jilianyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/jilianyun.jpg"
+    },
+    "guangnianti": {
+      "file": "20_光年梯.webp",
+      "en": "GuangNianTi",
+      "iconBox": [
+        20,
+        25,
+        400,
+        290
+      ],
+      "icon": "/images/brands/guangnianti-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/guangnianti-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/guangnianti.jpg"
+    },
+    "sogoyun": {
+      "file": "21_Sogo云.webp",
+      "en": "Sogo",
+      "iconBox": [
+        72,
+        42,
+        336,
+        336
+      ],
+      "icon": "/images/brands/sogoyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/sogoyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 267,
+      "og": "/images/og/sogoyun.jpg"
+    },
+    "yuzhouyun": {
+      "file": "22_宇宙云_YuZhou.webp",
+      "en": "YuZhou",
+      "iconBox": [
+        60,
+        45,
+        350,
+        270
+      ],
+      "icon": "/images/brands/yuzhouyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/yuzhouyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/yuzhouyun.jpg"
+    },
+    "ermaoyun": {
+      "file": "23_二猫云_2mao.webp",
+      "en": "2mao",
+      "iconBox": [
+        78,
+        20,
+        296,
+        296
+      ],
+      "icon": "/images/brands/ermaoyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/ermaoyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/ermaoyun.jpg"
+    },
+    "yifanyun": {
+      "file": "24_一翻云_1fly.webp",
+      "en": "1fly",
+      "iconBox": [
+        60,
+        55,
+        350,
+        250
+      ],
+      "icon": "/images/brands/yifanyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/yifanyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/yifanyun.jpg"
+    },
+    "bianyuan": {
+      "file": "25_边缘节点_EdgeNova.webp",
+      "en": "EdgeNova",
+      "iconBox": [
+        98,
+        32,
+        312,
+        340
+      ],
+      "icon": "/images/brands/bianyuan-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/bianyuan-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 267,
+      "og": "/images/og/bianyuan.jpg"
+    },
+    "kexinyun": {
+      "file": "26_可信云.webp",
+      "en": "Kosing",
+      "iconBox": [
+        92,
+        26,
+        272,
+        306
+      ],
+      "icon": "/images/brands/kexinyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/kexinyun-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/kexinyun.jpg"
+    },
+    "sujie": {
+      "file": "27_速界_SuJie.webp",
+      "en": "SuJie",
+      "iconBox": [
+        78,
+        30,
+        404,
+        280
+      ],
+      "icon": "/images/brands/sujie-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/sujie-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/sujie.jpg"
+    },
+    "kuaili": {
+      "file": "28_快狸_KuaiLi.webp",
+      "en": "KuaiLi",
+      "iconBox": [
+        62,
+        26,
+        288,
+        304
+      ],
+      "icon": "/images/brands/kuaili-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/kuaili-logo.webp",
+      "bannerWidth": 800,
+      "bannerHeight": 266,
+      "og": "/images/og/kuaili.jpg"
+    },
+    "kuajieyun": {
+      "file": "29_跨界.webp",
+      "en": "KuaJieYun",
+      "iconBox": [
+        14,
+        44,
+        124,
+        124
+      ],
+      "icon": "/images/brands/kuajieyun-logo-icon.webp",
+      "iconSize": 160,
+      "banner": "/images/brands/kuajieyun-logo.webp",
+      "bannerWidth": 337,
+      "bannerHeight": 212,
+      "og": "/images/og/kuajieyun.jpg"
+    }
+  }
+}

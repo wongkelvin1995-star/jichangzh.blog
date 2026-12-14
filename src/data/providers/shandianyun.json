@@ -1,0 +1,173 @@
+{
+  "slug": "shandianyun",
+  "sourceOrder": 31,
+  "name": "闪电云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "ShanDian",
+  "logo": null,
+  "affiliateUrl": "https://a01vipaff.shandianshuaff.com/#/?code=SEVGoCjd",
+  "relationship": "affiliate",
+  "founded": "2026 年 9 月上线",
+  "positioning": "低价入门机场，最低月付 ¥19.9 含 100 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "共 5 个地区，60 个节点",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "闪电鼠·性价版",
+      "trafficGB": 100,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 19.9
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "入门尝鲜包",
+      "trafficGB": 120,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 22
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "轻快版",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "进阶畅玩",
+      "trafficGB": 250,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 40
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "尊享大流量",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 70
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "年付小包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "短期套餐",
+      "name": "新手体验",
+      "trafficGB": null,
+      "trafficUnit": "other",
+      "prices": {
+        "day": 1.9
+      },
+      "note": "新手体验：¥1.9/天"
+    },
+    {
+      "group": "短期套餐",
+      "name": "标准套餐",
+      "trafficGB": null,
+      "trafficUnit": "other",
+      "prices": {
+        "week": 9.9
+      },
+      "note": "标准套餐：¥9.9/周"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": null,
+    "ai": "ChatGPT",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "sd88",
+    "discount": "8 折",
+    "appliesTo": "月付套餐 ¥19.9 起——闪电鼠·性价版（¥19.9/月）、入门尝鲜包（¥22/月）、轻快版（¥25/月）、进阶畅玩（¥40/月）、尊享大流量（¥70/月），具体以结算页为准；年付小包与按天、按周的短期套餐是否适用需联系客服核对",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "Crisp 在线客服、工单",
+    "hours": null,
+    "refund": "退款条款未公开",
+    "trial": "相关试用服务及价格需联系客服进行核对",
+    "payment": "支付宝、USDT；微信支付是否可用请咨询客服"
+  },
+  "strengths": [
+    "最低月付 ¥19.9（100 GB），不限设备"
+  ],
+  "suitableFor": [
+    "预算有限想先试一个月的人",
+    "多设备用户",
+    "用量不大想年付的人"
+  ],
+  "limitations": [
+    "退款条款未公开",
+    "防骗提醒：与「星岛梦」（原 ThunderMouse）不是同一家",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

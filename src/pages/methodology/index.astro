@@ -1,0 +1,108 @@
+---
+import SimplePage from '../../components/SimplePage.astro';
+import site from '../../data/site.json';
+import dims from '../../data/rankings/dimensions.json';
+import { providers, stats, latencyRecords } from '../../lib/providers';
+
+const url = '/methodology/';
+const N = providers.length;
+const latencyN = providers.reduce((n, p) => n + latencyRecords(p).length, 0);
+const toc = [
+  { id: 'principles', text: '基本原则' },
+  { id: 'framework', text: '七大维度与权重' },
+  { id: 'rules', text: '各维度的计算规则' },
+  { id: 'data', text: '数据从哪里来、怎样标注' },
+  { id: 'why-no-score', text: '为什么本年度不发布总分' },
+  { id: 'editorial', text: '编辑推荐顺序与测试排名' },
+  { id: 'next', text: '补齐数据的计划' },
+];
+---
+
+<SimplePage url={url} kicker="测评标准" toc={toc} lede={`机场综合用 100 分制、七个维度来衡量一家机场。每个维度都有能照着执行的计算规则，但规则只在数据齐备时使用：本年度只有“套餐价格与性价比”一项数据齐全，所以全站不发布总分。`}>
+  <section class="section" aria-labelledby="principles">
+    <h2 id="principles">基本原则</h2>
+    <ol>
+      <li><strong>分数必须指向数据。</strong>每一分都要能对应到具体的记录、日期和来源，没有数据的维度不评分，标注为“数据收集中”。</li>
+      <li><strong>缺失不补。</strong>缺数据的维度不给默认分，不取平均，也不参照同类品牌估算。</li>
+      <li><strong>不同条件的数据不比较。</strong>测试时段、地点、运营商或工具不同的记录，不放在一起排先后。</li>
+      <li><strong>品牌宣称与测试结果分开。</strong>线路类型、解锁列表、“晚高峰不降速”之类的说法，标为品牌宣称，不计入得分。</li>
+      <li><strong>商业关系不影响分数。</strong>推广返利的有无和高低不进入任何公式。</li>
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="framework">
+    <h2 id="framework">{site.year}年评判优秀机场的七大维度与权重</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="七大维度与权重">
+      <table>
+        <thead><tr><th scope="col">评判维度</th><th scope="col" class="num">权重</th><th scope="col">衡量什么</th><th scope="col">本年度数据</th></tr></thead>
+        <tbody>
+          {dims.dimensions.map((d) => (
+            <tr><th scope="row">{d.name}</th><td class="num">{d.weight}</td><td>{d.basis}</td><td><span class:list={['badge', d.statusTone]}>{d.status}</span> {d.statusNote}</td></tr>
+          ))}
+          <tr><th scope="row">合计</th><td class="num">100</td><td colspan="2">七个维度全部评估后才给出总分。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>权重反映的是对多数读者的重要程度：连接稳不稳、晚上能不能用、花多少钱，占了 65 分；线路、客户端、运营与售后各 10 分；出口 IP 只影响一部分使用场景，占 5 分。不同用途的读者可以按自己的情况调整侧重，例如主要使用 AI 工具的读者应更看重出口 IP 与稳定性。</p>
+  </section>
+
+  <section class="section" aria-labelledby="rules">
+    <h2 id="rules">各维度的计算规则与数据要求</h2>
+    {dims.dimensions.map((d) => (
+      <>
+        <h3>{d.name}（{d.weight} 分）</h3>
+        <p><strong>计算规则：</strong>{d.rule}</p>
+        <p><strong>所需数据：</strong>{d.needs}</p>
+      </>
+    ))}
+    <h3>通用公式</h3>
+    <ul>
+      <li>节点在线率 = 成功检测次数 ÷ 有效检测总次数 × 100%。</li>
+      <li>每 GB 成本 = 套餐实际费用 ÷ 对应周期内可使用的总流量。</li>
+      <li>年付折月价 = 实际年付金额 ÷ 12。</li>
+      <li>不同付款周期、设备数量、流量重置规则及优惠条件分别记录；一次性流量包不与按月重置的套餐比较每 GB 成本。</li>
+      <li>clamp(x, 0, 1) 表示把结果限制在 0 到 1 之间。</li>
+    </ul>
+    <p>需要说明的是：IPLC 或 IEPL 只是线路类型的标签，本框架不会因为品牌写了“专线”就给分，也不认为任何线路能保证不断连。</p>
+  </section>
+
+  <section class="section" aria-labelledby="data">
+    <h2 id="data">数据从哪里来、怎样标注</h2>
+    <p>{N} 家品牌的资料来自站长提供的品牌资料库，{site.dataCheckedAt} 核对。每个字段按下列状态标注：</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="资料状态">
+      <table>
+        <thead><tr><th scope="col">状态</th><th scope="col">含义</th><th scope="col">页面上怎样呈现</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">资料库已核对</th><td>价格、套餐、优惠码等由站长核对过的字段</td><td>正常显示，注明核对日期</td></tr>
+          <tr><th scope="row">品牌宣称</th><td>线路类型、解锁列表、适用人群等品牌自述</td><td>注明“品牌宣称”，不作为推荐依据</td></tr>
+          <tr><th scope="row">历史记录（未复核）</th><td>品牌方提供或资料库登记的延迟、测速、连通性记录</td><td>注明提供方、日期、时段与局限</td></tr>
+          <tr><th scope="row">暂无资料</th><td>资料库中缺失的字段</td><td>写“暂无资料”，不推测填充</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>{stats.complete === N ? `品牌资料库目前全部 ${N} 家都没有缺失字段。` : `品牌资料库目前有 ${stats.complete} 家没有缺失字段，${stats.partial} 家缺失 4 项以上。`}测试类记录共涉及 {stats.withTestRecords} 家品牌，其中客户端节点延迟记录 {latencyN} 份，全部来自品牌方，取自一天中的不同时段。各类数据的出处见<a href="/sources/">资料来源</a>。</p>
+  </section>
+
+  <section class="section" aria-labelledby="why-no-score">
+    <h2 id="why-no-score">为什么本年度不发布总分</h2>
+    <p>按上面的规则，节点稳定性（25 分）和晚高峰表现（20 分）都需要连续监测数据，而本站目前没有任何品牌的连续记录；线路、客户端、出口 IP 三项也缺少可验证的测量。七个维度里只有价格一项可以完整计算。</p>
+    <p>在这种情况下给出“9.6 分”或“99.9% 在线率”，只能靠估计或照抄宣传，这正是本站要避免的。因此本年度的做法是：把能换算的价格数据完整公开（见<a href="/pricing/">机场价格比较</a>），其余维度标注为“数据收集中”或“部分公开”，不给分。</p>
+  </section>
+
+  <section class="section" aria-labelledby="editorial">
+    <h2 id="editorial">编辑推荐顺序与测试排名的区别</h2>
+    <p><a href="/ranking/">年度机场排行榜</a>上 {N} 家品牌的先后是编辑推荐顺序（沿用站长资料库的原始排名），首页的 TOP 12 是其中前 12 位，S+、S、A+、A 四级也是编辑分类。它们没有经过上面的打分公式，也不是测试成绩。本站与资料库中的全部品牌都存在推广返利关系，详见<a href="/disclosure/">利益披露</a>。</p>
+    <p>两者会始终分开展示：将来有了符合要求的测试数据，本站会另行发布“测试成绩榜”，并在同一位置注明它与编辑推荐顺序的差异，而不是悄悄改写推荐顺序。</p>
+  </section>
+
+  <section class="section" aria-labelledby="next">
+    <h2 id="next">补齐数据的计划</h2>
+    <ul>
+      <li>测试记录要满足：注明日期、时段、地点、运营商、设备、客户端版本、测试工具、节点与样本次数，并保留原始截图或日志。</li>
+      <li>延迟与在线率改为连续监测，至少 30 天，覆盖晚高峰与低峰两个时段。</li>
+      <li>所有品牌在相同条件下测试，结果无论好坏都公开。</li>
+      <li>数据到位后，先单独发布分项结果，再在七个维度都满足要求时发布总分。</li>
+    </ul>
+    <p>这些工作完成之前，本页的规则保持公开，读者可以用它自行判断各品牌的资料，也可以参考<a href="/topics/stable-nodes/">稳定节点研究</a>里的自查方法。</p>
+  </section>
+</SimplePage>

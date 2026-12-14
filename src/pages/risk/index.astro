@@ -1,0 +1,160 @@
+---
+import SimplePage from '../../components/SimplePage.astro';
+import RiskCard from '../../components/RiskCard.astro';
+import site from '../../data/site.json';
+import {
+  publishedRecords, recordsOfYear, riskYears, STATUS, EVIDENCE, pendingCount, pendingNote, riskUpdatedAt, archivePath,
+} from '../../lib/risk';
+
+const url = '/risk/';
+const r2026 = recordsOfYear(2026);
+const byStatus = Object.entries(STATUS)
+  .map(([k, v]) => ({ k, v, n: publishedRecords.filter((r) => r.status === k).length }))
+  .filter((x) => x.n > 0);
+const byEvidence = Object.entries(EVIDENCE)
+  .map(([k, v]) => ({ k, v, n: publishedRecords.filter((r) => r.evidence === k).length }))
+  .filter((x) => x.n > 0);
+const detailHref = (r: (typeof publishedRecords)[number]) => (r.year === 2026 ? `#${r.id}` : `${archivePath(r.year)}#${r.id}`);
+const toc = [
+  { id: 'intro', text: '档案说明' },
+  { id: 'overview', text: '记录概况' },
+  { id: 'table', text: '跑路机场名单查询' },
+  { id: 'records-2026', text: `${site.year} 年度记录详情` },
+  { id: 'archive', text: '历史档案与相关指南' },
+];
+---
+
+<SimplePage url={url} kicker="Airport Risk Intelligence Center" toc={toc} lede={`这份跑路机场档案按证据等级整理已经停止运营、长期失联、业务调整以及需要继续观察的品牌记录。每条记录都附有原始来源与核查日期；没有证据的传闻、短期维护或临时故障，不会被认定为跑路。`} schemaType="CollectionPage" sidebar="lite">
+  <section class="section" aria-labelledby="intro">
+    <h2 id="intro">档案说明</h2>
+    <p>随着网络代理服务市场不断变化，部分品牌可能因业务调整、经营困难、技术故障或其他原因停止提供服务。机场综合通过公开停运公告、历史运营资料、社区原始反馈及相关证据，整理已经停止运营、出现长期服务异常以及需要进一步观察的品牌信息，帮助读者识别历史停运品牌、避免误入仿冒网站，并提高对资金及账户安全的风险意识。</p>
+    <div class="note warn">
+      <ul>
+        <li><strong>官方确认停运与失联是两回事。</strong>只有运营方发布了公告的记录才标为“官方公告停运”；没有公告、只是长期无法访问的，标为“长期失联记录”。本站不使用诈骗、卷款等定性措辞。</li>
+        <li><strong>社区报告不是定论。</strong>单一来源的记录一律标为“待进一步核实”。</li>
+        <li><strong>未收录不代表安全。</strong>{pendingNote}</li>
+        <li><strong>同名混淆很常见。</strong>许多记录附有“同名与识别”提示，请按域名与官方频道核对，不要据此判断名称相近的其他服务。</li>
+        <li>历史停运品牌不提供任何购买、充值或注册链接。记录有误，请通过<a href="/risk/corrections/">更正资料提交入口</a>反馈。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="overview">
+    <h2 id="overview">记录概况</h2>
+    <p class="section-sub">共公开 {publishedRecords.length} 条记录，档案更新于 {riskUpdatedAt}。</p>
+    <div class="grid c2">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="按状态统计">
+        <table>
+          <caption>按记录状态</caption>
+          <thead><tr><th scope="col">状态</th><th scope="col" class="num">记录数</th></tr></thead>
+          <tbody>{byStatus.map((s) => <tr><th scope="row"><span class:list={['badge', s.v.tone]}>{s.k} {s.v.label}</span></th><td class="num">{s.n}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="按证据等级统计">
+        <table>
+          <caption>按证据等级</caption>
+          <thead><tr><th scope="col">证据等级</th><th scope="col" class="num">记录数</th></tr></thead>
+          <tbody>{byEvidence.map((s) => <tr><th scope="row">{s.k} {s.v.label}</th><td class="num">{s.n}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </div>
+    <p>状态与证据等级的完整定义见<a href="/risk/methodology/">风险档案核查标准</a>。</p>
+  </section>
+
+  <section class="section" aria-labelledby="table">
+    <h2 id="table">跑路机场名单查询</h2>
+    <p class="section-sub">可按品牌名搜索，按年份、状态、证据等级筛选；点击表头按时间排序。筛选只在本页生效。</p>
+    <div class="table-tools" data-filter="risk-table">
+      <label>品牌名称<input type="search" data-filter-text placeholder="输入品牌名或别名" /></label>
+      <label>年份
+        <select data-filter-attr="year">
+          <option value="">全部年份</option>
+          {riskYears.map((y) => <option value={String(y)}>{y}</option>)}
+        </select>
+      </label>
+      <label>记录状态
+        <select data-filter-attr="status">
+          <option value="">全部状态</option>
+          {byStatus.map((s) => <option value={s.k}>{s.k} {s.v.label}</option>)}
+        </select>
+      </label>
+      <label>证据等级
+        <select data-filter-attr="evidence">
+          <option value="">全部等级</option>
+          {byEvidence.map((s) => <option value={s.k}>{s.k} {s.v.label}</option>)}
+        </select>
+      </label>
+      <label>恢复情况
+        <select data-filter-attr="recovered">
+          <option value="">全部</option>
+          <option value="yes">有恢复或迁移记录</option>
+        </select>
+      </label>
+      <span class="table-count" data-filter-count aria-live="polite">共 {publishedRecords.length} 条</span>
+    </div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="风险档案总表">
+      <table id="risk-table" data-sortable>
+        <thead>
+          <tr>
+            <th scope="col">品牌名称 · 历史别名</th>
+            <th scope="col" data-sort="text">事件时间 · 公告时间</th>
+            <th scope="col">事件类型</th>
+            <th scope="col">当前记录状态</th>
+            <th scope="col">证据等级</th>
+            <th scope="col">原始来源</th>
+            <th scope="col">最新核查</th>
+            <th scope="col">运营方回应 · 风险提示 · 事件详情</th>
+          </tr>
+        </thead>
+        <tbody>
+          {publishedRecords.map((r) => (
+            <tr
+              data-text={[r.name, ...r.aliases].join(' ').toLowerCase()}
+              data-year={String(r.year)}
+              data-status={r.status}
+              data-evidence={r.evidence}
+              data-recovered={['R05', 'R06', 'R07'].includes(r.status) || /恢复|迁移|转至|平移/.test(r.laterStatus + r.timeline.map((t) => t.text).join('')) ? 'yes' : 'no'}
+            >
+              <th scope="row" class="wrap-cell">{r.name}<br /><span class="na">{r.aliases.join('、')}</span></th>
+              <td class="nowrap" data-v={r.eventDate}>{r.eventDate || '未注明'}<br /><span class="na">公告：{r.announceDate || '无'}</span></td>
+              <td>{r.eventType}</td>
+              <td><span class:list={['badge', STATUS[r.status].tone]}>{r.status} {STATUS[r.status].label}</span></td>
+              <td>{r.evidence} {EVIDENCE[r.evidence].label}</td>
+              <td><a href={r.sources[0].url} rel="nofollow noopener" target="_blank">{r.sources[0].type}（{r.sources[0].date || '日期未注明'}）</a>{r.sources.length > 1 && ` 等 ${r.sources.length} 个来源`}</td>
+              <td class="nowrap">{r.checkedAt}</td>
+              <td>
+                <details>
+                  <summary>回应与提示</summary>
+                  <p class="small"><strong>运营方回应：</strong>{r.operatorResponse}</p>
+                  <p class="small"><strong>风险提示：</strong>{r.advice}</p>
+                </details>
+                <a href={detailHref(r)}>时间线与来源</a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="records-2026">
+    <h2 id="records-2026">{site.year} 年度记录详情</h2>
+    <p class="section-sub">{r2026.length} 条记录，按事件时间从新到旧排列。2025 与 2024 年的详情见历史档案。</p>
+    {r2026.map((r) => <RiskCard r={r} />)}
+  </section>
+
+  <section class="section" aria-labelledby="archive">
+    <h2 id="archive">历史档案与相关指南</h2>
+    <ul class="cols">
+      <li><a href="/risk/archive/2025/">2025 年度停运档案</a>（{recordsOfYear(2025).length} 条）</li>
+      <li><a href="/risk/archive/2024/">2024 年度停运档案</a>（{recordsOfYear(2024).length} 条）</li>
+      <li><a href="/risk/signals/">机场跑路前兆</a></li>
+      <li><a href="/risk/recovery/">机场跑路后的止损指南</a></li>
+      <li><a href="/risk/fake-websites/">假机场官网</a>识别</li>
+      <li><a href="/risk/methodology/">风险档案核查标准</a></li>
+      <li><a href="/risk/updates/">风险更新日志</a></li>
+      <li><a href="/risk/corrections/">风险记录更正</a></li>
+    </ul>
+    {pendingCount > 0 && <p class="small muted">{pendingNote}</p>}
+  </section>
+</SimplePage>

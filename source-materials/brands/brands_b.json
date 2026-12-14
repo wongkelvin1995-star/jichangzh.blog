@@ -1,0 +1,2079 @@
+[
+  {
+    "order": 10,
+    "slug": "wuyou",
+    "nameZh": "无忧连接",
+    "nameEn": "WuyouLink",
+    "affLink": "https://wep01.worryfreeaff.com/#/?code=PQKobbDW",
+    "founded": "2026 年",
+    "positioning": "低门槛入门机场，月付 ¥25 起含 160 GB，年付 MINI ¥79，主打跨境电商与 TikTok",
+    "lead": "无忧连接是低门槛入门机场，IPLC 专线、全线 1x 倍率、不限设备，节点在香港、台湾、日本、新加坡、美国共 50 个。周期套餐月付 ¥25 起（每月 160 GB），最高每月 1000 GB，另有 IEPL 专线的「顶级专线·钻石无忧链接」、¥79/年的 MINI 小包、3 档永久不限时流量包与专业级定制套餐，主打跨境电商与 TikTok。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 10（2026-07-18 测速图）",
+    "lineType": "IPLC 专线（舒心为高级 IPLC，省心、MINI 为黄金 IPLC，随心、忘忧与永久不限时包为钻石 IPLC）；顶级专线·钻石无忧链接为 IEPL 专线，单节点峰值 2.5 Gbps",
+    "protocols": [
+      "VLESS",
+      "Trojan",
+      "Hysteria2"
+    ],
+    "multiplier": "全线 1x 倍率",
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "舒心链接",
+        "trafficGB": 160,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 25,
+          "quarter": 67,
+          "halfyear": 127,
+          "year": 240
+        },
+        "note": "高级 IPLC"
+      },
+      {
+        "group": "周期套餐",
+        "name": "省心链接",
+        "trafficGB": 350,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 45,
+          "quarter": 121,
+          "halfyear": 229,
+          "year": 432
+        },
+        "note": "黄金 IPLC"
+      },
+      {
+        "group": "周期套餐",
+        "name": "随心链接",
+        "trafficGB": 600,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 77,
+          "quarter": 207,
+          "halfyear": 392,
+          "year": 739
+        },
+        "note": "钻石 IPLC"
+      },
+      {
+        "group": "周期套餐",
+        "name": "忘忧链接",
+        "trafficGB": 1000,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 117,
+          "quarter": 315,
+          "halfyear": 596,
+          "year": 1123
+        },
+        "note": "钻石 IPLC"
+      },
+      {
+        "group": "周期套餐",
+        "name": "顶级专线·钻石无忧链接",
+        "trafficGB": 150,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 79,
+          "quarter": 230,
+          "halfyear": 450,
+          "year": 800
+        },
+        "note": "IEPL 专线，原生 IP（品牌宣称）；每 30 天刷新流量"
+      },
+      {
+        "group": "年付小包",
+        "name": "MINI·年付链接",
+        "trafficGB": 50,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 79
+        },
+        "note": "黄金 IPLC 专线；每月自动刷新流量"
+      },
+      {
+        "group": "不限时流量包",
+        "name": "100G 永久不限时·无忧链接",
+        "trafficGB": 100,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 98
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "300G 永久不限时·无忧链接",
+        "trafficGB": 300,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 268
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "1TB 永久不限时·无忧链接",
+        "trafficGB": 1000,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 680
+        },
+        "note": null
+      },
+      {
+        "group": "独享 / 定制线路",
+        "name": "无忧专业级定制套餐",
+        "trafficGB": 500,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 680
+        },
+        "note": "专属定制节点、独享原生 IP、独立带宽，线路与地区需联系客服确认"
+      }
+    ],
+    "discountRules": null,
+    "trafficRules": [
+      "周期套餐流量每月重置，未用完的流量不结转到下月",
+      "顶级专线·钻石无忧链接每 30 天刷新流量",
+      "MINI·年付链接每月自动刷新流量",
+      "所有套餐不限速"
+    ],
+    "streaming": "Netflix、Hulu、HBO、Disney+、YouTube、TikTok；跨境 / 社交：支持 TikTok 跨区直连与直播",
+    "ai": "ChatGPT、Gemini",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "wuyou666",
+      "discount": "8 折",
+      "appliesTo": "常规周期套餐（舒心链接、省心链接、随心链接、忘忧链接、顶级专线·钻石无忧链接）",
+      "excludes": "MINI·年付链接",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "在线客服",
+    "supportHours": "7×24 小时在线，夜间由 AI 客服值守",
+    "refund": "依实际订单条件处理，以客服答复为准",
+    "trial": "无免费试用，可购买常规月付套餐体验",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "门槛低",
+      "全线 1x 倍率",
+      "不限设备",
+      "支持 TikTok 跨区直连与直播"
+    ],
+    "suitableFor": [
+      "预算有限想先试一个月的人",
+      "跨境电商与 TikTok 用户",
+      "需要备用机场的人"
+    ],
+    "statedLimitations": [
+      "无免费试用",
+      "优惠码不适用：MINI·年付链接",
+      "香港 HKG - 01 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+      "异常节点：新加坡 SIN - 02 节点平均速度只有 17.59 KB/s",
+      "测速读数反映节点带宽上限，不代表日常使用速度"
+    ],
+    "testRecords": [
+      {
+        "label": "品牌方检测",
+        "date": "2026-07-18",
+        "timeWindow": "21:47",
+        "location": null,
+        "source": "MiaoKo",
+        "content": "50 个节点；香港 HKG - 01 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+        "headline": "YouTube 49/50 解锁，Netflix 50/50 解锁，Disney+ 50/50 解锁"
+      },
+      {
+        "label": "品牌方提供测速",
+        "date": "2026-07-18",
+        "timeWindow": "21:40",
+        "location": "珠海联通 9 Gbps 测试线路",
+        "source": "MiaoKo 测速机器人（32 线程），VLESS 协议",
+        "content": "香港（15 个节点）：平均速度中位数 540 MB/s（约 4,320 Mbps），TLS 延迟中位数 105 ms；台湾（5 个节点）：平均速度中位数 80 MB/s（约 642 Mbps），TLS 延迟中位数 181 ms；日本（10 个节点）：平均速度中位数 94 MB/s（约 748 Mbps），TLS 延迟中位数 139 ms；新加坡（10 个节点）：平均速度中位数 192 MB/s（约 1,540 Mbps），TLS 延迟中位数 128 ms；美国（10 个节点）：平均速度中位数 13 MB/s（约 104 Mbps），TLS 延迟中位数 245 ms；异常节点：新加坡 SIN - 02 节点平均速度只有 17.59 KB/s；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+        "headline": "测试节点：共 50 个"
+      }
+    ],
+    "missingFields": [],
+    "aliases": [
+      "无忧"
+    ]
+  },
+  {
+    "order": 11,
+    "slug": "firefly",
+    "nameZh": "Firefly",
+    "nameEn": "Firefly",
+    "affLink": "https://vip02.fireflyaff.com/#/?code=xoDD1QBg",
+    "founded": "2026 年",
+    "positioning": "IPLC 专线入门机场，月付 ¥25 含 150 GB，主打低延迟与晚高峰稳定",
+    "lead": "Firefly 是 IPLC 专线入门机场，品牌主打低延迟与晚高峰稳定，节点覆盖香港、台湾、日本、新加坡、美国共约 50 个，不限设备、不限速。周期套餐月付 ¥25 起（每月 150 GB），另有 ¥96/年小包与 100 GB 不限时包。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "49",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 9（2026-07-16 测速图，共 49 个）",
+    "lineType": "IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "1.0x",
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows 10 及以上、macOS 10.15 及以上、Android 5.0 及以上、iOS 12.0 及以上",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "Lite",
+        "trafficGB": 150,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 25,
+          "quarter": 67,
+          "year": 240
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "Plus",
+        "trafficGB": 300,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 45,
+          "quarter": 121,
+          "year": 432
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "Blaze",
+        "trafficGB": 600,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 85,
+          "quarter": 229,
+          "year": 816
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "Nova",
+        "trafficGB": 1000,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 150,
+          "quarter": 400,
+          "year": 1360
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "年付版",
+        "trafficGB": 60,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 96
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "不限时套餐",
+        "trafficGB": 100,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 100
+        },
+        "note": null
+      }
+    ],
+    "discountRules": "没有半年付",
+    "trafficRules": [
+      "周期套餐流量每月重置，未用完的流量不结转到下月",
+      "所有套餐不限速"
+    ],
+    "streaming": "YouTube、Netflix、Disney+、HBO",
+    "ai": "ChatGPT、Gemini、Meta AI",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "firefly",
+      "discount": "8 折",
+      "appliesTo": "Lite、Plus、Blaze、Nova",
+      "excludes": "年付版",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "在线客服",
+    "supportHours": "7×24 小时在线，夜间由 AI 客服值守",
+    "refund": "通过工单申请，以客服答复为准",
+    "trial": "无免费试用，可购买最低月付套餐体验",
+    "payment": "支付宝、USDT",
+    "strengths": [
+      "IPLC 专线",
+      "不限设备、不限速",
+      "原生 IP"
+    ],
+    "suitableFor": [
+      "常用 AI 办公或深夜追剧的人",
+      "多设备用户",
+      "用量不大想年付的人"
+    ],
+    "statedLimitations": [
+      "没有半年付",
+      "无免费试用",
+      "优惠码使用限制：新用户专享",
+      "优惠码不适用：年付版",
+      "订阅链接不在用户中心直接显示，需联系客服获取",
+      "香港 15 个节点的 OpenAI、Copilot、Gemini 均为失败；Copilot 在全部 49 个节点上均为失败",
+      "香港0001 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+      "异常节点：香港0001 节点速度为 0，新加坡0004 节点只有 6.40 KB/s",
+      "测速读数反映节点带宽上限，不代表日常使用速度"
+    ],
+    "testRecords": [
+      {
+        "label": "品牌方检测",
+        "date": "2026-07-17",
+        "timeWindow": "11:48",
+        "location": null,
+        "source": "MiaoKo",
+        "content": "49 个节点；图中 Claude 一列全部没有给出结果，这里不列；香港 15 个节点的 OpenAI、Copilot、Gemini 均为失败；Copilot 在全部 49 个节点上均为失败",
+        "headline": "OpenAI 31/49 解锁，Copilot 0/49 解锁，Gemini 34/49 解锁，Meta AI 49/49 解锁"
+      },
+      {
+        "label": "品牌方检测",
+        "date": "2026-07-17",
+        "timeWindow": "12:11",
+        "location": null,
+        "source": "MiaoKo",
+        "content": "49 个节点；香港0001 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+        "headline": "YouTube 48/49 解锁，Netflix 49/49 解锁，Disney+ 49/49 解锁"
+      },
+      {
+        "label": "品牌方提供测速",
+        "date": "2026-07-16",
+        "timeWindow": "01:14",
+        "location": "珠海联通 9 Gbps 测试线路",
+        "source": "MiaoKo 测速机器人（32 线程），VLESS 协议",
+        "content": "香港（15 个节点）：平均速度中位数 542 MB/s（约 4,335 Mbps），TLS 延迟中位数 108 ms；台湾（5 个节点）：平均速度中位数 77 MB/s（约 612 Mbps），TLS 延迟中位数 184 ms；日本（10 个节点）：平均速度中位数 45 MB/s（约 357 Mbps），TLS 延迟中位数 134 ms；新加坡（10 个节点）：平均速度中位数 266 MB/s（约 2,126 Mbps），TLS 延迟中位数 104 ms；美国（9 个节点）：平均速度中位数 11 MB/s（约 90 Mbps），TLS 延迟中位数 248 ms；异常节点：香港0001 节点速度为 0，新加坡0004 节点只有 6.40 KB/s；图中共 49 个节点，没有美国0007；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+        "headline": "测试节点：共 49 个"
+      }
+    ],
+    "missingFields": []
+  },
+  {
+    "order": 12,
+    "slug": "quanqiuyun",
+    "nameZh": "全球云",
+    "nameEn": "QuanQiu Cloud",
+    "affLink": "https://n3oplhjnm.quanqiugttt1.club/#/?code=BeEIuMLA",
+    "founded": "2026 年",
+    "positioning": "大流量机场，入门月付 ¥20 含 120 GB，顶档每月 1500 GB",
+    "lead": "全球云是大流量机场，BGP 智能优化 + 专线出口（轻量版为全 IPLC 专线），全节点 1x 倍率、不限设备，节点在香港、台湾、日本、新加坡、美国共 60 个，其他地区需联系客服增加。周期套餐月付 ¥20 起（每月 120 GB），顶档每月 1500 GB，另有不限时流量包与独享私人专线。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10（其他地区需联系客服增加）",
+    "lineType": "BGP 智能优化 + 专线出口；轻量版为 IPLC 专线",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率",
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、路由器",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "入门方案",
+        "trafficGB": 120,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 20,
+          "quarter": 54,
+          "halfyear": 102,
+          "year": 192
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "进阶方案",
+        "trafficGB": 300,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 40,
+          "quarter": 108,
+          "halfyear": 204,
+          "year": 384
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "高端方案",
+        "trafficGB": 700,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 100,
+          "quarter": 270,
+          "halfyear": 510,
+          "year": 960
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "商业方案",
+        "trafficGB": 1500,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 180,
+          "quarter": 486,
+          "halfyear": 918,
+          "year": 1728
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "轻量版",
+        "trafficGB": 59,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 99
+        },
+        "note": "全 IPLC 专线"
+      },
+      {
+        "group": "不限时流量包",
+        "name": "不限时轻量包",
+        "trafficGB": 100,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 100
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "不限时标准包",
+        "trafficGB": 400,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 360
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "不限时大容量包",
+        "trafficGB": 800,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 700
+        },
+        "note": null
+      },
+      {
+        "group": "独享/定制",
+        "name": "独享私人专线节点",
+        "trafficGB": 500,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 680
+        },
+        "note": "独立带宽、独立公网 IP，约 2–3 个工作日交付"
+      }
+    ],
+    "discountRules": "季付 9 折、半年付 85 折、年付 8 折、两年付 7 折、三年付 6 折",
+    "trafficRules": [
+      "周期套餐按月重置流量（自然月 1 日或购买日重置，以账户显示为准），未用完的流量不结转到下月",
+      "所有套餐不限速"
+    ],
+    "streaming": "Netflix、Hulu、HBO、Disney+、DAZN",
+    "ai": "ChatGPT、Claude",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "qq88",
+      "discount": "8 折",
+      "appliesTo": "常规周期套餐（入门方案、进阶方案、高端方案、商业方案）",
+      "excludes": "独享私人专线节点",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "工单、Telegram",
+    "supportHours": "7×24 小时",
+    "refund": "以客服答复为准",
+    "trial": "需联系客服询问",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "全节点 1x、不限速、不限设备",
+      "长周期最低三年付 6 折",
+      "可选独享私人专线"
+    ],
+    "suitableFor": [
+      "流量需求大的人",
+      "需要独享 IP 的人",
+      "多设备用户"
+    ],
+    "statedLimitations": [
+      "其他地区需联系客服增加",
+      "优惠码使用限制：新用户专享",
+      "优惠码不适用：独享私人专线节点",
+      "订阅链接不在用户中心直接显示，需联系客服获取",
+      "节点测速与实测：待观察实测中"
+    ],
+    "testRecords": [],
+    "missingFields": [],
+    "aliases": [
+      "GlobalCloud"
+    ]
+  },
+  {
+    "order": 13,
+    "slug": "weituyun",
+    "nameZh": "唯兔云",
+    "nameEn": "OnlyRabbit",
+    "affLink": "https://fast.v2yunvipaff.com/#/?code=5K47xDoS",
+    "founded": "2025 年",
+    "positioning": "低价入门、多地区节点的专线机场，月付 ¥19.9 起含 150 GB",
+    "lead": "唯兔云（OnlyRabbit，又称 V2云）是低价入门、多地区节点的专线机场，全 IPLC 专线（年付加强专线为 IEPL，另有备用直连节点），全节点 1x 倍率、不限设备，共 65 个节点。周期套餐月付 ¥19.9 起（每月 150 GB），以官方客户端为主，购买后联系客服可开通 Clash 等第三方客户端。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "欧洲"
+    ],
+    "nodeCount": "65",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10、马来西亚 2、欧洲 3（欧洲为英国、德国、法国各 1 个）",
+    "lineType": "全 IPLC 专线；年付加强专线为 IEPL；另有备用直连节点",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率",
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "普通版",
+        "trafficGB": 150,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 19.9,
+          "quarter": 53.9,
+          "halfyear": 101.9,
+          "year": 191.9
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "进阶版",
+        "trafficGB": 200,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 29.9,
+          "quarter": 80.9,
+          "halfyear": 152.9,
+          "year": 286.9
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "专业版",
+        "trafficGB": 500,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 59.9,
+          "quarter": 161.9,
+          "halfyear": 305.9,
+          "year": 547.9
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "至尊版",
+        "trafficGB": 1000,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 119.9,
+          "quarter": 323.9,
+          "halfyear": 611.9,
+          "year": 1150.9
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "节假日限时",
+        "trafficGB": 100,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 14.9,
+          "quarter": 40.9,
+          "halfyear": 75.9,
+          "year": 149.9
+        },
+        "note": "限时开放"
+      },
+      {
+        "group": "年付小包",
+        "name": "年付版限量款",
+        "trafficGB": 45,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 79.9
+        },
+        "note": "全 IPLC 专线"
+      },
+      {
+        "group": "年付小包",
+        "name": "年付加强专线",
+        "trafficGB": 75,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 120
+        },
+        "note": "IEPL"
+      },
+      {
+        "group": "不限时流量包",
+        "name": "永久不限时",
+        "trafficGB": 100,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 100
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "永久不限时",
+        "trafficGB": 200,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 160
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "永久不限时",
+        "trafficGB": 500,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 340
+        },
+        "note": "续费重置 9 折"
+      }
+    ],
+    "discountRules": "年付 8 折、两年付 7 折、三年付 6 折，节日活动可再打折",
+    "trafficRules": [
+      "周期套餐流量每月重置，未用完的流量不结转到下月",
+      "所有套餐不限速"
+    ],
+    "streaming": "Netflix、Hulu、HBO、Disney+",
+    "ai": "ChatGPT、Gemini",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "rabbit",
+      "discount": "9 折",
+      "appliesTo": "普通版、进阶版、专业版、至尊版",
+      "excludes": "年付版限量款、年付加强专线",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "在线客服",
+    "supportHours": "全天在线",
+    "refund": "依实际订单处理，不公布固定比例和期限",
+    "trial": "无免费试用，可购买普通版月付套餐体验",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "价格低、档位多",
+      "共 65 个节点（含马来西亚与欧洲）",
+      "其他地区可找客服加开"
+    ],
+    "suitableFor": [
+      "看重每 GB 单价的人",
+      "预算有限的人",
+      "个人家庭或小团队"
+    ],
+    "statedLimitations": [
+      "无免费试用",
+      "退款：依实际订单处理，不公布固定比例和期限",
+      "优惠码使用限制：新用户专享",
+      "优惠码不适用：年付版限量款、年付加强专线",
+      "节假日限时套餐限时开放",
+      "异常节点：马来 02 节点速度为 0，日本 04 节点没有延迟读数、速度为 0",
+      "测速读数反映节点带宽上限，不代表日常使用速度"
+    ],
+    "testRecords": [
+      {
+        "label": "品牌方提供测速",
+        "date": "2026-05-02",
+        "timeWindow": "18:21",
+        "location": "珠海联通 9 Gbps 测试线路",
+        "source": "MiaoKo 测速机器人（32 线程），VLESS 协议",
+        "content": "香港（20 个节点）：平均速度中位数 271 MB/s（约 2,170 Mbps），TLS 延迟中位数 132 ms；台湾（5 个节点）：平均速度中位数 98 MB/s（约 781 Mbps），TLS 延迟中位数 134 ms；日本（10 个节点）：平均速度中位数 377 MB/s（约 3,018 Mbps），TLS 延迟中位数 84 ms；新加坡（10 个节点）：平均速度中位数 270 MB/s（约 2,157 Mbps），TLS 延迟中位数 148 ms；美国（10 个节点）：平均速度中位数 30 MB/s（约 239 Mbps），TLS 延迟中位数 180 ms；马来西亚（2 个节点）：平均速度中位数 11 MB/s（约 92 Mbps），TLS 延迟中位数 198 ms；欧洲（5 个节点）：平均速度中位数 31 MB/s（约 244 Mbps），TLS 延迟中位数 212 ms；巴西（1 个节点）：平均速度中位数 30 MB/s（约 242 Mbps），TLS 延迟中位数 379 ms；异常节点：马来 02 节点速度为 0，日本 04 节点没有延迟读数、速度为 0；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+        "headline": "测试节点：共 63 个"
+      }
+    ],
+    "missingFields": [],
+    "aliases": [
+      "V2云"
+    ]
+  },
+  {
+    "order": 14,
+    "slug": "lingmao",
+    "nameZh": "灵猫网络",
+    "nameEn": "CivetNet",
+    "affLink": "https://vip02.civetaff.com/#/?code=hYsychWj",
+    "founded": "2026 年",
+    "positioning": "全 IPLC 专线、不限设备的机场，年付性价比高",
+    "lead": "灵猫网络是全 IPLC 专线、不限设备的机场，节点在香港、台湾、日本、新加坡、美国共 50 个，全节点 1x 倍率、不限速（最大带宽 1000 Mbps）。主力套餐为 Small（每月 150 GB，月付 ¥25）与 Big（每月 300 GB，月付 ¥45），另有 ¥85/年小包与直播电商定制线路。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 10（2026-07-19 测速图）",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率",
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "Small",
+        "trafficGB": 150,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 25,
+          "quarter": 65,
+          "year": 195
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "Big",
+        "trafficGB": 300,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 45,
+          "quarter": 125,
+          "year": 295
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "年付小包",
+        "trafficGB": 45,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 85
+        },
+        "note": null
+      },
+      {
+        "group": "独享/定制",
+        "name": "大流量定制（直播、电商专线）",
+        "trafficGB": null,
+        "trafficUnit": "other",
+        "prices": {
+          "month": 999
+        },
+        "note": "大流量定制（直播、电商专线）：¥999/月，细节以客服报价为准"
+      }
+    ],
+    "discountRules": "没有半年付",
+    "trafficRules": [
+      "按订单日每月自动重置流量",
+      "流量用完可购买加油包补充",
+      "不限速，最大带宽 1000Mbps"
+    ],
+    "streaming": "Netflix、Hulu、HBO、Disney+",
+    "ai": "ChatGPT、Gemini",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "lingmao",
+      "discount": "8 折",
+      "appliesTo": "Small、Big",
+      "excludes": "年付小包",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "在线客服、工单（增加节点需提交工单）",
+    "supportHours": "全天在线",
+    "refund": "未公布正式退款条款，需咨询客服",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信",
+    "strengths": [
+      "年付 Big ¥295 含每月 300 GB，每 GB 约 ¥0.082"
+    ],
+    "suitableFor": [
+      "愿意年付的长期用户",
+      "多设备用户",
+      "需要直播电商定制线路的人"
+    ],
+    "statedLimitations": [
+      "没有半年付",
+      "无免费试用",
+      "未公布正式退款条款，需咨询客服",
+      "优惠码不适用：年付小包",
+      "增加节点需提交工单",
+      "测速读数反映节点带宽上限，不代表日常使用速度"
+    ],
+    "testRecords": [
+      {
+        "label": "品牌方检测",
+        "date": "2026-07-19",
+        "timeWindow": "18:18",
+        "location": null,
+        "source": "MiaoKo",
+        "content": "50 个节点",
+        "headline": "YouTube 50/50 解锁，Netflix 50/50 解锁，Disney+ 50/50 解锁"
+      },
+      {
+        "label": "品牌方提供测速",
+        "date": "2026-07-19",
+        "timeWindow": "17:24",
+        "location": "珠海联通 9 Gbps 测试线路",
+        "source": "MiaoKo 测速机器人（32 线程），VLESS 协议",
+        "content": "香港（15 个节点）：平均速度中位数 530 MB/s（约 4,238 Mbps），TLS 延迟中位数 105 ms；台湾（5 个节点）：平均速度中位数 78 MB/s（约 626 Mbps），TLS 延迟中位数 176 ms；日本（10 个节点）：平均速度中位数 134 MB/s（约 1,074 Mbps），TLS 延迟中位数 137 ms；新加坡（10 个节点）：平均速度中位数 231 MB/s（约 1,851 Mbps），TLS 延迟中位数 96 ms；美国（10 个节点）：平均速度中位数 12 MB/s（约 92 Mbps），TLS 延迟中位数 252 ms；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+        "headline": "测试节点：共 50 个"
+      }
+    ],
+    "missingFields": [],
+    "aliases": [
+      "灵猫"
+    ]
+  },
+  {
+    "order": 15,
+    "slug": "kuajieyun",
+    "nameZh": "跨界云",
+    "nameEn": "KuaJie",
+    "affLink": "https://vip02.kuajieaff.com/#/?code=RRYaGiux",
+    "founded": "2023 年",
+    "positioning": "大流量 IPLC 专线机场，顶档每月 1800 GB 月付 ¥130，入门 ¥20 含 120 GB",
+    "lead": "跨界云是大流量 IPLC 专线机场，所有节点 1x 倍率、不限设备、不限速，节点在香港、台湾、日本、新加坡、美国共 50 个。周期套餐月付 ¥20 起（每月 120 GB），顶档无界每月 1800 GB 月付 ¥130，另有 ¥96/年小包。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 10（2026-07-19 测速图）",
+    "lineType": "IPLC 专线",
+    "protocols": [
+      "VLESS",
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "multiplier": "所有节点 1x 倍率",
+    "devices": "不限登录设备数",
+    "platforms": "Windows 10 及以上、macOS 10.15 及以上、iOS 12.0 及以上、Android 5.0 及以上",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "轻云 Lite",
+        "trafficGB": 120,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 20,
+          "quarter": 54,
+          "year": 192
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "跃云 Leap",
+        "trafficGB": 330,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 40,
+          "year": 384
+        },
+        "note": "没有季付"
+      },
+      {
+        "group": "周期套餐",
+        "name": "凌云 Soar",
+        "trafficGB": 830,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 90,
+          "year": 864
+        },
+        "note": "没有季付"
+      },
+      {
+        "group": "周期套餐",
+        "name": "无界 Infinity",
+        "trafficGB": 1800,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 130,
+          "year": 1248
+        },
+        "note": "没有季付"
+      },
+      {
+        "group": "年付小包",
+        "name": "跨界年付版",
+        "trafficGB": 60,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 96
+        },
+        "note": null
+      }
+    ],
+    "discountRules": null,
+    "trafficRules": [
+      "周期套餐从购买日起按月重置流量，未用完的流量不结转到下月",
+      "所有套餐不限速"
+    ],
+    "streaming": "Netflix、Hulu、HBO、Disney+、DAZN",
+    "ai": "ChatGPT、Gemini、Claude",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "kuajie",
+      "discount": "8 折",
+      "appliesTo": "全部周期套餐",
+      "excludes": null,
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "在线客服",
+    "supportHours": "上班时间可咨询",
+    "refund": "可通过工单申请，以客服答复为准",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信",
+    "strengths": [
+      "每 GB 单价低",
+      "所有节点 1x 倍率",
+      "不限设备",
+      "不限速"
+    ],
+    "suitableFor": [
+      "流量用得多的人",
+      "多设备用户",
+      "想先小额试用的人"
+    ],
+    "statedLimitations": [
+      "跃云 Leap、凌云 Soar、无界 Infinity 没有季付",
+      "无免费试用",
+      "客服时间：上班时间可咨询",
+      "优惠码使用限制：新用户专享",
+      "订阅链接不在用户中心直接显示，需联系客服获取",
+      "异常节点：台湾 TWN03 节点速度为 0",
+      "测速读数反映节点带宽上限，不代表日常使用速度"
+    ],
+    "testRecords": [
+      {
+        "label": "品牌方检测",
+        "date": "2026-07-19",
+        "timeWindow": "16:07",
+        "location": null,
+        "source": "MiaoKo",
+        "content": "50 个节点",
+        "headline": "YouTube 50/50 解锁，Netflix 50/50 解锁，Disney+ 50/50 解锁"
+      },
+      {
+        "label": "品牌方提供测速",
+        "date": "2026-07-19",
+        "timeWindow": "16:18",
+        "location": "珠海联通 9 Gbps 测试线路",
+        "source": "MiaoKo 测速机器人（32 线程），VLESS 协议",
+        "content": "香港（15 个节点）：平均速度中位数 514 MB/s（约 4,116 Mbps），TLS 延迟中位数 107 ms；台湾（5 个节点）：平均速度中位数 68 MB/s（约 544 Mbps），TLS 延迟中位数 173 ms；日本（10 个节点）：平均速度中位数 137 MB/s（约 1,099 Mbps），TLS 延迟中位数 137 ms；新加坡（10 个节点）：平均速度中位数 205 MB/s（约 1,641 Mbps），TLS 延迟中位数 93 ms；美国（10 个节点）：平均速度中位数 12 MB/s（约 96 Mbps），TLS 延迟中位数 245 ms；异常节点：台湾 TWN03 节点速度为 0；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+        "headline": "测试节点：共 50 个"
+      }
+    ],
+    "missingFields": [],
+    "aliases": [
+      "跨界"
+    ]
+  },
+  {
+    "order": 16,
+    "slug": "shanyue",
+    "nameZh": "闪跃",
+    "nameEn": "FlashLeap",
+    "affLink": "https://vip02.flashleapaff.com/#/?code=lD8lLXqy",
+    "founded": "2026 年",
+    "positioning": "纯 IPLC 专线机场，主打晚高峰稳定，入门档约 ¥0.16/GB",
+    "lead": "闪跃（FlashLeap）是纯 IPLC 专线机场，品牌主打晚高峰稳定，不限设备、不限速，节点在香港、台湾、日本、新加坡、美国共 50 个。周期套餐月付 ¥24 起（每月 150 GB），另有 ¥96/年小包。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50",
+    "nodeNote": "香港 15、台湾 5、日本 10、新加坡 10、美国 10（2026-07-18 测速图）",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率",
+    "devices": "全套餐不限设备",
+    "platforms": "Windows、macOS、iOS、Android、Linux",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "闪动 Flicker",
+        "trafficGB": 150,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 24,
+          "quarter": 64,
+          "year": 230
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "飞跃 Leap",
+        "trafficGB": 300,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 44,
+          "quarter": 118,
+          "year": 422
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "瞬移 Teleport",
+        "trafficGB": 600,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 84,
+          "quarter": 226,
+          "year": 806
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "跃迁 Warp",
+        "trafficGB": 1000,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 134,
+          "quarter": 369,
+          "year": 1315
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "闪跃年付版",
+        "trafficGB": 60,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 96
+        },
+        "note": null
+      }
+    ],
+    "discountRules": null,
+    "trafficRules": [
+      "周期套餐流量按月重置",
+      "所有套餐不限速"
+    ],
+    "streaming": "Netflix、Disney+、HBO",
+    "ai": "ChatGPT、Claude、Gemini",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "shanyue",
+      "discount": "8 折",
+      "appliesTo": "闪动、飞跃、瞬移、跃迁",
+      "excludes": "闪跃年付版",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "在线客服、工单",
+    "supportHours": "工单 24 小时内回复",
+    "refund": "可通过工单申请，以客服答复为准",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "全 IPLC 专线、不限设备、不限速",
+      "品牌方晚高峰测速香港节点平均速度中位数约 540 MB/s"
+    ],
+    "suitableFor": [
+      "长期高频使用 AI 或追剧的人",
+      "在意 IPLC 线路的人",
+      "想一年付一次的人"
+    ],
+    "statedLimitations": [
+      "无免费试用",
+      "优惠码不适用：闪跃年付版",
+      "订阅链接不在用户中心直接显示，需联系客服获取",
+      "异常节点：新加坡 Singapore08 节点平均速度只有 9.60 KB/s",
+      "测速读数反映节点带宽上限，不代表日常使用速度"
+    ],
+    "testRecords": [
+      {
+        "label": "品牌方检测",
+        "date": "2026-07-18",
+        "timeWindow": "21:19",
+        "location": null,
+        "source": "MiaoKo",
+        "content": "50 个节点",
+        "headline": "YouTube 50/50 解锁，Netflix 50/50 解锁，Disney+ 50/50 解锁"
+      },
+      {
+        "label": "品牌方提供测速",
+        "date": "2026-07-18",
+        "timeWindow": "21:18",
+        "location": "珠海联通 9 Gbps 测试线路",
+        "source": "MiaoKo 测速机器人（32 线程），VLESS 协议",
+        "content": "香港（15 个节点）：平均速度中位数 540 MB/s（约 4,322 Mbps），TLS 延迟中位数 108 ms；台湾（5 个节点）：平均速度中位数 77 MB/s（约 619 Mbps），TLS 延迟中位数 193 ms；日本（10 个节点）：平均速度中位数 128 MB/s（约 1,028 Mbps），TLS 延迟中位数 136 ms；新加坡（10 个节点）：平均速度中位数 318 MB/s（约 2,547 Mbps），TLS 延迟中位数 109 ms；美国（10 个节点）：平均速度中位数 11 MB/s（约 89 Mbps），TLS 延迟中位数 245 ms；异常节点：新加坡 Singapore08 节点平均速度只有 9.60 KB/s；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+        "headline": "测试节点：共 50 个"
+      }
+    ],
+    "missingFields": []
+  },
+  {
+    "order": 17,
+    "slug": "sogoyun",
+    "nameZh": "Sogo云",
+    "nameEn": "SOGO Cloud",
+    "affLink": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM",
+    "founded": "2026 年",
+    "positioning": "IEPL 专线机场，入门 ¥25 含 150 GB，另有 4 档不限时流量包",
+    "lead": "Sogo云（SOGO Cloud）是 IEPL 专线 + 三网 BGP 优化的机场，全节点 1x 倍率、不限设备、不限速，节点在香港、台湾、日本、新加坡、美国共 55 个，其他地区需联系客服增加。周期套餐月付 ¥25 起（每月 150 GB），另有 ¥98/年小包与 4 档不限时流量包；以自研官方客户端为主，如需导入 Clash 等第三方客户端，可联系客服获取订阅链接。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "55",
+    "nodeNote": "香港 20、台湾 5、日本 10、新加坡 10、美国 10（其他地区需联系客服增加）",
+    "lineType": "IEPL 专线 + 三网 BGP 优化",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率",
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、主流软路由",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "基础版",
+        "trafficGB": 150,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 25,
+          "quarter": 65,
+          "halfyear": 120,
+          "year": 250
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "优选版",
+        "trafficGB": 350,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 45,
+          "quarter": 125,
+          "halfyear": 245,
+          "year": 485
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "强化版",
+        "trafficGB": 550,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 80,
+          "quarter": 230,
+          "halfyear": 450,
+          "year": 850
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "顶配版",
+        "trafficGB": 1100,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 150,
+          "quarter": 440,
+          "halfyear": 870,
+          "year": 1750
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "小包·年付版",
+        "trafficGB": 60,
+        "trafficUnit": "30days",
+        "prices": {
+          "year": 98
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "基础餐不限时版",
+        "trafficGB": 120,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 120
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "优选餐不限时版",
+        "trafficGB": 250,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 220
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "强化餐不限时版",
+        "trafficGB": 500,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 450
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "至尊餐不限时版",
+        "trafficGB": 1000,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 850
+        },
+        "note": null
+      }
+    ],
+    "discountRules": null,
+    "trafficRules": [
+      "每 30 天刷新流量",
+      "所有套餐不限速"
+    ],
+    "streaming": "Netflix、Disney+、HBO Max、Hulu、YouTube Premium",
+    "ai": "ChatGPT、Claude、Midjourney",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "SOGO10000",
+      "discount": "8 折",
+      "appliesTo": "常规周期套餐（基础版、优选版、强化版、顶配版）",
+      "excludes": null,
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "工单",
+    "supportHours": "24 小时在线客服",
+    "refund": "不支持退款",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "IEPL 专线 + 三网 BGP 优化",
+      "全节点 1x 倍率",
+      "支持主流软路由"
+    ],
+    "suitableFor": [
+      "多设备用户",
+      "偶尔使用的人",
+      "需要软路由的人"
+    ],
+    "statedLimitations": [
+      "不支持退款",
+      "无免费试用",
+      "其他地区需联系客服增加",
+      "订阅链接不在用户中心直接显示，需联系客服获取",
+      "节点测速与实测：待观察实测中"
+    ],
+    "testRecords": [],
+    "missingFields": []
+  },
+  {
+    "order": 18,
+    "slug": "xingdaomeng",
+    "nameZh": "星岛梦",
+    "nameEn": "StarDream",
+    "affLink": "https://vip05.xdmaffvip.com/#/?code=hwCvKvoe",
+    "founded": "2025 年 10 月",
+    "positioning": "套餐形式丰富的 IEPL / IPLC 专线机场，入门 ¥25 含 150 GB",
+    "lead": "星岛梦（StarDream）2025 年 10 月开始运营，是 IEPL / IPLC 专线机场，全节点 1x 倍率、不限设备，晚高峰不降速。周期套餐月付 ¥25 起（每月 150 GB），另有 ¥96/年小包、永久不限时流量包与定制套餐，套餐形式丰富。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "香港 20、台湾 5、日本 10、新加坡 10、美国 10",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率",
+    "devices": "不限设备，电脑、手机、路由器可同时在线",
+    "platforms": "Windows、macOS、iOS、Android",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "超量150G",
+        "trafficGB": 150,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 25,
+          "quarter": 75,
+          "halfyear": 135,
+          "year": 240
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "进阶300G",
+        "trafficGB": 300,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 50,
+          "quarter": 145,
+          "halfyear": 270,
+          "year": 480
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "闪光500G",
+        "trafficGB": 500,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 70,
+          "quarter": 195,
+          "halfyear": 385,
+          "year": 699
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "旗舰1T版",
+        "trafficGB": 1000,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 130,
+          "quarter": 370,
+          "halfyear": 699,
+          "year": 1249
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "贴心小包",
+        "trafficGB": 60,
+        "trafficUnit": "30days",
+        "prices": {
+          "year": 96
+        },
+        "note": "全 IPLC 专线"
+      },
+      {
+        "group": "不限时流量包",
+        "name": "永久不限时 100",
+        "trafficGB": 100,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 100
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "永久不限时 300",
+        "trafficGB": 300,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 300
+        },
+        "note": null
+      },
+      {
+        "group": "不限时流量包",
+        "name": "永久不限时 1TB",
+        "trafficGB": 1000,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 600
+        },
+        "note": "续费 9 折"
+      },
+      {
+        "group": "独享/定制",
+        "name": "定制套餐",
+        "trafficGB": 500,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 680
+        },
+        "note": "细节以客服报价为准"
+      }
+    ],
+    "discountRules": "两年付 7 折、三年付 6 折，长期有效",
+    "trafficRules": [
+      "每 30 天自动刷新流量",
+      "晚高峰不降速，单节点峰值至 2.5 Gbps（品牌说明）"
+    ],
+    "streaming": "Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu、TikTok",
+    "ai": "ChatGPT、Copilot、Gemini",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "nmw888",
+      "discount": "9 折",
+      "appliesTo": "常规周期套餐（超量150G、进阶300G、闪光500G、旗舰1T版）",
+      "excludes": "贴心小包",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "在线客服、工单",
+    "supportHours": "全天在线",
+    "refund": "按订单及套餐条款执行，无固定无理由退款承诺",
+    "trial": "需联系客服",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "全节点 1x、晚高峰不降速",
+      "有永久不限时流量包",
+      "两年付 7 折、三年付 6 折"
+    ],
+    "suitableFor": [
+      "学生",
+      "多设备家庭或小团队",
+      "需要多地区出口的人",
+      "偶尔使用的人"
+    ],
+    "statedLimitations": [
+      "无固定无理由退款承诺",
+      "优惠码使用限制：新用户专享",
+      "优惠码不适用：贴心小包",
+      "节点测速与实测：待观察实测中"
+    ],
+    "testRecords": [],
+    "missingFields": []
+  },
+  {
+    "order": 19,
+    "slug": "guangsuyun",
+    "nameZh": "光速云",
+    "nameEn": "LightSpeed",
+    "affLink": "https://eszqd.guangzssytt.cyou/#/?code=nnRRD56A",
+    "founded": "2020 年",
+    "positioning": "全 IEPL 专线机场，月付 ¥25 起含 168 GB，轻量B版为 IPLC 专线，有美国原生家宽 IP 定制",
+    "lead": "光速云（LightSpeed）是全 IEPL 专线机场，月付 ¥25 起（每月 168 GB），最高每月 938 GB，60+ 个节点，全节点 1x 倍率、不限设备，每 30 天自动刷新流量。另有 ¥99/年的轻量B版（IPLC 专线）、¥147 的永久流量包与美国原生家宽 IP 定制套餐。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "英国",
+      "法国",
+      "德国",
+      "土耳其",
+      "泰国",
+      "巴西"
+    ],
+    "nodeCount": "60+",
+    "nodeNote": "节点地区列表以“等”结尾；香港 20、台湾 5、日本 10、新加坡 10、美国 10、马来西亚 2（其余地区官网未标数量）；轻量B版节点：香港 20、台湾 10、日本 10、新加坡 10、美国 10、韩国 2、阿根廷 2，另有马来西亚、越南、菲律宾、泰国、印度、德国、法国、英国等",
+    "lineType": "周期套餐与 147 永久套餐为全 IEPL 专线，轻量B版为全 IPLC 专线，定制套餐为全 IPLC 专线接入",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不降速",
+    "devices": "不限设备，电脑、手机、路由器可同时在线",
+    "platforms": "Windows、macOS、iOS、Android、Linux",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "极速A版",
+        "trafficGB": 168,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 25,
+          "quarter": 74,
+          "halfyear": 94,
+          "year": 179
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "流光C版",
+        "trafficGB": 268,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 34,
+          "quarter": 96,
+          "halfyear": 147,
+          "year": 249
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "量子B版",
+        "trafficGB": 568,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 68,
+          "quarter": 198,
+          "halfyear": 375,
+          "year": 667
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "无界A版",
+        "trafficGB": 938,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 138,
+          "quarter": 398,
+          "halfyear": 567,
+          "year": 998
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "轻量B版",
+        "trafficGB": 69,
+        "trafficUnit": "30days",
+        "prices": {
+          "year": 99
+        },
+        "note": "全 IPLC 专线；从购买日起每 30 天自动刷新"
+      },
+      {
+        "group": "不限时流量包",
+        "name": "致敬斯诺克 147 永久 C 套餐",
+        "trafficGB": 247,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 147
+        },
+        "note": "一次性购买，不按周期刷新"
+      },
+      {
+        "group": "独享/定制",
+        "name": "定制套餐",
+        "trafficGB": 500,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 680
+        },
+        "note": "美国原生家宽 IP，全 IPLC 专线接入；纯净静态 IP；流量、带宽、线路与地区可按需配置，价格随配置调整，详情咨询客服"
+      }
+    ],
+    "discountRules": null,
+    "trafficRules": [
+      "周期套餐每 30 天自动刷新流量；轻量B版从购买日起每 30 天自动刷新",
+      "147 永久套餐为一次性流量包，不按周期刷新，流量永久不过期，用完为止",
+      "所有套餐不限速",
+      "单节点最高 2.5 Gbps（品牌说明）"
+    ],
+    "streaming": "YouTube、Netflix、Disney+、Hulu、HBO、TikTok；使用原生 IP",
+    "ai": "ChatGPT、Gemini",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "AMM",
+      "discount": "8 折",
+      "appliesTo": "常规周期套餐（极速A版、流光C版、量子B版、无界A版，年付除外）",
+      "excludes": "年付；轻量B版、147 永久套餐官网标注不支持优惠打折",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "工单、Telegram",
+    "supportHours": "7×24 小时运维支持",
+    "refund": "特殊商品不支持退款",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "有美国原生家宽 IP 定制",
+      "不限设备、不限速",
+      "单节点最高 2.5 Gbps（品牌说明）"
+    ],
+    "suitableFor": [
+      "看重每 GB 单价的人",
+      "需要多出口地区的人",
+      "需要固定 IP 的人"
+    ],
+    "statedLimitations": [
+      "特殊商品不支持退款",
+      "无免费试用",
+      "优惠码使用限制：新用户专享",
+      "优惠码不适用：年付；轻量B版、147 永久套餐官网标注不支持优惠打折",
+      "付款提示：超过 ¥500 的套餐如一次性支付不成功，需联系人工客服操作",
+      "其余地区官网未标数量",
+      "节点测速与实测：待观察实测中"
+    ],
+    "testRecords": [],
+    "missingFields": []
+  },
+  {
+    "order": 20,
+    "slug": "u1s1",
+    "nameZh": "U1S1（有一说一）",
+    "nameEn": "U1S1",
+    "affLink": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
+    "founded": "2023 年",
+    "positioning": "大流量档位的专线机场，最低 ¥20/月含 120 GB，最高每月 1500 GB",
+    "lead": "U1S1（有一说一）是大流量档位的专线机场，BGP 三网智能优化 + IEPL 专线出口，不限设备、不限速，节点在香港、台湾、日本、新加坡、美国、马来西亚、俄罗斯，共 66 个。周期套餐月付 ¥20 起（每月 120 GB），最高每月 1500 GB，另有 ¥96/年小包与按需定制包。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "俄罗斯"
+    ],
+    "nodeCount": "66",
+    "nodeNote": "香港 20、美国 14、日本 14、新加坡 10、台湾 5、马来西亚 2、俄罗斯 1",
+    "lineType": "BGP 三网智能优化 + IEPL 专线出口",
+    "protocols": [
+      "Shadowsocks",
+      "VLESS"
+    ],
+    "multiplier": "1x 倍率",
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、路由器",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "普通人真够了包",
+        "trafficGB": 120,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 20,
+          "quarter": 54,
+          "halfyear": 102,
+          "year": 192
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "你以为用不到包",
+        "trafficGB": 300,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 40,
+          "quarter": 108,
+          "halfyear": 204,
+          "year": 384
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "瘾大就拉满包",
+        "trafficGB": 700,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 100,
+          "quarter": 270,
+          "halfyear": 510,
+          "year": 960
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "我全都要包",
+        "trafficGB": 1500,
+        "trafficUnit": "month",
+        "prices": {
+          "month": 180,
+          "quarter": 486,
+          "halfyear": 918,
+          "year": 1728
+        },
+        "note": null
+      },
+      {
+        "group": "年付小包",
+        "name": "就是好用包",
+        "trafficGB": 60,
+        "trafficUnit": "month",
+        "prices": {
+          "year": 96
+        },
+        "note": null
+      },
+      {
+        "group": "独享/定制",
+        "name": "定制包",
+        "trafficGB": null,
+        "trafficUnit": "other",
+        "prices": {
+          "month": 600
+        },
+        "note": "定制包：流量按需定制，¥600/月"
+      }
+    ],
+    "discountRules": "季付 9 折、半年付 85 折、年付 8 折",
+    "trafficRules": [
+      "每自然月自动重置流量",
+      "所有套餐不限速"
+    ],
+    "streaming": "Netflix、Disney+、HBO、DAZN",
+    "ai": "ChatGPT、Claude、Midjourney",
+    "unlockCaveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "U1S1",
+      "discount": "8 折",
+      "appliesTo": "常规周期套餐（普通人真够了包、你以为用不到包、瘾大就拉满包、我全都要包）",
+      "excludes": "就是好用包",
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "工单、在线客服",
+    "supportHours": "工作时间在线",
+    "refund": "需通过工单咨询",
+    "trial": "需联系客服",
+    "payment": "支付宝、微信、USDT",
+    "strengths": [
+      "大流量（最高每月 1500 GB）",
+      "每两个月额外增加 200 兆带宽（品牌说明）"
+    ],
+    "suitableFor": [
+      "流量用得多的人",
+      "需要多出口地区的人",
+      "多台设备一起用的人"
+    ],
+    "statedLimitations": [
+      "客服时间：工作时间在线",
+      "优惠码不适用：就是好用包",
+      "异常节点：美国-10 节点速度为 0，马来西亚-02 节点只有 1.84 KB/s",
+      "测速读数反映节点带宽上限，不代表日常使用速度"
+    ],
+    "testRecords": [
+      {
+        "label": "品牌方提供测速",
+        "date": "2026-04-04",
+        "timeWindow": "12:55",
+        "location": "珠海联通 9 Gbps 测试线路",
+        "source": "MiaoKo 测速机器人（32 线程），Shadowsocks 协议",
+        "content": "香港（20 个节点）：平均速度中位数 53 MB/s（约 420 Mbps），TLS 延迟中位数 216 ms；台湾（5 个节点）：平均速度中位数 51 MB/s（约 411 Mbps），TLS 延迟中位数 251 ms；日本（10 个节点）：平均速度中位数 50 MB/s（约 398 Mbps），TLS 延迟中位数 254 ms；新加坡（10 个节点）：平均速度中位数 51 MB/s（约 408 Mbps），TLS 延迟中位数 246 ms；美国（10 个节点）：平均速度中位数 27 MB/s（约 216 Mbps），TLS 延迟中位数 344 ms；马来西亚（2 个节点）：平均速度中位数 11 MB/s（约 85 Mbps），TLS 延迟中位数 457 ms；俄罗斯（1 个节点）：平均速度中位数 10 MB/s（约 82 Mbps），TLS 延迟中位数 412 ms；异常节点：美国-10 节点速度为 0，马来西亚-02 节点只有 1.84 KB/s；图中前 3 行是订阅信息，不是节点，没有计入；说明：1 MB/s ＝ 8 Mbps；测试线路带宽远高于一般家庭宽带，读数反映节点带宽上限，不代表日常使用速度",
+        "headline": "测试节点：共 58 个"
+      }
+    ],
+    "missingFields": [],
+    "aliases": [
+      "有一说一"
+    ]
+  },
+  {
+    "order": 21,
+    "slug": "jilianyun",
+    "nameZh": "极连云",
+    "nameEn": "JiLian Cloud",
+    "affLink": "https://kdjhao.jlyvipaff.com/#/?code=Y3Wiil8j",
+    "founded": "2024 年",
+    "positioning": "面向跨境电商、外贸与跨国公司的多地区专线机场，最低月付 ¥18 含 100 GB",
+    "lead": "极连云是面向跨境电商、外贸与跨国公司用户的专线机场，月付 ¥18 起（每月 100 GB），节点覆盖香港、台湾、日本、新加坡、美国等多个地区，共 50+ 个，全节点 1x 倍率。本页整理极连云的套餐价格、客户端用法与优惠码 JLY888。",
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "韩国",
+      "德国",
+      "法国",
+      "英国",
+      "泰国",
+      "土耳其"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10、泰国 1、德国 1、法国 1、英国 1、土耳其 1（马来西亚、韩国官网未标数量）",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "Shadowsocks（SS / AEAD）"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不限速",
+    "devices": "不限客户端数量",
+    "platforms": "Windows、macOS、iOS、Android",
+    "clientNotes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ],
+    "plans": [
+      {
+        "group": "周期套餐",
+        "name": "基础套餐",
+        "trafficGB": 100,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 18,
+          "quarter": 51.3,
+          "halfyear": 97.2,
+          "year": 183.6
+        },
+        "note": null
+      },
+      {
+        "group": "周期套餐",
+        "name": "进阶套餐",
+        "trafficGB": 200,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 32,
+          "quarter": 91.2,
+          "halfyear": 172.8,
+          "year": 326.4
+        },
+        "note": "长周期价由月付价按季付 95 折、半年付 9 折、年付 85 折推算（2026-12-14 修正），实际价格以官网结算页为准"
+      },
+      {
+        "group": "周期套餐",
+        "name": "旗舰套餐",
+        "trafficGB": 500,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 61,
+          "quarter": 173.85,
+          "halfyear": 329.4,
+          "year": 622.2
+        },
+        "note": "长周期价由月付价按季付 95 折、半年付 9 折、年付 85 折推算（2026-12-14 修正），实际价格以官网结算页为准"
+      },
+      {
+        "group": "周期套餐",
+        "name": "尊享套餐",
+        "trafficGB": 1000,
+        "trafficUnit": "30days",
+        "prices": {
+          "month": 122,
+          "quarter": 347.7,
+          "halfyear": 658.8,
+          "year": 1244.4
+        },
+        "note": "长周期价由月付价按季付 95 折、半年付 9 折、年付 85 折推算（2026-12-14 修正），实际价格以官网结算页为准"
+      },
+      {
+        "group": "年付小包",
+        "name": "限时年付套餐体验",
+        "trafficGB": 60,
+        "trafficUnit": "30days",
+        "prices": {
+          "year": 96
+        },
+        "note": "官网提示：福建、新疆用户谨慎下单，不保证能用"
+      },
+      {
+        "group": "不限时流量包",
+        "name": "不限时套餐",
+        "trafficGB": 600,
+        "trafficUnit": "total",
+        "prices": {
+          "once": 399
+        },
+        "note": "一次性购买，购买后不自动重置"
+      }
+    ],
+    "discountRules": "季付 95 折、半年付 9 折、年付 85 折（按基础套餐标价推算；进阶、旗舰、尊享的长周期价由月付价按此折扣计算，2026-12-14 修正）",
+    "trafficRules": [
+      "季付以上从购买日起每 30 天自动更新流量",
+      "晚高峰不限速，最大 2.5Gbps"
+    ],
+    "streaming": "解锁各大流媒体；使用原生 IP；跨境 / 社交：TikTok",
+    "ai": "ChatGPT",
+    "unlockCaveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实测为准",
+    "coupon": {
+      "code": "JLY888",
+      "discount": "8 折",
+      "appliesTo": "常规周期套餐（基础套餐、进阶套餐、旗舰套餐、尊享套餐）",
+      "excludes": null,
+      "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+    },
+    "support": "官网在线客服",
+    "supportHours": null,
+    "refund": "不接受退款",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信支付、USDT",
+    "strengths": [
+      "最低月付 ¥18",
+      "地区多（含欧洲、东南亚）",
+      "最大 2.5Gbps"
+    ],
+    "suitableFor": [
+      "跨境电商与外贸用户",
+      "预算有限的人",
+      "需要多出口地区的人"
+    ],
+    "statedLimitations": [
+      "不接受退款",
+      "无免费试用",
+      "限时年付套餐体验：官网提示：福建、新疆用户谨慎下单，不保证能用",
+      "马来西亚、韩国官网未标数量",
+      "订阅链接不在用户中心直接显示，需联系客服获取",
+      "节点测速与实测：待观察实测中"
+    ],
+    "testRecords": [],
+    "missingFields": []
+  }
+]

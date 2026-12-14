@@ -1,0 +1,82 @@
+---
+// 专题、指南、安全页与风险知识页共用的页面骨架：
+// H1 / Title / Description 取自 pages.json，正文来自内容集合，数据表由 DataBlock 生成。
+import { render, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import DataBlock from './DataBlock.astro';
+import Faq from './Faq.astro';
+import AuthorCard from './AuthorCard.astro';
+import site from '../data/site.json';
+import { pageMeta, crumbsFor, isoDate } from '../lib/seo';
+import { linkTitle, linkExists } from '../lib/links';
+import { faqFor } from '../lib/faq';
+import { graph, website, organization, person, breadcrumbList, webPage, article, faqPage } from '../lib/schema';
+
+interface Props {
+  entry: CollectionEntry<'topics'> | CollectionEntry<'risk'>;
+}
+const { entry } = Astro.props;
+const url = entry.data.url;
+const meta = pageMeta(url);
+const { Content, headings } = await render(entry);
+const faqs = faqFor(url);
+const updated = isoDate(entry.data.updated);
+const crumbs = crumbsFor(url);
+const toc = [
+  ...headings.filter((h) => h.depth === 2).map((h) => ({ id: h.slug, text: h.text })),
+  ...(faqs.length ? [{ id: 'faq', text: '常见问题' }] : []),
+];
+const related = meta.related.filter((u) => linkExists(u));
+const kicker: Record<string, string> = { topic: '专题研究', guide: '知识指南', security: '安全教育', risk: '风险中心' };
+const jsonld = graph(
+  website(),
+  organization(),
+  person(),
+  breadcrumbList(url, crumbs),
+  webPage({ url, title: meta.title, description: meta.description, published: site.launched, modified: updated }),
+  article({ url, headline: meta.h1, description: meta.description, published: site.launched, modified: updated, type: 'Article' }),
+  faqs.length ? faqPage(url, faqs) : null,
+);
+---
+
+<Base url={url} title={meta.title} description={meta.description} index={meta.index} crumbs={crumbs} jsonld={jsonld} ogType="article" published={site.launched} modified={updated} toc={toc}>
+  <article>
+    <header class="page-head">
+      <span class="kicker">{kicker[meta.type] ?? '专题'}</span>
+      <h1>{meta.h1}</h1>
+      <p class="lede">{entry.data.lede}</p>
+      {
+        entry.data.highlights && entry.data.highlights.length > 0 && (
+          <div class="highlights">
+            <h2 class="highlights-title">本页要点</h2>
+            <ul>{entry.data.highlights.map((h) => <li set:html={h} />)}</ul>
+          </div>
+        )
+      }
+      <p class="byline">
+        <span>作者：<a href={site.author.path} rel="author">{site.author.name}</a></span>
+        <span>发布时间：<time datetime={site.launched}>{site.launched}</time></span>
+        <span>最后更新：<time datetime={updated}>{updated}</time></span>
+      </p>
+    </header>
+    <DataBlock url={url} />
+    <div class="section prose" data-content>
+      <Content />
+    </div>
+    <!--/content-->
+    <Faq items={faqs} />
+    {
+      related.length > 0 && (
+        <section class="section" aria-labelledby="related">
+          <h2 id="related">延伸阅读</h2>
+          <ul class="link-list">
+            {related.map((u) => (
+              <li><a href={u}>{linkTitle(u)}</a></li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+    <AuthorCard />
+  </article>
+</Base>

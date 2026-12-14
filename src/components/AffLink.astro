@@ -1,0 +1,17 @@
+---
+// 推广链接的唯一输出点：统一加 rel="sponsored nofollow noopener"，并在按钮文字里写明“推广链接”。
+import type { Provider } from '../lib/providers';
+interface Props {
+  provider: Provider;
+  variant?: 'btn' | 'text';
+}
+const { provider, variant = 'btn' } = Astro.props;
+---
+
+<a
+  class={variant === 'btn' ? 'btn gold' : undefined}
+  href={provider.affiliateUrl}
+  rel="sponsored nofollow noopener"
+  target="_blank"
+  data-aff={provider.slug}>前往{provider.name}官网（推广链接）</a
+>

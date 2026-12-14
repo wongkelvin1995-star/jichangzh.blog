@@ -1,0 +1,185 @@
+{
+  "slug": "ermaoyun",
+  "sourceOrder": 24,
+  "name": "二猫云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "2mao",
+  "logo": "/images/brands/ermaoyun-logo-icon.webp",
+  "affiliateUrl": "https://waaa.2maoyunaff.cc/#/?code=eWzdVBUV",
+  "relationship": "affiliate",
+  "founded": "2026 年 4 月左右",
+  "positioning": "低单价、主打长期稳定的专线机场，白猫套餐 ¥20/月含 130 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "共 5 个地区；各地区节点数：香港 20、日本 10、新加坡 10、美国 10、台湾 5",
+    "lineType": "IPLC / IEPL 专线",
+    "protocols": [
+      "Trojan",
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不降速"
+  },
+  "clients": {
+    "devices": "不限设备（电脑、手机、路由器可同时在线）",
+    "platforms": "Windows、macOS、iOS、Android",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "白猫套餐",
+      "trafficGB": 130,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 20,
+        "quarter": 57,
+        "halfyear": 108,
+        "year": 204
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "橘猫畅玩版",
+      "trafficGB": 230,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 40,
+        "quarter": 114,
+        "halfyear": 216,
+        "year": 408
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "牛奶猫尊享版",
+      "trafficGB": 430,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 80,
+        "quarter": 228,
+        "halfyear": 432,
+        "year": 816
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "黑猫重度用户版",
+      "trafficGB": 850,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 160,
+        "quarter": 456,
+        "halfyear": 864,
+        "year": 1632
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "二猫年付小包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时套餐",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 100
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时套餐加大版",
+      "trafficGB": 200,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 199
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "独享/定制",
+      "name": "美国家宽定制",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 700
+      },
+      "note": "原生家宽静态 IP"
+    }
+  ],
+  "discountRules": "季付 95 折、半年付 9 折、年付 85 折",
+  "trafficRules": [
+    "每 30 天自动刷新流量",
+    "晚高峰不降速，单节点峰值至 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO Max、Hulu、YouTube Premium、TikTok（使用原生 IP）",
+    "ai": "ChatGPT、Claude、Midjourney",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "ermao888",
+    "discount": "85 折",
+    "appliesTo": "常规周期套餐（白猫套餐、橘猫畅玩版、牛奶猫尊享版、黑猫重度用户版）",
+    "excludes": "二猫年付小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官网在线客服、Telegram：@ermaoyunkf1",
+    "hours": null,
+    "refund": "需联系官方客服协商，具体退款条件以官方政策为准",
+    "trial": "需联系客服",
+    "payment": "支付宝、微信支付、USDT"
+  },
+  "strengths": [
+    "入门约 ¥0.15/GB，全节点 1x 倍率、不限设备"
+  ],
+  "suitableFor": [
+    "三网用户",
+    "AI 用户",
+    "大流量用户",
+    "需要美国家宽 IP 的人"
+  ],
+  "limitations": [
+    "优惠码不适用：二猫年付小包"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

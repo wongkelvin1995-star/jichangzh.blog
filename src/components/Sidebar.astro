@@ -1,0 +1,89 @@
+---
+import { getCollection } from 'astro:content';
+import Logo from './Logo.astro';
+import { topProviders, providers, providerPath, editorialOf } from '../lib/providers';
+import { publishedRecords, pendingCount } from '../lib/risk';
+import { labelOf } from '../lib/seo';
+
+interface Props {
+  variant: 'full' | 'lite';
+  /** href 存在时链接到对应的独立页面，否则为页内跳转 */
+  toc: { id: string; text: string; href?: string }[];
+  current: string;
+}
+const { variant, toc, current } = Astro.props;
+const top3 = topProviders.slice(0, 3);
+const hot = ['/topics/stable-nodes/', '/pricing/', '/topics/value/', '/topics/clash/', '/topics/iepl/', '/topics/iplc/', '/guides/kexue-shangwang/', '/security/free-nodes/'].filter((u) => u !== current);
+const latest = (await getCollection('articles'))
+  .sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime() || a.id.localeCompare(b.id))
+  .slice(0, 6);
+const riskCount = publishedRecords.length;
+---
+
+<aside class="sidebar" aria-label="侧边栏">
+  {
+    toc.length > 2 && (
+      <nav class="widget toc" aria-label={toc.some((t) => t.href) ? '专题导航' : '本页目录'}>
+        <h2>{toc.some((t) => t.href) ? '专题导航' : '本页目录'}</h2>
+        <ol>
+          {toc.map((t) => <li><a href={t.href ?? `#${t.id}`}>{t.text}</a></li>)}
+        </ol>
+      </nav>
+    )
+  }
+  <section class="widget">
+    <h2>年度 TOP 3（编辑推荐）</h2>
+    <ol class="top3">
+      {
+        top3.map((p) => (
+          <li>
+            <span class="rank-no">{String(editorialOf(p.slug)!.rank).padStart(2, '0')}</span>
+            <Logo provider={p} />
+            <span>
+              <a href={providerPath(p.slug)}>{p.name}</a>
+              <span class="na"> · {editorialOf(p.slug)!.level}</span>
+            </span>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="small muted">编辑推荐顺序，非实测排名。<a href="/ranking/">查看完整榜单</a></p>
+  </section>
+  <section class="widget">
+    <h2>热门专题</h2>
+    <ul>
+      {hot.map((u) => <li><a href={u}>{labelOf(u)}</a></li>)}
+    </ul>
+  </section>
+  <section class="widget risk">
+    <h2>风险警告</h2>
+    <p class="small">
+      {riskCount > 0 ? `风险档案现有 ${riskCount} 条有公开来源的记录` : '风险档案正在核查来源'}{pendingCount > 0 ? `，另有 ${pendingCount} 条线索待核实、暂不公开` : ''}。未收录不代表安全。
+    </p>
+    <ul>
+      <li><a href="/risk/">本年度预警跑路总结表</a></li>
+      <li><a href="/risk/signals/">跑路前有哪些风险信号</a></li>
+      <li><a href="/risk/fake-websites/">识别假机场官网</a></li>
+    </ul>
+  </section>
+  {
+    latest.length > 0 && (
+      <section class="widget">
+        <h2>最新文章</h2>
+        <ul>
+          {latest.map((a) => <li><a href={`/articles/${a.id}/`}>{a.data.title}</a></li>)}
+        </ul>
+      </section>
+    )
+  }
+  {
+    variant === 'full' && (
+      <nav class="widget" aria-label="品牌索引">
+        <h2>品牌索引</h2>
+        <ul class="brand-index">
+          {providers.map((p) => <li><a href={providerPath(p.slug)}>{p.name}</a></li>)}
+        </ul>
+      </nav>
+    )
+  }
+</aside>

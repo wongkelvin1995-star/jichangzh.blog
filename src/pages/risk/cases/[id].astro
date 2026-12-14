@@ -1,0 +1,54 @@
+---
+// 证据充分（E1：官方公告原文可访问）的个案独立档案。
+import Base from '../../../layouts/Base.astro';
+import RiskCard from '../../../components/RiskCard.astro';
+import AuthorCard from '../../../components/AuthorCard.astro';
+import site from '../../../data/site.json';
+import { caseRecords, casePath, STATUS, type RiskRecord } from '../../../lib/risk';
+import { crumbsFor } from '../../../lib/seo';
+import { graph, website, organization, person, breadcrumbList, webPage, article } from '../../../lib/schema';
+
+export function getStaticPaths() {
+  return caseRecords.map((r) => ({ params: { id: r.id }, props: { r } }));
+}
+const { r } = Astro.props as { r: RiskRecord };
+const url = casePath(r);
+const st = STATUS[r.status];
+const title = `${r.name}${st.label}事件档案｜${r.year}年时间线 - ${site.name}`;
+const h1 = `${r.name}事件档案：${r.eventType}`;
+const description = `${r.name}在${r.eventDate}的${st.label}事件档案，整理官方公告原文链接、事件时间线、运营方说明、后续状态与同名混淆提示，最新核查日期${r.checkedAt}。`;
+const crumbs = crumbsFor(url, [
+  { name: '风险预警', url: '/risk/' },
+  { name: r.name, url },
+]);
+const jsonld = graph(
+  website(), organization(), person(), breadcrumbList(url, crumbs),
+  webPage({ url, title, description, published: site.launched, modified: r.checkedAt }),
+  article({ url, headline: h1, description, published: site.launched, modified: r.checkedAt, type: 'Article' }),
+);
+---
+
+<Base url={url} title={title} description={description} crumbs={crumbs} jsonld={jsonld}>
+  <article>
+    <header class="page-head">
+      <span class="kicker">风险事件档案 · {r.status} {st.label}</span>
+      <h1>{h1}</h1>
+      <p class="lede">{r.summary}</p>
+      <p class="byline">
+        <span>作者：<a href={site.author.path} rel="author">{site.author.name}</a></span>
+        <span>建档时间：<time datetime={site.launched}>{site.launched}</time></span>
+        <span>最新核查：<time datetime={r.checkedAt}>{r.checkedAt}</time></span>
+      </p>
+    </header>
+    <section class="section" aria-label="事件详情">
+      <RiskCard r={r} heading="h2" showCaseLink={false} />
+    </section>
+    <section class="section" aria-labelledby="meaning">
+      <h2 id="meaning">这条记录意味着什么</h2>
+      <p>{st.desc}本记录的依据是运营方自己发布、目前仍可打开的公告（证据等级 E1）。{r.status === 'R09' ? '它说明的是特定地区的业务安排，品牌在其他地区继续运营，不应被理解为品牌停运。' : '公告提到的迁移去向是另一个品牌，本站没有核实迁移是否对所有用户生效，也不为迁移目标作任何推荐。'}</p>
+      <p>如果你是受影响的用户，请只按公告中给出的渠道处理余额与退款，保存好订单和付款记录，警惕自称“官方迁移”“代办退款”的私信与网站。处理步骤见<a href="/risk/recovery/">机场跑路后的止损指南</a>，识别仿冒站点的方法见<a href="/risk/fake-websites/">假机场官网</a>。</p>
+      <p>返回<a href="/risk/">跑路机场名单查询</a>；记录有误请通过<a href="/risk/corrections/">更正入口</a>反馈。</p>
+    </section>
+    <AuthorCard />
+  </article>
+</Base>

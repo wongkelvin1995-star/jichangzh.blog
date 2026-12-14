@@ -1,0 +1,57 @@
+---
+import site from '../data/site.json';
+import { pages } from '../lib/seo';
+import { providerCount } from '../lib/providers';
+
+const pick = (urls: string[]) => urls.map((u) => pages.find((p) => p.url === u)!).filter(Boolean);
+const cols = [
+  {
+    title: '年度横评',
+    links: [
+      { url: '/', label: `${site.year} 年度机场推荐` },
+      ...pick(['/ranking/', '/ranking/s-plus/', '/ranking/s/', '/ranking/a-plus/', '/ranking/a/']).map((p) => ({ url: p.url, label: p.label })),
+      { url: '/providers/', label: `${providerCount} 家品牌资料库` },
+      { url: '/pricing/', label: '价格比较' },
+      { url: '/compare/', label: '品牌对照' },
+    ],
+  },
+  {
+    title: '专题与指南',
+    links: pages.filter((p) => ['topic', 'guide', 'security'].includes(p.type)).map((p) => ({ url: p.url, label: p.label })),
+  },
+  {
+    title: '风险中心',
+    links: [
+      ...pages.filter((p) => p.url === '/risk/' || p.type === 'risk').map((p) => ({ url: p.url, label: p.label })),
+    ],
+  },
+  {
+    title: '关于与政策',
+    links: [
+      ...pick(['/about/', '/author/kelvin/', '/methodology/', '/editorial-policy/', '/disclosure/', '/sources/', '/changelog/', '/contact/', '/privacy/', '/articles/', '/faq/']).map((p) => ({ url: p.url, label: p.label })),
+    ],
+  },
+];
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-grid" aria-label="页脚导航">
+      {
+        cols.map((c) => (
+          <div>
+            <h2>{c.title}</h2>
+            <ul>
+              {c.links.map((l) => <li><a href={l.url}>{l.label}</a></li>)}
+            </ul>
+          </div>
+        ))
+      }
+    </nav>
+    <div class="footer-bottom">
+      <p>{site.disclosureShort}</p>
+      <p>本站内容用于网络服务资料整理、消费比较与风险教育，不构成任何保证。价格与品牌资料核对于 {site.dataCheckedAt}，购买前请以品牌结算页为准。请遵守所在国家或地区的法律法规及相关平台的服务条款。</p>
+      <p>© {site.year} {site.name}（{site.nameEn}） · 作者与编辑：<a href={site.author.path}>{site.author.name}</a> · <a href="/sitemap.xml">Sitemap</a></p>
+    </div>
+  </div>
+</footer>

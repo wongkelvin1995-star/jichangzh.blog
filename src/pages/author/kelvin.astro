@@ -1,0 +1,126 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import site from '../../data/site.json';
+import { pageMeta, crumbsFor } from '../../lib/seo';
+import { providerCount } from '../../lib/providers';
+import { publishedRecords } from '../../lib/risk';
+import { graph, website, organization, person, breadcrumbList, webPage } from '../../lib/schema';
+import { abs } from '../../lib/seo';
+
+const url = site.author.path;
+const meta = pageMeta(url);
+const crumbs = crumbsFor(url);
+const articles = (await getCollection('articles')).sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime() || a.id.localeCompare(b.id));
+const knowsAbout = ['机场推荐', '套餐价格与性价比分析', '网络节点质量', 'IEPL 与 IPLC 专线', '客户端使用', '服务运营风险观察'];
+const toc = [
+  { id: 'about', text: '关于凯文' },
+  { id: 'areas', text: '研究领域' },
+  { id: 'philosophy', text: '内容创作理念' },
+  { id: 'verify', text: '资料核查方法' },
+  { id: 'evaluate', text: '推荐评价体系' },
+  { id: 'editorial', text: '编辑审核标准' },
+  { id: 'disclosure', text: '商业关系披露' },
+  { id: 'corrections', text: '内容纠错机制' },
+  { id: 'articles', text: '发布与编辑的文章' },
+  { id: 'contact', text: '联系方式' },
+];
+const jsonld = graph(
+  website(),
+  organization(),
+  breadcrumbList(url, crumbs),
+  {
+    ...webPage({ url, title: meta.title, description: meta.description, type: 'ProfilePage', published: site.launched, modified: meta.updated }),
+    mainEntity: { '@id': abs(url + '#person') },
+  },
+  person(site.author.bioShort, knowsAbout),
+);
+---
+
+<Base url={url} title={meta.title} description={meta.description} crumbs={crumbs} jsonld={jsonld} ogType="profile" toc={toc}>
+  <article>
+    <header class="page-head">
+      <div class="author-card">
+        <img src={site.author.avatar} alt="作者凯文的头像" width="160" height="160" style="width:120px;height:120px" />
+        <div>
+          <span class="kicker">作者与编辑</span>
+          <h1>{meta.h1}</h1>
+          <p>{site.author.bioShort}</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="about">
+      <h2 id="about">关于凯文</h2>
+      <p>凯文（Kelvin）是一名网络爱好者，关注机场服务、网络加速技术与互联网连接体验，在机场综合担任作者与编辑。在这个站点上，凯文的工作围绕一个年度问题展开：面对数十家定价相近、说法相似的机场品牌，读者能依据哪些可以核对的事实做选择，又该避开哪些风险。</p>
+      <p>为此，机场综合建立了 {providerCount} 家品牌的资料库，把每家的套餐换算到同一口径——月付价、年付折月价和每 GB 成本——并把品牌宣称、历史测试记录与缺失字段分开标注。同时，凯文负责风险档案的来源核查：逐条打开停运公告、官方频道和社区报告，按证据等级记录，目前公开的 {publishedRecords.length} 条记录都附有原始来源与核查日期。</p>
+      <p>凯文目前没有可以引用的自有测试资料，因此本站的文章不使用“实测”一类的说法，也不给品牌打总分；涉及延迟与测速的数字都注明了提供方和局限。凯文不是任何机场品牌的站长或运营者。本站收录的品牌均带有推广返利链接，这一关系在页面上明确披露，最终的选择由读者根据自身情况作出。</p>
+    </section>
+
+    <section class="section" aria-labelledby="areas">
+      <h2 id="areas">在本站的研究领域</h2>
+      <div class="grid c2">
+        <div class="tile"><h3>机场品牌资料研究</h3><p>整理品牌的套餐、线路、客户端与售后资料，标注资料状态与核对日期。</p></div>
+        <div class="tile"><h3>套餐价格与性价比分析</h3><p>统一换算月付、年付折月价与每 GB 成本，区分按月重置套餐与一次性流量包。</p></div>
+        <div class="tile"><h3>网络节点质量研究</h3><p>解读延迟、丢包、抖动与在线率的含义，以及单次记录的局限。</p></div>
+        <div class="tile"><h3>线路与 IP 知识</h3><p>说明 IEPL、IPLC、中转线路与出口 IP 属性的区别和判断方法。</p></div>
+        <div class="tile"><h3>客户端使用知识</h3><p>官方客户端与 Clash、Shadowrocket 等第三方客户端的取舍与注意事项。</p></div>
+        <div class="tile"><h3>服务运营风险观察</h3><p>停运、失联、业务调整与仿冒网站的记录与识别方法。</p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="philosophy">
+      <h2 id="philosophy">内容创作理念</h2>
+      <p>帮助读者理解不同网络服务的特点、使用条件与选择方法，为不同预算、设备和使用场景提供参考信息。每篇文章只回答一个具体问题，先给结论，再讲依据和适用条件，优势与限制都写。凯文重视资料来源、信息时效、推荐依据与商业关系透明度，不仅凭宣传内容或推广收益判断服务质量。</p>
+    </section>
+
+    <section class="section" aria-labelledby="verify">
+      <h2 id="verify">资料核查方法</h2>
+      <ul>
+        <li>先读原始资料再下笔：品牌资料库、套餐页信息与官方公告优先。</li>
+        <li>逐项核对品牌名称、套餐价格、流量与重置规则、节点地区与线路、客户端与订阅获取方式、试用与退款条款。</li>
+        <li>来自品牌方的说法标注“品牌宣称”；品牌方提供的测试记录注明提供方与日期，并说明本站未复核。</li>
+        <li>风险记录按十种状态与五级证据等级判定，转载同一消息的多个网站只算一个来源，详见<a href="/risk/methodology/">风险档案核查标准</a>。</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="evaluate">
+      <h2 id="evaluate">推荐评价体系</h2>
+      <p>本站使用七个维度、100 分制的评价框架，每个维度都有公开的计算规则。只有数据齐备的维度才评估，缺少数据的维度标注为“数据收集中”且不给分，七个维度全部完成才给总分。本年度只有价格一项数据齐全，因此全站显示“暂无评分”。TOP 12 是编辑推荐顺序，不是测试排名。完整规则见<a href="/methodology/">机场测评标准</a>。</p>
+    </section>
+
+    <section class="section" aria-labelledby="editorial">
+      <h2 id="editorial">编辑审核标准</h2>
+      <ul>
+        <li>标题与正文一致，不使用“最快”“永不断连”“百分百解锁”等无法兑现的说法。</li>
+        <li>价格、节点与运营状态注明资料时间与适用条件。</li>
+        <li>发布时间是首次公开的时间；“最后更新”只在事实、数据或结论发生变化时改动，不为制造更新频率修改日期。</li>
+        <li>相近的问题不重复建页，已有页面优先更新。完整内容见<a href="/editorial-policy/">编辑政策</a>。</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="disclosure">
+      <h2 id="disclosure">商业关系披露</h2>
+      <p>机场综合收录的 {providerCount} 家品牌全部带有推广链接，读者通过这些链接注册或购买时，本站可能获得返利。凯文不是灵动云或其他任何品牌的站长、运营者，本站目前没有自有品牌。推广链接统一标注 rel="sponsored nofollow"，按钮上写明“推广链接”；返利不影响价格数据的呈现，也不进入任何评分公式。详见<a href="/disclosure/">利益披露</a>。</p>
+    </section>
+
+    <section class="section" aria-labelledby="corrections">
+      <h2 id="corrections">内容纠错机制</h2>
+      <p>读者可以通过下方的邮箱指出错误或过期信息。凯文收到后先核实；确认有误则更正正文，属于实质性修改的同步更新“最后更新”日期，并在<a href="/changelog/">更新日志</a>中记录。品牌方提出异议时同样以可核实的资料为准；风险记录的更正方式见<a href="/risk/corrections/">风险记录更正</a>。</p>
+    </section>
+
+    <section class="section" aria-labelledby="articles">
+      <h2 id="articles">凯文发布与编辑的文章</h2>
+      <p class="section-sub">本站全部 {articles.length} 篇原创文章均由凯文发布与编辑，按发布时间倒序排列。</p>
+      <ul class="link-list">
+        {articles.map((a) => <li><a href={`/articles/${a.id}/`}>{a.data.title}</a><span class="meta">{a.data.category} · {a.data.publishDate.toISOString().slice(0, 10)}</span></li>)}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="contact">
+      <h2 id="contact">联系方式</h2>
+      <p>电子邮件：<a href={`mailto:${site.author.email}`}>{site.author.email}</a></p>
+      <p class="small muted">本站不公开其他个人主页或社交账号。来信请说明涉及的页面与具体内容，不要发送账号密码等敏感信息。</p>
+    </section>
+  </article>
+</Base>

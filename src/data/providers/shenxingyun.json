@@ -1,0 +1,189 @@
+{
+  "slug": "shenxingyun",
+  "sourceOrder": 33,
+  "name": "神行云",
+  "fullName": null,
+  "aliases": [
+    "神行加速"
+  ],
+  "nameEn": "ShenXing（ShenXingYun）",
+  "logo": null,
+  "affiliateUrl": "https://a01vipaff.shenxingaff.com/#/?code=jPcNagIs",
+  "relationship": "affiliate",
+  "founded": "2026 年 9 月",
+  "positioning": "低单价的专线机场，入门月付 ¥19.88，使用原生家宽 IP",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "各地区节点数：香港 20、台湾 10、日本 10、新加坡 10，另有美国节点；别名：神行加速",
+    "lineType": "IPLC 专线（BGP 三网优化）",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不限速"
+  },
+  "clients": {
+    "devices": "全部套餐不限设备",
+    "platforms": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "神行·性价比包",
+      "trafficGB": 100,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 19.88,
+        "quarter": 53.88,
+        "halfyear": 101.88,
+        "year": 190.88
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "神行·基础包",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 24.88,
+        "quarter": 67.88,
+        "halfyear": 126.88,
+        "year": 238.88
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "神行·进阶包",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 38.88,
+        "quarter": 104.88,
+        "halfyear": 198.88,
+        "year": 373.88
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "神行·尊享包",
+      "trafficGB": 666,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 68.88,
+        "quarter": 185.88,
+        "halfyear": 351.88,
+        "year": 661.88
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "神行·年付特惠版",
+      "trafficGB": 60,
+      "trafficUnit": "30days",
+      "prices": {
+        "year": 96
+      },
+      "note": "折合 ¥8/月；不参与 7 折优惠；流量规则：年付特惠版从购买日起每 30 天自动刷新流量"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "神行·不限时小包",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 99
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "神行·不限时大包",
+      "trafficGB": 333,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 298
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "神行·不限时至尊包",
+      "trafficGB": 555,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 489
+      },
+      "note": "流量不过期，用完为止"
+    }
+  ],
+  "discountRules": "季付 9 折、半年付 8.5 折、年付 8 折",
+  "trafficRules": [
+    "年付特惠版从购买日起每 30 天自动刷新流量",
+    "不限速，官标最高 500Mbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、YouTube（使用原生家宽 IP）",
+    "ai": "ChatGPT、Gemini、Claude",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "sx0077",
+    "discount": "7 折",
+    "appliesTo": "常规周期套餐（神行·性价比包、神行·基础包、神行·进阶包、神行·尊享包）",
+    "excludes": "神行·年付特惠版、不限时流量包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "面板内在线客服与工单、Telegram 交流群",
+    "hours": null,
+    "refund": "退款条款未公开",
+    "trial": "不提供免费试用，可购买 ¥19.88/月、100 GB 的性价比包付费体验",
+    "payment": "支付宝、微信支付、USDT"
+  },
+  "strengths": [
+    "新客优惠码 7 折；季付 9 折、半年付 8.5 折、年付 8 折"
+  ],
+  "suitableFor": [
+    "关注每 GB 单价的人",
+    "偶尔使用的人",
+    "多设备用户"
+  ],
+  "limitations": [
+    "退款条款未公开",
+    "优惠码新客专享，不适用神行·年付特惠版",
+    "防骗提醒：官网域名可能不定期更换，请从推广链接进入，不要自行搜索",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

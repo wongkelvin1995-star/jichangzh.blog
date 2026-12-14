@@ -1,0 +1,31 @@
+---
+// 品牌方形图标（表格、卡片、侧栏）。图片文件名为英文 slug，alt 含中英文品牌名，写明宽高。
+import { brandLogo, type Provider } from '../lib/providers';
+interface Props {
+  provider: Provider;
+  size?: 'sm' | 'lg';
+  eager?: boolean;
+}
+const { provider, size = 'sm', eager = false } = Astro.props;
+const px = size === 'lg' ? 72 : 32;
+const bl = brandLogo(provider.slug);
+const alt = `${provider.name}${bl?.en ? `（${bl.en}）` : ''}品牌标志`;
+---
+
+{
+  bl ? (
+    <img
+      class:list={['logo', { lg: size === 'lg' }]}
+      src={bl.icon}
+      alt={alt}
+      width={px}
+      height={px}
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+    />
+  ) : (
+    <span class:list={['logo', 'mono', { lg: size === 'lg' }]} role="img" aria-label={`${provider.name}（暂无品牌标志）`}>
+      {[...provider.name][0]}
+    </span>
+  )
+}

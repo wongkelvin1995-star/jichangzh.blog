@@ -1,0 +1,13 @@
+---
+import { getCollection } from 'astro:content';
+import LongformPage from '../../components/LongformPage.astro';
+
+// 风险知识页：signals / recovery / fake-websites / methodology
+export async function getStaticPaths() {
+  const entries = await getCollection('risk');
+  return entries.map((e) => ({ params: { slug: e.data.url.split('/')[2] }, props: { entry: e } }));
+}
+const { entry } = Astro.props;
+---
+
+<LongformPage entry={entry} />

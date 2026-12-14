@@ -1,0 +1,28 @@
+---
+import SimplePage from '../components/SimplePage.astro';
+import site from '../data/site.json';
+const url = '/contact/';
+---
+
+<SimplePage url={url} kicker="联系方式" lede="机场综合由作者凯文个人维护。发现错误、过期价格或风险记录需要更正，请通过电子邮件联系。">
+  <section class="section" aria-labelledby="mail">
+    <h2 id="mail">电子邮件</h2>
+    <p><a href={`mailto:${site.author.email}`}>{site.author.email}</a></p>
+    <p>来信时建议写明：</p>
+    <ul>
+      <li>涉及的页面地址；</li>
+      <li>你认为有误的具体内容；</li>
+      <li>可以公开访问的依据，例如品牌官网的套餐页、官方公告或官方频道帖子。</li>
+    </ul>
+    <p>风险记录的更正请参照<a href="/risk/corrections/">风险记录更正说明</a>准备材料。核实后的更正会记录在<a href="/changelog/">更新日志</a>。</p>
+  </section>
+  <section class="section" aria-labelledby="not">
+    <h2 id="not">本站不提供的服务</h2>
+    <ul>
+      <li>本站不是任何机场品牌的客服，无法处理订单、退款、账号或连接问题，请联系对应品牌的官方客服。</li>
+      <li>本站不接受付费发布或撤下风险记录，也不出售榜单位置。</li>
+      <li>请不要在邮件中发送账号密码、完整的付款账号等敏感信息。</li>
+    </ul>
+    <p>本站由个人维护，回复可能需要几天时间。</p>
+  </section>
+</SimplePage>

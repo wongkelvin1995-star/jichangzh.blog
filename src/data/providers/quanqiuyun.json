@@ -1,0 +1,206 @@
+{
+  "slug": "quanqiuyun",
+  "sourceOrder": 12,
+  "name": "全球云",
+  "fullName": null,
+  "aliases": [
+    "GlobalCloud",
+    "QuanQiu Cloud"
+  ],
+  "nameEn": "QuanQiYun",
+  "logo": "/images/brands/quanqiuyun-logo-icon.webp",
+  "affiliateUrl": "https://n3oplhjnm.quanqiugttt1.club/#/?code=BeEIuMLA",
+  "relationship": "affiliate",
+  "founded": "2026 年",
+  "positioning": "大流量机场，入门月付 ¥20 含 120 GB，顶档每月 1500 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "香港 20、台湾 10、日本 10、新加坡 10、美国 10（其他地区需联系客服增加）",
+    "lineType": "BGP 智能优化 + 专线出口；轻量版为 IPLC 专线",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、路由器",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "入门方案",
+      "trafficGB": 120,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 20,
+        "quarter": 54,
+        "halfyear": 102,
+        "year": 192
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "进阶方案",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 40,
+        "quarter": 108,
+        "halfyear": 204,
+        "year": 384
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "高端方案",
+      "trafficGB": 700,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 100,
+        "quarter": 270,
+        "halfyear": 510,
+        "year": 960
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "商业方案",
+      "trafficGB": 1500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 180,
+        "quarter": 486,
+        "halfyear": 918,
+        "year": 1728
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "轻量版",
+      "trafficGB": 59,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 99
+      },
+      "note": "全 IPLC 专线"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时轻量包",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 100
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时标准包",
+      "trafficGB": 400,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 360
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时大容量包",
+      "trafficGB": 800,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 700
+      },
+      "note": null
+    },
+    {
+      "group": "独享/定制",
+      "name": "独享私人专线节点",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": "独立带宽、独立公网 IP，约 2–3 个工作日交付"
+    }
+  ],
+  "discountRules": "季付 9 折、半年付 85 折、年付 8 折、两年付 7 折、三年付 6 折",
+  "trafficRules": [
+    "周期套餐按月重置流量（自然月 1 日或购买日重置，以账户显示为准），未用完的流量不结转到下月",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "Netflix、Hulu、HBO、Disney+、DAZN",
+    "ai": "ChatGPT、Claude",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "qq88",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（入门方案、进阶方案、高端方案、商业方案）",
+    "excludes": "独享私人专线节点",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "工单、Telegram",
+    "hours": "7×24 小时",
+    "refund": "以客服答复为准",
+    "trial": "需联系客服询问",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "全节点 1x、不限速、不限设备",
+    "长周期最低三年付 6 折",
+    "可选独享私人专线"
+  ],
+  "suitableFor": [
+    "流量需求大的人",
+    "需要独享 IP 的人",
+    "多设备用户"
+  ],
+  "limitations": [
+    "其他地区需联系客服增加",
+    "优惠码使用限制：新用户专享",
+    "优惠码不适用：独享私人专线节点",
+    "订阅链接不在用户中心直接显示，需联系客服获取",
+    "节点测速：暂无测试记录"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": [
+      "英文名：站长 2026-12-12 提供的品牌标志字标“QUANQIYUN”；2026-12-14 站长确认英文名以标志为准，资料库中的“QuanQiu Cloud”作为别名"
+    ]
+  }
+}

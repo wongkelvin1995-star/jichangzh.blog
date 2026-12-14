@@ -1,0 +1,176 @@
+{
+  "slug": "sujie",
+  "sourceOrder": 28,
+  "name": "速界",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "SuJie",
+  "logo": "/images/brands/sujie-logo-icon.webp",
+  "affiliateUrl": "https://work.speedworldaff.cc/#/?code=sRNgp64F",
+  "relationship": "affiliate",
+  "founded": "2024 年",
+  "positioning": "低价入门、地区多的 IPLC 专线机场，¥15 可单月试用",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "马来西亚",
+      "越南",
+      "菲律宾",
+      "泰国",
+      "印度",
+      "德国",
+      "英国",
+      "法国",
+      "阿根廷"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "各地区节点数：香港 20、台湾 10、日本 10、新加坡 10、美国 10、韩国 3（节点地区列表以“等”结尾）",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "VMess",
+      "Trojan"
+    ],
+    "multiplier": "全节点 1x 倍率，高峰不降速"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、Linux",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "极速版",
+      "trafficGB": 130,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25,
+        "quarter": 70,
+        "halfyear": 130,
+        "year": 230
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "超速版",
+      "trafficGB": 260,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 50,
+        "quarter": 142.5,
+        "halfyear": 270,
+        "year": 560
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "光速版",
+      "trafficGB": 550,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 99,
+        "quarter": 285,
+        "halfyear": 540,
+        "year": 1080
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "跃迁版",
+      "trafficGB": 1000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 200,
+        "quarter": 570,
+        "halfyear": 1080,
+        "year": 2040
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "单月试用",
+      "trafficGB": 50,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 15
+      },
+      "note": "不参加优惠活动"
+    },
+    {
+      "group": "年付小包",
+      "name": "限时年付",
+      "trafficGB": 70,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 90
+      },
+      "note": "可花 ¥10 重置流量"
+    }
+  ],
+  "discountRules": "两年付 7 折、三年付 6 折",
+  "trafficRules": [
+    "不限速，高峰不降速，最高 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、TikTok（使用原生 IP）",
+    "ai": "ChatGPT",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "sujie888",
+    "discount": "8 折",
+    "appliesTo": "常规周期订阅套餐（具体优惠资格以结算页为准）",
+    "excludes": "单月试用",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官网在线客服、用户中心工单系统",
+    "hours": "全天在线",
+    "refund": "可联系客服或提交工单咨询退款，具体条件以官方服务条款为准",
+    "trial": "有 ¥15 单月试用套餐（50 GB）",
+    "payment": "支付宝；微信支付、USDT 是否可用请联系客服确认"
+  },
+  "strengths": [
+    "¥15 单月试用，地区多（含韩国、欧洲、南美），不限设备"
+  ],
+  "suitableFor": [
+    "预算有限想先试一个月的人",
+    "需要多出口地区的人",
+    "多设备用户"
+  ],
+  "limitations": [
+    "单月试用不参加优惠活动",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

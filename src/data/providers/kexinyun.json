@@ -1,0 +1,179 @@
+{
+  "slug": "kexinyun",
+  "sourceOrder": 27,
+  "name": "可信云",
+  "fullName": null,
+  "aliases": [
+    "KeXin Cloud"
+  ],
+  "nameEn": "Kosing Cloud",
+  "logo": "/images/brands/kexinyun-logo-icon.webp",
+  "affiliateUrl": "https://work.kosingaff.com/#/?code=Ho0l8Dcm",
+  "relationship": "affiliate",
+  "founded": "2026 年 3 月",
+  "positioning": "全 IEPL 专线、低门槛入门的机场，最低月付 ¥15 含 60 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "东南亚",
+      "印度",
+      "欧美"
+    ],
+    "nodeCount": "60+",
+    "nodeNote": "香港、台湾、日本、新加坡、美国、韩国，另有东南亚、印度、欧美，共 60+ 个节点",
+    "lineType": "全 IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "1x 流量倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、Linux、路由器",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "基础版 Basic",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25,
+        "quarter": 71.25,
+        "halfyear": 135,
+        "year": 255
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "标准版 Standard",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 50,
+        "quarter": 142.5,
+        "halfyear": 270,
+        "year": 510
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "专业版 Pro",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 100,
+        "quarter": 285,
+        "halfyear": 540,
+        "year": 1020
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "旗舰版 Ultimate",
+      "trafficGB": 1200,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 200,
+        "quarter": 570,
+        "halfyear": 1080,
+        "year": 2040
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "月付小包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 15
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "年费小礼包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "轻量不限时",
+      "trafficGB": 50,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 50
+      },
+      "note": "仅限前 1 万名用户；流量不过期，用完为止"
+    }
+  ],
+  "discountRules": "季付 95 折、半年付 9 折、年付 85 折、两年付 8 折、三年付 7 折",
+  "trafficRules": [
+    "流量用完可重置，享 9 折",
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": "解锁各大流媒体；跨境 / 社交：TikTok",
+    "ai": "ChatGPT、Gemini",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "kxy80",
+    "discount": "8 折（立减 20%）",
+    "appliesTo": "常规周期订阅套餐（特殊优惠套餐以结算页为准）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "Telegram：@ZT4562",
+    "hours": null,
+    "refund": "需联系客服申请，具体退款条件以官方答复为准",
+    "trial": "无公开免费试用，¥15/月、60 GB 的月付小包可作为付费体验",
+    "payment": "支付宝、USDT；微信支付是否可用请咨询客服"
+  },
+  "strengths": [
+    "最低月付 ¥15，全 IEPL 专线，60+ 专线节点"
+  ],
+  "suitableFor": [
+    "预算有限想先买一个月试用的人",
+    "偶尔使用的人",
+    "多设备用户"
+  ],
+  "limitations": [
+    "轻量不限时仅限前 1 万名用户"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

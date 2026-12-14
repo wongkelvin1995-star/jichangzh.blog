@@ -1,0 +1,199 @@
+{
+  "slug": "xingdaomeng",
+  "sourceOrder": 18,
+  "name": "星岛梦",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "StarDream",
+  "logo": "/images/brands/xingdaomeng-logo-icon.webp",
+  "affiliateUrl": "https://vip05.xdmaffvip.com/#/?code=hwCvKvoe",
+  "relationship": "affiliate",
+  "founded": "2025 年 10 月",
+  "positioning": "套餐形式丰富的 IEPL / IPLC 专线机场，入门 ¥25 含 150 GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "香港 20、台湾 5、日本 10、新加坡 10、美国 10",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率"
+  },
+  "clients": {
+    "devices": "不限设备，电脑、手机、路由器可同时在线",
+    "platforms": "Windows、macOS、iOS、Android",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "超量150G",
+      "trafficGB": 150,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 25,
+        "quarter": 75,
+        "halfyear": 135,
+        "year": 240
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "进阶300G",
+      "trafficGB": 300,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 50,
+        "quarter": 145,
+        "halfyear": 270,
+        "year": 480
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "闪光500G",
+      "trafficGB": 500,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 70,
+        "quarter": 195,
+        "halfyear": 385,
+        "year": 699
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "旗舰1T版",
+      "trafficGB": 1000,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 130,
+        "quarter": 370,
+        "halfyear": 699,
+        "year": 1249
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "贴心小包",
+      "trafficGB": 60,
+      "trafficUnit": "30days",
+      "prices": {
+        "year": 96
+      },
+      "note": "全 IPLC 专线"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永久不限时 100",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 100
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永久不限时 300",
+      "trafficGB": 300,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 300
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永久不限时 1TB",
+      "trafficGB": 1000,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 600
+      },
+      "note": "续费 9 折"
+    },
+    {
+      "group": "独享/定制",
+      "name": "定制套餐",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": "细节以客服报价为准"
+    }
+  ],
+  "discountRules": "两年付 7 折、三年付 6 折，长期有效",
+  "trafficRules": [
+    "每 30 天自动刷新流量",
+    "晚高峰不降速，单节点峰值至 2.5 Gbps（品牌说明）"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu、TikTok",
+    "ai": "ChatGPT、Copilot、Gemini",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "nmw888",
+    "discount": "9 折",
+    "appliesTo": "常规周期套餐（超量150G、进阶300G、闪光500G、旗舰1T版）",
+    "excludes": "贴心小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "在线客服、工单",
+    "hours": "全天在线",
+    "refund": "按订单及套餐条款执行，无固定无理由退款承诺",
+    "trial": "需联系客服",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "全节点 1x、晚高峰不降速",
+    "有永久不限时流量包",
+    "两年付 7 折、三年付 6 折"
+  ],
+  "suitableFor": [
+    "学生",
+    "多设备家庭或小团队",
+    "需要多地区出口的人",
+    "偶尔使用的人"
+  ],
+  "limitations": [
+    "无固定无理由退款承诺",
+    "优惠码使用限制：新用户专享",
+    "优惠码不适用：贴心小包",
+    "节点测速：暂无测试记录"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

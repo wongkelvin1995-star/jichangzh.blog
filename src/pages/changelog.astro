@@ -1,0 +1,18 @@
+---
+import SimplePage from '../components/SimplePage.astro';
+import changelog from '../data/changelog.json';
+const url = '/changelog/';
+---
+
+<SimplePage url={url} kicker="更新日志" lede="这里只记录内容与数据的实际变更：品牌资料、价格、风险档案与文章的新增和修订。本站不为了显示“最近更新”而修改日期。">
+  <section class="section" aria-labelledby="log">
+    <h2 id="log">变更记录</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="网站变更记录">
+      <table>
+        <thead><tr><th scope="col">日期</th><th scope="col">类别</th><th scope="col">变更内容</th></tr></thead>
+        <tbody>{changelog.map((c) => <tr><td class="nowrap">{c.date}</td><td class="nowrap">{c.type}</td><td>{c.text}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p>风险档案的逐条变更另见<a href="/risk/updates/">风险更新日志</a>；资料的出处与核对日期见<a href="/sources/">资料来源</a>。</p>
+  </section>
+</SimplePage>

@@ -1,0 +1,50 @@
+---
+import SimplePage from '../../components/SimplePage.astro';
+import site from '../../data/site.json';
+const url = '/risk/corrections/';
+const toc = [
+  { id: 'who', text: '谁可以提交' },
+  { id: 'what', text: '需要提供的材料' },
+  { id: 'how', text: '处理流程' },
+  { id: 'principles', text: '处理原则' },
+];
+---
+
+<SimplePage url={url} kicker="风险中心" toc={toc} lede="风险档案里的任何一条记录都可以更正，被收录的品牌也可以对跑路名单提出申诉。如果你发现状态已经变化、来源有误，或者某条记录把你的服务和另一个同名服务混在了一起，请按下面的方式联系本站。">
+  <section class="section" aria-labelledby="who">
+    <h2 id="who">谁可以提交</h2>
+    <ul>
+      <li>受影响的用户：服务已经恢复、迁移已经到账，或者你掌握了本站没有收录的官方公告。</li>
+      <li>被记录的品牌方：认为记录与事实不符，或者被误认为另一个同名服务。</li>
+      <li>任何读者：发现来源链接失效、日期写错或描述不准确。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="what">
+    <h2 id="what">需要提供的材料</h2>
+    <ol>
+      <li>记录名称与你认为有误的具体字段（例如状态、事件时间、来源）。</li>
+      <li>可以公开访问的依据：官方频道帖子、官网公告页或其网页存档的链接。只有截图时，请说明截图的出处与时间。</li>
+      <li>品牌方申诉时，请提供能证明身份的方式，例如从官方频道或官网公布的联系方式发出说明。</li>
+    </ol>
+    <p>请把材料发到 <a href={`mailto:${site.author.email}`}>{site.author.email}</a>，邮件标题写“风险记录更正：品牌名”。请不要发送账号密码、完整的付款账号等敏感信息。</p>
+  </section>
+  <section class="section" aria-labelledby="how">
+    <h2 id="how">处理流程</h2>
+    <ol>
+      <li>收到后先打开所附来源核对；来源可访问、与描述一致的，按<a href="/risk/methodology/">风险档案核查标准</a>重新判定状态与证据等级。</li>
+      <li>需要更正的，修改记录内容和“最新核查”日期，并在<a href="/risk/updates/">风险更新日志</a>里写明改了什么、依据是什么。</li>
+      <li>无法核实的材料不会直接采用，但会作为线索继续跟进，并回复说明原因。</li>
+    </ol>
+    <p>本站由作者个人维护，回复可能需要几天时间。处理时限不作承诺。</p>
+  </section>
+  <section class="section" aria-labelledby="principles">
+    <h2 id="principles">处理原则</h2>
+    <ul>
+      <li>以可核实的公开资料为准，不因任何一方的身份或态度改变结论。</li>
+      <li>已恢复的服务改为“已恢复”或“部分恢复”，保留历史时间线，不删除事件本身。</li>
+      <li>确认属于同名误认的，修改记录的识别信息，必要时撤下该条记录，并在更新日志中说明。</li>
+      <li>本站与被记录品牌之间的商业关系不会影响记录内容；本站与收录在资料库中的品牌存在推广返利关系，详见<a href="/disclosure/">利益披露</a>。</li>
+    </ul>
+    <p>其他内容的错误请通过<a href="/contact/">联系方式</a>反馈。</p>
+  </section>
+</SimplePage>

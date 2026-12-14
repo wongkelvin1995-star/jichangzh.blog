@@ -1,0 +1,26 @@
+{
+  "name": "risk",
+  "errors": [],
+  "warnings": [
+    "magicat-2026 仅单一来源，需定期复查",
+    "inets-2026 仅单一来源，需定期复查"
+  ],
+  "info": {
+    "published": 20,
+    "byStatus": {
+      "R01": 2,
+      "R02": 12,
+      "R08": 2,
+      "R03": 2,
+      "R09": 1,
+      "R07": 1
+    },
+    "byEvidence": {
+      "E1": 3,
+      "E3": 13,
+      "E4": 2,
+      "E2": 2
+    },
+    "pending": 16
+  }
+}

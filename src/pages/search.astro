@@ -1,0 +1,17 @@
+---
+// 站内搜索：静态索引 + 浏览器端过滤。noindex，且不生成任何带参数的可索引 URL。
+import SimplePage from '../components/SimplePage.astro';
+const url = '/search/';
+---
+
+<SimplePage url={url} lede="在品牌档案、专题、文章与风险记录中搜索。搜索在你的浏览器内完成。" authorCard={false} sidebar="none">
+  <section class="section" aria-labelledby="s">
+    <h2 id="s">搜索</h2>
+    <form role="search" action="/search/" method="get" class="table-tools" id="search-form">
+      <label style="flex:1 1 260px">关键词<input type="search" name="q" id="search-q" placeholder="例如：灵动云、IEPL、退款" /></label>
+      <button class="btn" type="submit">搜索</button>
+    </form>
+    <p id="search-status" class="muted" aria-live="polite">需要启用 JavaScript 才能使用站内搜索；也可以直接浏览<a href="/providers/">品牌资料库</a>、<a href="/articles/">原创文章</a>与<a href="/risk/">风险档案</a>。</p>
+    <ol id="search-results" class="search-results"></ol>
+  </section>
+</SimplePage>

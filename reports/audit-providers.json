@@ -1,0 +1,22 @@
+{
+  "name": "providers",
+  "errors": [],
+  "warnings": [
+    "lingmao 套餐“大流量定制（直播、电商专线）”流量未注明",
+    "u1s1 套餐“定制包”流量未注明",
+    "yuzhouyun 套餐“家宽定制套餐”流量未注明",
+    "liulianyun 没有品牌标志（以名称首字代替）",
+    "shandianyun 套餐“新手体验”流量未注明",
+    "shandianyun 套餐“标准套餐”流量未注明",
+    "shandianyun 没有品牌标志（以名称首字代替）",
+    "huanqiuyun 没有品牌标志（以名称首字代替）",
+    "shenxingyun 没有品牌标志（以名称首字代替）",
+    "yunjieyun 没有品牌标志（以名称首字代替）"
+  ],
+  "info": {
+    "providers": 34,
+    "plans": 256,
+    "withLogo": 29,
+    "complete": 34
+  }
+}

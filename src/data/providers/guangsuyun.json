@@ -1,0 +1,191 @@
+{
+  "slug": "guangsuyun",
+  "sourceOrder": 19,
+  "name": "光速云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "LightSpeed",
+  "logo": "/images/brands/guangsuyun-logo-icon.webp",
+  "affiliateUrl": "https://eszqd.guangzssytt.cyou/#/?code=nnRRD56A",
+  "relationship": "affiliate",
+  "founded": "2020 年",
+  "positioning": "全 IEPL 专线机场，月付 ¥25 起含 168 GB，轻量B版为 IPLC 专线，有美国原生家宽 IP 定制",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "英国",
+      "法国",
+      "德国",
+      "土耳其",
+      "泰国",
+      "巴西"
+    ],
+    "nodeCount": "60+",
+    "nodeNote": "节点地区列表以“等”结尾；香港 20、台湾 5、日本 10、新加坡 10、美国 10、马来西亚 2（其余地区官网未标数量）；轻量B版节点：香港 20、台湾 10、日本 10、新加坡 10、美国 10、韩国 2、阿根廷 2，另有马来西亚、越南、菲律宾、泰国、印度、德国、法国、英国等",
+    "lineType": "周期套餐与 147 永久套餐为全 IEPL 专线，轻量B版为全 IPLC 专线，定制套餐为全 IPLC 专线接入",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不降速"
+  },
+  "clients": {
+    "devices": "不限设备，电脑、手机、路由器可同时在线",
+    "platforms": "Windows、macOS、iOS、Android、Linux",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "极速A版",
+      "trafficGB": 168,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 25,
+        "quarter": 74,
+        "halfyear": 94,
+        "year": 179
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "流光C版",
+      "trafficGB": 268,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 34,
+        "quarter": 96,
+        "halfyear": 147,
+        "year": 249
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "量子B版",
+      "trafficGB": 568,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 68,
+        "quarter": 198,
+        "halfyear": 375,
+        "year": 667
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "无界A版",
+      "trafficGB": 938,
+      "trafficUnit": "30days",
+      "prices": {
+        "month": 138,
+        "quarter": 398,
+        "halfyear": 567,
+        "year": 998
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "轻量B版",
+      "trafficGB": 69,
+      "trafficUnit": "30days",
+      "prices": {
+        "year": 99
+      },
+      "note": "全 IPLC 专线；从购买日起每 30 天自动刷新"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "致敬斯诺克 147 永久 C 套餐",
+      "trafficGB": 247,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 147
+      },
+      "note": "一次性购买，不按周期刷新"
+    },
+    {
+      "group": "独享/定制",
+      "name": "定制套餐",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 680
+      },
+      "note": "美国原生家宽 IP，全 IPLC 专线接入；纯净静态 IP；流量、带宽、线路与地区可按需配置，价格随配置调整，详情咨询客服"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "周期套餐每 30 天自动刷新流量；轻量B版从购买日起每 30 天自动刷新",
+    "147 永久套餐为一次性流量包，不按周期刷新，流量永久不过期，用完为止",
+    "所有套餐不限速",
+    "单节点最高 2.5 Gbps（品牌说明）"
+  ],
+  "services": {
+    "streaming": "YouTube、Netflix、Disney+、Hulu、HBO、TikTok；使用原生 IP",
+    "ai": "ChatGPT、Gemini",
+    "caveat": "流媒体与 AI 列表为品牌说明；速度、稳定性及可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "AMM",
+    "discount": "8 折",
+    "appliesTo": "常规周期套餐（极速A版、流光C版、量子B版、无界A版，年付除外）",
+    "excludes": "年付；轻量B版、147 永久套餐官网标注不支持优惠打折",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "工单、Telegram",
+    "hours": "7×24 小时运维支持",
+    "refund": "特殊商品不支持退款",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "有美国原生家宽 IP 定制",
+    "不限设备、不限速",
+    "单节点最高 2.5 Gbps（品牌说明）"
+  ],
+  "suitableFor": [
+    "看重每 GB 单价的人",
+    "需要多出口地区的人",
+    "需要固定 IP 的人"
+  ],
+  "limitations": [
+    "特殊商品不支持退款",
+    "无免费试用",
+    "优惠码使用限制：新用户专享",
+    "优惠码不适用：年付；轻量B版、147 永久套餐官网标注不支持优惠打折",
+    "付款提示：超过 ¥500 的套餐如一次性支付不成功，需联系人工客服操作",
+    "其余地区官网未标数量",
+    "节点测速：暂无测试记录"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

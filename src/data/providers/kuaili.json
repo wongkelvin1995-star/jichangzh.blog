@@ -1,0 +1,168 @@
+{
+  "slug": "kuaili",
+  "sourceOrder": 29,
+  "name": "快狸",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "KuaiLi",
+  "logo": "/images/brands/kuaili-logo-icon.webp",
+  "affiliateUrl": "https://work.kuailicloud.cc/#/?code=Tmt2KQBn",
+  "relationship": "affiliate",
+  "founded": "2023 年",
+  "positioning": "全 IEPL 专线、低价入门的机场，最低月付 ¥15 含 50 GB，覆盖 9 个地区",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "马来西亚",
+      "英国",
+      "法国",
+      "德国",
+      "土耳其",
+      "泰国",
+      "巴西"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "各地区节点数：香港 20、日本 10、新加坡 10、美国 10、台湾 5、马来西亚 2（节点地区列表以“等”结尾；品牌定位写“覆盖 9 个地区”）",
+    "lineType": "全 IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不降速"
+  },
+  "clients": {
+    "devices": "不限设备（电脑、手机可同时在线）",
+    "platforms": "Windows、macOS、iOS、Android；路由器是否支持请咨询客服",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "小狸基础版",
+      "trafficGB": 100,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 22,
+        "quarter": 62,
+        "halfyear": 125,
+        "year": 255
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "灵狸标准版",
+      "trafficGB": 250,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 35,
+        "quarter": 103,
+        "halfyear": 208,
+        "year": 415
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "夜狸强化版",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 95,
+        "quarter": 290,
+        "halfyear": 545,
+        "year": 1025
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "天狸顶配版",
+      "trafficGB": 1000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 180,
+        "quarter": 535,
+        "halfyear": 1060,
+        "year": 2140
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "月狸月付小套餐",
+      "trafficGB": 50,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 15
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "森狸年付小套餐",
+      "trafficGB": 30,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 120
+      },
+      "note": null
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "每 30 天自动刷新流量",
+    "晚高峰不降速，单节点峰值至 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu、TikTok（使用原生 IP）",
+    "ai": "ChatGPT、Copilot、Gemini",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "kuaili996",
+    "discount": "9 折（立减 10%）",
+    "appliesTo": "常规月付、季付、半年付套餐（年付及特价套餐以结算页为准）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官网在线客服、用户中心工单系统",
+    "hours": null,
+    "refund": "可提交工单咨询退款，具体条件以官方服务条款为准",
+    "trial": "暂无公开免费试用，可购买 ¥15/月、50 GB 的月狸月付小套餐体验",
+    "payment": "支付宝、USDT（TRC20）、微信支付"
+  },
+  "strengths": [
+    "入门价低、全 IEPL 专线、地区多"
+  ],
+  "suitableFor": [
+    "预算有限想先买一个月的人",
+    "需要多出口地区的人",
+    "多设备用户"
+  ],
+  "limitations": [],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

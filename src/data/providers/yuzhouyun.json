@@ -1,0 +1,217 @@
+{
+  "slug": "yuzhouyun",
+  "sourceOrder": 23,
+  "name": "宇宙云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "YuZhou",
+  "logo": "/images/brands/yuzhouyun-logo-icon.webp",
+  "affiliateUrl": "https://wzjc.yuzoucloud.cc/#/?code=5LyV2wPs",
+  "relationship": "affiliate",
+  "founded": "2023 年",
+  "positioning": "全 IEPL 专线、低单价机场，入门档约 ¥0.16/GB，长周期最长到三年付",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "马来西亚",
+      "越南",
+      "菲律宾",
+      "泰国",
+      "印度",
+      "英国",
+      "法国",
+      "德国",
+      "阿根廷"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "各地区节点数：香港 20、台湾 10、日本 10、新加坡 10、美国 10、韩国 3（节点地区列表以“等”结尾）",
+    "lineType": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率，晚高峰不降速"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、Linux",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "行星基础版",
+      "trafficGB": 160,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25,
+        "quarter": 70,
+        "halfyear": 130,
+        "year": 230,
+        "twoyear": 430,
+        "threeyear": 600
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "恒星标准版",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 50,
+        "quarter": 140,
+        "halfyear": 260,
+        "year": 480,
+        "twoyear": 940,
+        "threeyear": 1180
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "星系专业版",
+      "trafficGB": 700,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 100,
+        "quarter": 285,
+        "halfyear": 520,
+        "year": 980,
+        "twoyear": 1880,
+        "threeyear": 2380
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "寰宇旗舰版",
+      "trafficGB": 1500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 200,
+        "quarter": 570,
+        "halfyear": 1020,
+        "year": 1980,
+        "twoyear": 3680,
+        "threeyear": 5000
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "星云年付小包",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96,
+        "twoyear": 190,
+        "threeyear": 280
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "星云年付尊享版",
+      "trafficGB": 100,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 188
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "行星基础版·不限时",
+      "trafficGB": 120,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 110
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "恒星标准版·不限时",
+      "trafficGB": 240,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 220
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "独享/定制",
+      "name": "家宽定制套餐",
+      "trafficGB": null,
+      "trafficUnit": "other",
+      "prices": {
+        "once": 600
+      },
+      "note": "家宽定制套餐（独享原生 IP，可选地区与节点）：一次性 ¥600，细节以客服报价为准"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "每 30 天刷新流量",
+    "流量用完可购买重置",
+    "不限速，晚高峰不降速"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO、YouTube、Hulu、BBC iPlayer、Amazon Prime Video；跨境 / 社交：TikTok",
+    "ai": "ChatGPT、Gemini",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "YUZHOU553",
+    "discount": "8 折",
+    "appliesTo": "行星、恒星、星系、寰宇四款常规套餐（使用限制：新用户专享）",
+    "excludes": "星云年付小包、不限时套餐",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "在线客服",
+    "hours": "每日 10:00–22:00",
+    "refund": "需联系官方客服确认退款条件及申请规则",
+    "trial": "暂不提供免费试用",
+    "payment": "支付宝、微信支付、USDT"
+  },
+  "strengths": [
+    "IEPL 专线 + VLESS 协议，长周期选择最齐全，不限设备"
+  ],
+  "suitableFor": [
+    "要专线又想控价的人",
+    "大流量用户",
+    "需要独享原生 IP 的人"
+  ],
+  "limitations": [
+    "优惠码新用户专享",
+    "优惠码不适用：星云年付小包、不限时套餐",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

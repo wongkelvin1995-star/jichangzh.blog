@@ -1,0 +1,15 @@
+{
+  "name": "links",
+  "errors": [],
+  "warnings": [],
+  "info": {
+    "internalLinks": 12347,
+    "externalLinks": 576,
+    "maxDepth": 2,
+    "depthHistogram": {
+      "0": 1,
+      "1": 96,
+      "2": 3
+    }
+  }
+}

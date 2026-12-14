@@ -1,0 +1,52 @@
+---
+import site from '../data/site.json';
+interface Props {
+  current: string;
+}
+const { current } = Astro.props;
+const NAV = [
+  { url: '/', text: '首页' },
+  { url: '/ranking/', text: '排行榜' },
+  { url: '/providers/', text: '品牌资料库' },
+  { url: '/pricing/', text: '价格比较' },
+  { url: '/compare/', text: '品牌对照' },
+  { url: '/topics/stable-nodes/', text: '稳定节点' },
+  { url: '/risk/', text: '风险预警' },
+  { url: '/articles/', text: '原创文章' },
+  { url: '/methodology/', text: '测评标准' },
+];
+const isCurrent = (url: string) => (url === '/' ? current === '/' : current.startsWith(url));
+---
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/" title={`${site.name} 首页`}>
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="6" fill="#B38B42"></rect>
+        <path d="M8 26h24M11 26l9-14 9 14M16 20h8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span>
+        <span class="brand-name">{site.name}</span>
+        <span class="brand-en">{site.nameEn}</span>
+      </span>
+    </a>
+    <nav class="main-nav desktop" aria-label="主导航">
+      <ul>
+        {NAV.map((n) => <li><a href={n.url} aria-current={isCurrent(n.url) ? 'page' : undefined}>{n.text}</a></li>)}
+      </ul>
+    </nav>
+    <details class="nav-toggle">
+      <summary>菜单</summary>
+      <nav class="main-nav" aria-label="主导航（移动端）">
+        <ul>
+          {NAV.map((n) => <li><a href={n.url} aria-current={isCurrent(n.url) ? 'page' : undefined}>{n.text}</a></li>)}
+        </ul>
+      </nav>
+    </details>
+    <form class="site-search" action="/search/" method="get" role="search">
+      <label class="skip" for="site-q">站内搜索</label>
+      <input id="site-q" type="search" name="q" placeholder="搜索品牌、专题" autocomplete="off" />
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>

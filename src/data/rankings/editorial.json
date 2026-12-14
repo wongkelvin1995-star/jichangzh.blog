@@ -1,0 +1,301 @@
+{
+  "label": "编辑推荐顺序",
+  "basis": "34 家品牌的排名沿用站长资料库的原始排名（01–34），TOP 12 另按 S+、S、A+、A 做编辑分级。这是编辑推荐顺序，不是统一条件下的实测成绩排名。本站与全部 34 家品牌存在推广返利关系；本站目前没有对各品牌做过同条件的连续测试，因此不发布综合评分。",
+  "decidedAt": "2026-12-13",
+  "source": "站长资料库《机场资料库（34 家）》2026-12-14 版的排名表",
+  "ranking": [
+    {
+      "rank": 1,
+      "slug": "lingdongyun",
+      "level": "年度首选",
+      "tier": "S+"
+    },
+    {
+      "rank": 2,
+      "slug": "muguang",
+      "level": "年度二选",
+      "tier": "S+"
+    },
+    {
+      "rank": 3,
+      "slug": "weifeng",
+      "level": "年度次选",
+      "tier": "S+"
+    },
+    {
+      "rank": 4,
+      "slug": "flycat",
+      "level": "重点推荐",
+      "tier": "S"
+    },
+    {
+      "rank": 5,
+      "slug": "dalaoyun",
+      "level": "重点推荐",
+      "tier": "S"
+    },
+    {
+      "rank": 6,
+      "slug": "flyv",
+      "level": "重点推荐",
+      "tier": "S"
+    },
+    {
+      "rank": 7,
+      "slug": "langwang",
+      "level": "年度优选",
+      "tier": "A+"
+    },
+    {
+      "rank": 8,
+      "slug": "yinxingren",
+      "level": "年度优选",
+      "tier": "A+"
+    },
+    {
+      "rank": 9,
+      "slug": "tiziyun",
+      "level": "年度优选",
+      "tier": "A+"
+    },
+    {
+      "rank": 10,
+      "slug": "wuyou",
+      "level": "综合备选",
+      "tier": "A"
+    },
+    {
+      "rank": 11,
+      "slug": "firefly",
+      "level": "综合备选",
+      "tier": "A"
+    },
+    {
+      "rank": 12,
+      "slug": "quanqiuyun",
+      "level": "综合备选",
+      "tier": "A"
+    },
+    {
+      "rank": 13,
+      "slug": "weituyun",
+      "level": "年度收录",
+      "tier": "B+"
+    },
+    {
+      "rank": 14,
+      "slug": "lingmao",
+      "level": "年度收录",
+      "tier": "B+"
+    },
+    {
+      "rank": 15,
+      "slug": "kuajieyun",
+      "level": "年度收录",
+      "tier": "B+"
+    },
+    {
+      "rank": 16,
+      "slug": "shanyue",
+      "level": "年度收录",
+      "tier": "B"
+    },
+    {
+      "rank": 17,
+      "slug": "sogoyun",
+      "level": "年度收录",
+      "tier": "B"
+    },
+    {
+      "rank": 18,
+      "slug": "xingdaomeng",
+      "level": "年度收录",
+      "tier": "B"
+    },
+    {
+      "rank": 19,
+      "slug": "guangsuyun",
+      "level": "年度收录",
+      "tier": "C+"
+    },
+    {
+      "rank": 20,
+      "slug": "u1s1",
+      "level": "年度收录",
+      "tier": "C+"
+    },
+    {
+      "rank": 21,
+      "slug": "jilianyun",
+      "level": "年度收录",
+      "tier": "C+"
+    },
+    {
+      "rank": 22,
+      "slug": "guangnianti",
+      "level": "年度收录",
+      "tier": "C"
+    },
+    {
+      "rank": 23,
+      "slug": "yuzhouyun",
+      "level": "年度收录",
+      "tier": "C"
+    },
+    {
+      "rank": 24,
+      "slug": "ermaoyun",
+      "level": "年度收录",
+      "tier": "C"
+    },
+    {
+      "rank": 25,
+      "slug": "yifanyun",
+      "level": "年度收录",
+      "tier": "D+"
+    },
+    {
+      "rank": 26,
+      "slug": "bianyuan",
+      "level": "年度收录",
+      "tier": "D+"
+    },
+    {
+      "rank": 27,
+      "slug": "kexinyun",
+      "level": "年度收录",
+      "tier": "D+"
+    },
+    {
+      "rank": 28,
+      "slug": "sujie",
+      "level": "年度收录",
+      "tier": "D"
+    },
+    {
+      "rank": 29,
+      "slug": "kuaili",
+      "level": "年度收录",
+      "tier": "D"
+    },
+    {
+      "rank": 30,
+      "slug": "liulianyun",
+      "level": "年度收录",
+      "tier": "D"
+    },
+    {
+      "rank": 31,
+      "slug": "shandianyun",
+      "level": "年度收录",
+      "tier": "E+"
+    },
+    {
+      "rank": 32,
+      "slug": "huanqiuyun",
+      "level": "年度收录",
+      "tier": "E+"
+    },
+    {
+      "rank": 33,
+      "slug": "shenxingyun",
+      "level": "年度收录",
+      "tier": "E"
+    },
+    {
+      "rank": 34,
+      "slug": "yunjieyun",
+      "level": "年度收录",
+      "tier": "E"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "S+",
+      "slug": "s-plus",
+      "name": "S+ 年度旗舰首选",
+      "short": "年度旗舰首选",
+      "path": "/ranking/s-plus/"
+    },
+    {
+      "id": "S",
+      "slug": "s",
+      "name": "S 年度重点推荐",
+      "short": "年度重点推荐",
+      "path": "/ranking/s/"
+    },
+    {
+      "id": "A+",
+      "slug": "a-plus",
+      "name": "A+ 年度优选品牌",
+      "short": "年度优选品牌",
+      "path": "/ranking/a-plus/"
+    },
+    {
+      "id": "A",
+      "slug": "a",
+      "name": "A 年度综合备选",
+      "short": "年度综合备选",
+      "path": "/ranking/a/"
+    }
+  ],
+  "bands": [
+    {
+      "id": "B+",
+      "from": 13,
+      "to": 15,
+      "name": "B+ 级",
+      "ranks": "第 13–15 位"
+    },
+    {
+      "id": "B",
+      "from": 16,
+      "to": 18,
+      "name": "B 级",
+      "ranks": "第 16–18 位"
+    },
+    {
+      "id": "C+",
+      "from": 19,
+      "to": 21,
+      "name": "C+ 级",
+      "ranks": "第 19–21 位"
+    },
+    {
+      "id": "C",
+      "from": 22,
+      "to": 24,
+      "name": "C 级",
+      "ranks": "第 22–24 位"
+    },
+    {
+      "id": "D+",
+      "from": 25,
+      "to": 27,
+      "name": "D+ 级",
+      "ranks": "第 25–27 位"
+    },
+    {
+      "id": "D",
+      "from": 28,
+      "to": 30,
+      "name": "D 级",
+      "ranks": "第 28–30 位"
+    },
+    {
+      "id": "E+",
+      "from": 31,
+      "to": 32,
+      "name": "E+ 级",
+      "ranks": "第 31–32 位"
+    },
+    {
+      "id": "E",
+      "from": 33,
+      "to": 34,
+      "name": "E 级",
+      "ranks": "第 33–34 位"
+    }
+  ],
+  "bandNote": "第 13–34 位按编辑推荐顺序分段定级：每 3 家一级，依次为 B+、B、C+、C、D+、D，最后 4 家为 E+、E 各 2 家。这些等级只表示品牌在编辑推荐顺序中的位置，不是测试成绩；本站对这些品牌没有测试数据，因此不为它们单独建立分级对比页。"
+}

@@ -1,0 +1,66 @@
+---
+import SimplePage from '../components/SimplePage.astro';
+import site from '../data/site.json';
+import { providers, stats, latencyRecords } from '../lib/providers';
+import { publishedRecords, pendingCount } from '../lib/risk';
+import { speedtests, speedtestReceivedAt } from '../lib/speedtests';
+const url = '/sources/';
+const N = providers.length;
+const missing: Record<string, number> = {};
+for (const p of providers) for (const f of p.missingFields) missing[f] = (missing[f] ?? 0) + 1;
+const testsByProvider = providers.filter((p) => p.testRecords.length);
+const latencyN = providers.reduce((n, p) => n + latencyRecords(p).length, 0);
+const testN = providers.reduce((n, p) => n + p.testRecords.length, 0);
+const toc = [
+  { id: 'brands', text: '品牌与价格资料' },
+  { id: 'tests', text: '测试类记录' },
+  { id: 'logos', text: '品牌标志与图片' },
+  { id: 'risk', text: '风险档案来源' },
+  { id: 'limits', text: '已知局限' },
+];
+---
+
+<SimplePage url={url} kicker="资料来源" toc={toc} lede="本页说明本站每一类数据的出处、核对日期与局限。数字以品牌资料库为唯一数据源，页面上的价格、节点数量与推广链接都从同一份数据生成。">
+  <section class="section" aria-labelledby="brands">
+    <h2 id="brands">品牌与价格资料</h2>
+    <ul>
+      <li>来源：站长提供的品牌资料库《机场资料库（34 家）》，{site.dataCheckedAt} 核对版本。本站据此建立了 {N} 份结构化品牌数据，共 {stats.planCount} 个套餐。</li>
+      <li>本站没有逐项向各品牌官网二次核对；价格、优惠码与运营状态以品牌结算页为准。</li>
+      {Object.keys(missing).length > 0
+        ? <li>缺失字段统计：{Object.entries(missing).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v} 家`).join('、')}。缺失项在页面上显示为“暂无资料”。</li>
+        : <li>缺失字段统计：{site.dataCheckedAt} 核对版本中，{N} 家的基本字段都已登记，没有缺失项。今后如有缺失，页面上显示为“暂无资料”。</li>}
+      <li>建议复核周期：价格、优惠码与运营状态 30 天；节点、线路、协议与客户端 90 天；退款与客服 180 天。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="tests">
+    <h2 id="tests">测试类记录</h2>
+    <ul>
+      <li>共 {testN} 条，涉及 {testsByProvider.length} 家品牌。全部为品牌方提供或资料库登记的历史记录，本站没有原始截图，也没有复核。</li>
+      <li>其中 {latencyN} 份是客户端节点延迟记录（品牌方提供的截图整理稿），只显示客户端到节点的延迟，不含带宽与丢包；分别取自一天中不同的时段，测试地区只写“中国”，运营商与设备未注明。</li>
+      <li>另有站长提供的 Cloudflare Speed Test 四节点汇总图 1 张（灵动云，未注明日期，01:08–01:15），数字已录入测速图档案，同样未经本站复核。</li>
+      <li>本站自己的测试记录：0 条。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="logos">
+    <h2 id="logos">品牌标志与图片</h2>
+    <p>{stats.withLogo} 家品牌的标志图来自站长提供的素材；其余 {N - stats.withLogo} 家没有标志图，以名称首字代替，不使用自制图标冒充品牌标志。作者头像由凯文提供。</p>
+    <p>测速图共 {speedtests.length} 张，由站长于 {speedtestReceivedAt} 提供：{speedtests.filter((s) => s.kind === 'client-latency').length} 张客户端节点延迟整理图（图中带有 jichangjiedian.blog 标识，原始数据为品牌方客户端截图）与 1 张 Cloudflare Speed Test 四节点汇总图。图片按原样发布（只缩放尺寸），每张都注明了来源、时段、工具与局限；图中的“实测”等文字是原图作者的表述。逐张清单见<a href="/topics/stable-nodes/#speedtest-gallery">测速图档案</a>。</p>
+  </section>
+  <section class="section" aria-labelledby="risk">
+    <h2 id="risk">风险档案来源</h2>
+    <ul>
+      <li>候选记录来自站长整理的 21 条线索，{publishedRecords[0]?.checkedAt ?? site.launched} 逐条追溯：优先查找运营方的公告与官方频道，再查找社区报告、网页存档与第三方记录。</li>
+      <li>主要社区来源为 GitHub 仓库 limbopro/Paolujichang 的 issue；多个网站转载同一条消息只算一个来源。</li>
+      <li>现公开 {publishedRecords.length} 条，另有 {pendingCount} 条线索尚未核实、不公开名称。核查标准见<a href="/risk/methodology/">风险档案核查标准</a>。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="limits">
+    <h2 id="limits">已知局限</h2>
+    <ul>
+      <li>线路类型、解锁能力、“晚高峰不降速”等无法从外部验证，只能作为品牌宣称呈现。</li>
+      <li>没有连续监测数据，无法计算在线率与晚高峰表现，因此全站不发布评分。</li>
+      <li>部分第三方网页通过工具读取后转述，未逐字核对原文；风险记录的“最新核查”日期是本站最后一次打开来源的日期。</li>
+    </ul>
+    <p>发现资料有误请见<a href="/contact/">联系方式</a>；规则说明见<a href="/methodology/">测评标准</a>与<a href="/editorial-policy/">编辑政策</a>。</p>
+  </section>
+</SimplePage>

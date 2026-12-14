@@ -1,0 +1,269 @@
+{
+  "slug": "flycat",
+  "sourceOrder": 4,
+  "name": "飞猫云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "FlyCat Cloud",
+  "logo": "/images/brands/flycat-logo-icon.webp",
+  "affiliateUrl": "https://flycat1.flycatvipaff.cc/#/?code=QUPeSWw3",
+  "relationship": "affiliate",
+  "founded": "2023 年",
+  "positioning": "多地区覆盖的 IPLC 专线机场，入门 ¥25/月含 150 GB，另有 ¥84 学生年付版",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "马来西亚",
+      "越南",
+      "菲律宾",
+      "泰国",
+      "印度",
+      "英国",
+      "法国",
+      "德国",
+      "阿根廷"
+    ],
+    "nodeCount": "63",
+    "nodeNote": "节点地区列表以「等」结尾；各地区节点数：香港 20、台湾 10、日本 10、新加坡 10、美国 10、韩国 3",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "Shadowsocks",
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率，高峰不降速"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、Android、iOS",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "星耀版",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 25,
+        "quarter": 67,
+        "halfyear": 127,
+        "year": 240
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "星环版",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 45,
+        "quarter": 121,
+        "halfyear": 229,
+        "year": 432
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "银河版",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 85,
+        "quarter": 229,
+        "halfyear": 433,
+        "year": 816
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "宇宙版",
+      "trafficGB": 1000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 150,
+        "quarter": 400,
+        "halfyear": 750,
+        "year": 1360
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "学生版",
+      "trafficGB": 50,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 84
+      },
+      "note": "每月自动刷新"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "不限时套餐",
+      "trafficGB": 1000,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 680
+      },
+      "note": "用完可付费重置，¥612"
+    },
+    {
+      "group": "独享 / 定制线路",
+      "name": "定制套餐",
+      "trafficGB": 500,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 550
+      },
+      "note": "独享原生 IP、可选地区、独立带宽，细节以客服报价为准"
+    }
+  ],
+  "discountRules": "年付 8 折、两年付 7 折、三年付 6 折，长期有效",
+  "trafficRules": [
+    "季付及以上从购买日起每 30 天刷新流量，未用完的流量不结转",
+    "高峰不降速，单节点最高 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、TikTok",
+    "ai": "ChatGPT、Claude",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "flycat888",
+    "discount": "8 折",
+    "appliesTo": "季付及以上周期套餐",
+    "excludes": "月付",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "用户中心工单、在线客服",
+    "hours": null,
+    "refund": "需联系客服，根据订单条款处理",
+    "trial": "无免费试用",
+    "payment": "支付宝、微信、USDT"
+  },
+  "strengths": [
+    "节点地区最广之一（含韩国、东南亚、欧洲、南美），单节点最高 2.5Gbps"
+  ],
+  "suitableFor": [
+    "学生群体",
+    "低预算用户",
+    "机场新手",
+    "AI 轻度用户",
+    "日常浏览用户",
+    "开发者与学习用户",
+    "轻度流媒体用户",
+    "低频使用用户"
+  ],
+  "limitations": [
+    "无免费试用",
+    "退款需联系客服，根据订单条款处理",
+    "优惠码不适用月付；使用限制：新用户专享",
+    "第三方客户端需购买套餐后联系客服开通",
+    "未用完的流量不结转",
+    "品牌方延迟图中 19 个节点中 1 个超时（日本高级-IEPL03）",
+    "香港在这份样本里只有 1 个节点（70 ms），不能代表飞猫云全部香港节点",
+    "节点名称带 IEPL 字样，不代表独立核验过的线路类型",
+    "19 个节点样本的延迟测试，不代表全部 63 个节点和所有运营商的结果"
+  ],
+  "testRecords": [
+    {
+      "kind": "client-latency",
+      "label": "品牌方提供的客户端节点延迟图",
+      "provider": "品牌方提供",
+      "date": "2026-11-30 至 2026-12-02 之间",
+      "timeWindow": "11:00–12:00",
+      "location": "中国（未注明省市与运营商）",
+      "content": "客户端显示的节点延迟（ms），不含带宽与下载速度",
+      "headline": "午间 11:00–12:00，飞猫云测试套餐的 19 个节点中有 18 个响应，平均延迟 73.1 ms；日本和台湾延迟最低，1 个日本节点超时。",
+      "metric": "客户端节点延迟（ms，非下载速度）",
+      "protocol": "VLESS",
+      "regions": [
+        {
+          "region": "日本",
+          "nodes": 5,
+          "responded": 4,
+          "timeout": 1,
+          "avg": 44,
+          "min": 43,
+          "max": 46
+        },
+        {
+          "region": "台湾",
+          "nodes": 3,
+          "responded": 3,
+          "timeout": 0,
+          "avg": 57.3,
+          "min": 57,
+          "max": 58
+        },
+        {
+          "region": "香港",
+          "nodes": 1,
+          "responded": 1,
+          "timeout": 0,
+          "avg": 70,
+          "min": 70,
+          "max": 70
+        },
+        {
+          "region": "新加坡",
+          "nodes": 5,
+          "responded": 5,
+          "timeout": 0,
+          "avg": 79.6,
+          "min": 77,
+          "max": 81
+        },
+        {
+          "region": "美国",
+          "nodes": 5,
+          "responded": 5,
+          "timeout": 0,
+          "avg": 99.8,
+          "min": 98,
+          "max": 102
+        }
+      ],
+      "summary": {
+        "nodes": 19,
+        "responded": 18,
+        "avg": 73.1,
+        "min": 43,
+        "max": 102
+      },
+      "timeouts": [
+        "日本高级-IEPL03"
+      ],
+      "evidence": "原始截图未随本站项目提供",
+      "verified": false
+    }
+  ],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

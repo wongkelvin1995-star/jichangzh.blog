@@ -1,0 +1,58 @@
+---
+import SimplePage from '../components/SimplePage.astro';
+const url = '/editorial-policy/';
+const toc = [
+  { id: 'topics', text: '选题与页面分工' },
+  { id: 'labels', text: '事实、宣称与观点的标注' },
+  { id: 'ranking', text: '推荐顺序如何产生' },
+  { id: 'words', text: '不使用的说法' },
+  { id: 'dates', text: '时间标注' },
+  { id: 'fix', text: '更正流程' },
+];
+---
+
+<SimplePage url={url} kicker="编辑政策" toc={toc} lede="这份政策说明机场综合的内容如何选题、撰写、标注与更正。它约束本站的全部页面，包括首页、品牌档案、专题、文章与风险档案。">
+  <section class="section" aria-labelledby="topics">
+    <h2 id="topics">选题与页面分工</h2>
+    <ul>
+      <li>每个页面回答一个主要问题。同一个问题只建一个页面，已有页面优先更新，而不是另写一篇相近的文章。</li>
+      <li>本年度规划的 30 个文章选题中，与专题页重复的已并入专题，见<a href="/articles/">原创文章目录</a>。</li>
+      <li>不为了覆盖关键词批量生成页面；资料不足的品牌只做资料性介绍，不写推荐结论。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="labels">
+    <h2 id="labels">事实、宣称与观点的标注</h2>
+    <ul>
+      <li><strong>资料库事实</strong>：价格、套餐、优惠码等站长核对过的字段，注明核对日期。</li>
+      <li><strong>品牌宣称</strong>：线路类型、解锁列表、适用人群等品牌自述，明确写“品牌宣称”或“资料显示”。</li>
+      <li><strong>历史记录</strong>：品牌方提供或资料库登记的测试记录，写明提供方、日期、时段与局限，并说明本站未复核。本站没有自己的测试数据，不使用“实测”“亲测”等说法。</li>
+      <li><strong>编辑观点</strong>：推荐顺序、分级与“适合谁”的判断，属于编辑意见，会写明依据。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="ranking">
+    <h2 id="ranking">推荐顺序如何产生</h2>
+    <p>年度排行榜的先后沿用站长资料库的原始排名（第 1–34 位），TOP 12 的 S+、S、A+、A 分级由本站编辑确定；两者都不是测试排名。本站与榜单内的全部品牌存在推广返利关系；排序与分级页面都在显著位置注明这一点。将来如有符合<a href="/methodology/">测评标准</a>的测试数据，测试结果会单独发布，与编辑推荐分开展示。</p>
+  </section>
+  <section class="section" aria-labelledby="words">
+    <h2 id="words">不使用的说法</h2>
+    <ul>
+      <li>“最快”“最稳”“永不断连”“百分百解锁”“绝不封号”等无法兑现的绝对化表述。</li>
+      <li>“权威”“独立评测”“客观中立”“官方认证”等本站无法证明的身份说法。</li>
+      <li>对任何品牌使用“诈骗”“卷款”等定性措辞；风险记录只陈述有来源的事实。</li>
+      <li>以读者或用户的口吻撰写评价；本站不发布虚构的用户评价或提问者身份。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="dates">
+    <h2 id="dates">时间标注</h2>
+    <p>“发布时间”是页面首次公开的时间，之后不改。“最后更新”只在事实、数据、价格或结论发生变化时改动，错别字与样式调整不算。页面显示的日期、结构化数据中的日期与 Sitemap 中的 lastmod 保持一致。本站不会自动或批量修改更新时间。</p>
+  </section>
+  <section class="section" aria-labelledby="fix">
+    <h2 id="fix">更正流程</h2>
+    <ol>
+      <li>读者通过<a href="/contact/">联系方式</a>反馈，风险记录通过<a href="/risk/corrections/">风险记录更正</a>反馈。</li>
+      <li>先核实；确认有误则更正正文，实质性更正同步更新“最后更新”日期。</li>
+      <li>在<a href="/changelog/">更新日志</a>或<a href="/risk/updates/">风险更新日志</a>中记录改了什么、依据是什么。</li>
+    </ol>
+    <p>资料来源与各类数据的局限见<a href="/sources/">资料来源</a>，商业关系见<a href="/disclosure/">利益披露</a>。</p>
+  </section>
+</SimplePage>

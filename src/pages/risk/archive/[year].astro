@@ -1,0 +1,29 @@
+---
+import SimplePage from '../../../components/SimplePage.astro';
+import RiskCard from '../../../components/RiskCard.astro';
+import { recordsOfYear, STATUS } from '../../../lib/risk';
+
+export function getStaticPaths() {
+  return [{ params: { year: '2025' } }, { params: { year: '2024' } }];
+}
+const year = Number(Astro.params.year);
+const url = `/risk/archive/${year}/`;
+const list = recordsOfYear(year);
+const other = year === 2025 ? 2024 : 2025;
+const counts = Object.entries(STATUS)
+  .map(([k, v]) => ({ k, label: v.label, n: list.filter((r) => r.status === k).length }))
+  .filter((x) => x.n > 0);
+const toc = [{ id: 'about', text: '本年度概况' }, ...list.map((r) => ({ id: r.id, text: r.name }))];
+---
+
+<SimplePage url={url} kicker={`${year} 年度停运档案`} toc={toc} lede={`${year} 年机场停运档案共收录 ${list.length} 条停运或失联记录。这些都是历史事件，本页只用于查询与风险识别，不提供任何购买或注册链接。`} schemaType="CollectionPage">
+  <section class="section" aria-labelledby="about">
+    <h2 id="about">本年度概况</h2>
+    <p>{year} 年的 {list.length} 条记录中，{counts.map((c) => `${c.k} ${c.label} ${c.n} 条`).join('，')}。{year === 2024 ? '这一年的记录以社区报告为主，没有任何一条找到运营方的停运公告。' : '多数记录没有找到运营方的停运公告，属于长期失联；有两条只能依据他人转述的通知。'}</p>
+    <p>这些品牌已经长时间无法访问，但它们的名称仍会出现在搜索结果中，过期的域名也可能被他人重新注册。遇到自称原品牌“新官网”“迁移站”的网站，请先阅读<a href="/risk/fake-websites/">假机场官网</a>识别方法。如果你是原用户、仍在处理退款，可参考<a href="/risk/recovery/">机场跑路后的止损指南</a>。</p>
+    <p>其他年份：<a href="/risk/">{2026} 年度记录与总表</a>、<a href={`/risk/archive/${other}/`}>{other} 年度档案</a>。</p>
+  </section>
+  <section class="section" aria-label={`${year} 年记录详情`}>
+    {list.map((r) => <RiskCard r={r} heading="h2" />)}
+  </section>
+</SimplePage>

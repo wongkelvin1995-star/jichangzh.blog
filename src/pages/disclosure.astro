@@ -1,0 +1,38 @@
+---
+import SimplePage from '../components/SimplePage.astro';
+import { providers, providerCount, providerPath } from '../lib/providers';
+const url = '/disclosure/';
+const toc = [
+  { id: 'summary', text: '一句话说明' },
+  { id: 'links', text: '推广链接在哪里、怎样识别' },
+  { id: 'impact', text: '这层关系会影响什么' },
+  { id: 'list', text: '涉及推广关系的品牌' },
+];
+---
+
+<SimplePage url={url} kicker="利益披露" toc={toc} lede={`本站收录的 ${providerCount} 家机场品牌全部带有推广链接。读者通过这些链接注册或购买时，本站可能获得返利。榜单是编辑推荐顺序，不是实测排名。`}>
+  <section class="section" aria-labelledby="summary">
+    <h2 id="summary">一句话说明</h2>
+    <p>机场综合靠推广返利运营。本站与资料库中的每一家品牌都存在推广返利关系，所以本站对这些品牌的推荐不是无利益关系的独立评测。作者凯文不是任何品牌的站长或运营者，本站目前没有自有品牌；其他形式的商业合作，目前没有登记。</p>
+  </section>
+  <section class="section" aria-labelledby="links">
+    <h2 id="links">推广链接在哪里、怎样识别</h2>
+    <ul>
+      <li>推广链接只出现在首页的年度首选模块和各品牌档案页，按钮文字写明“推广链接”，在新窗口打开。</li>
+      <li>所有推广链接都带有 <code>rel="sponsored nofollow"</code> 标记，告诉搜索引擎这是商业链接。</li>
+      <li>榜单、价格表和对照表中的品牌名称链接到本站的品牌档案，不是推广链接。</li>
+      <li>页面中的优惠码多为推广渠道专用，使用优惠码同样可能让本站获得返利。</li>
+      <li>风险档案中的已停运品牌不提供任何购买、充值或注册链接。</li>
+    </ul>
+  </section>
+  <section class="section" aria-labelledby="impact">
+    <h2 id="impact">这层关系会影响什么、不会影响什么</h2>
+    <p>会影响的：{providerCount} 家的排名先后与 TOP 12 的分级是编辑判断，而编辑与这些品牌有利益关系。读者应把榜单当作缩小范围的起点，并结合价格表与品牌档案中的限制自行判断。</p>
+    <p>本站承诺不会受影响的：价格与套餐数据按资料原样换算；品牌档案中的限制、缺失字段和不利的历史记录照常列出；风险档案的收录与状态只依据公开来源与<a href="/risk/methodology/">风险档案核查标准</a>。返利金额不进入任何评分公式。</p>
+  </section>
+  <section class="section" aria-labelledby="list">
+    <h2 id="list">涉及推广关系的品牌</h2>
+    <p>{providers.map((p, i) => <>{i > 0 && '、'}<a href={providerPath(p.slug)}>{p.name}</a></>)}。</p>
+    <p>相关说明：<a href="/editorial-policy/">编辑政策</a>、<a href="/methodology/">测评标准</a>、<a href="/about/">关于本站</a>。</p>
+  </section>
+</SimplePage>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# 站内搜索结果页不需要被收录（页面本身带 noindex，这里不屏蔽抓取，以便搜索引擎读到 noindex 指令）
+
+Sitemap: https://jichangzh.blog/sitemap.xml

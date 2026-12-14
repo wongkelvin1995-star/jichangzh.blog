@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import SimplePage from '../../components/SimplePage.astro';
+import { articlePlan } from '../../lib/links';
+import { linkTitle } from '../../lib/links';
+import { itemList } from '../../lib/schema';
+
+const url = '/articles/';
+const articles = (await getCollection('articles')).sort((a, b) => a.id.localeCompare(b.id));
+const ORDER = ['年度横评与网络研究', '线路与IP知识', '价格与套餐研究', '客户端与使用知识', '风险观察与防欺骗', '年度知识总结'];
+const merged = articlePlan.filter((a) => a.decision === 'merged');
+const toc = ORDER.map((c, i) => ({ id: `cat-${i + 1}`, text: c })).concat([{ id: 'merged', text: '并入专题的选题' }]);
+---
+
+<SimplePage url={url} kicker="原创研究" toc={toc} lede={`这里收录本站的机场知识文章与原创研究。本年度规划的 30 个选题中，${articles.length} 篇单独成文；另外 ${merged.length} 个与现有专题页的搜索意图相同，已并入对应专题，避免同一个问题出现两个互相竞争的页面。`} schemaType="CollectionPage" extraSchema={[itemList(url, '原创研究文章', articles.map((a) => ({ name: a.data.title, url: `/articles/${a.id}/` })))]}>
+  {
+    ORDER.map((c, i) => {
+      const list = articles.filter((a) => a.data.category === c);
+      return (
+        <section class="section" aria-labelledby={`cat-${i + 1}`}>
+          <h2 id={`cat-${i + 1}`}>{c}</h2>
+          {list.length ? (
+            <ul class="link-list">
+              {list.map((a) => (
+                <li>
+                  <a href={`/articles/${a.id}/`}>{a.data.title}</a>
+                  <span class="meta">{a.data.description}</span>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="muted">本栏目的选题已并入相关专题，见下方列表。</p>
+          )}
+        </section>
+      );
+    })
+  }
+  <section class="section" aria-labelledby="merged">
+    <h2 id="merged">并入专题的选题</h2>
+    <p>以下选题与已有专题回答的是同一个问题，内容已写进对应页面：</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="并入专题的选题">
+      <table>
+        <thead><tr><th scope="col">原选题</th><th scope="col">现在在哪里阅读</th></tr></thead>
+        <tbody>{merged.map((m) => <tr><td>{m.planned}</td><td><a href={m.mergedInto}>{linkTitle(m.mergedInto!)}</a></td></tr>)}</tbody>
+      </table>
+    </div>
+  </section>
+</SimplePage>

@@ -1,0 +1,33 @@
+---
+// 单张测速图：正文版图片 + 点开查看原图 + 来源、条件与局限说明。
+import type { SpeedtestItem } from '../lib/speedtests';
+import { speedtestAnchor } from '../lib/speedtests';
+import { getProvider, providerPath } from '../lib/providers';
+
+interface Props {
+  item: SpeedtestItem;
+  showBrandLink?: boolean;
+  detail?: boolean;
+  headingLevel?: 'h3' | 'h4';
+}
+const { item, showBrandLink = false, detail = true, headingLevel = 'h3' } = Astro.props;
+const H = headingLevel;
+const p = getProvider(item.slug);
+---
+
+<figure class="st-figure" id={speedtestAnchor(item)}>
+  <H class="st-title">{item.title}</H>
+  <a class="st-img" href={item.fullImage} target="_blank" rel="noopener" title="在新窗口查看原图">
+    <img src={item.image} alt={item.alt} width={item.width} height={item.height} loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <p class="small"><strong>时间：</strong>{item.date}；{item.timeWindow}（{item.timezone}）。<strong>工具：</strong>{item.tool}。</p>
+    {detail && <p class="small"><strong>图中可确认：</strong>{item.confirmed}</p>}
+    <p class="small"><strong>局限：</strong>{item.limits}</p>
+    <p class="small muted">
+      来源：{item.origin}。图中的“实测”“适合购买人群”等文字是原图作者的表述，本站未复核。
+      <a href={item.fullImage} target="_blank" rel="noopener">查看原图</a>
+      {showBrandLink && <> · <a href={providerPath(p.slug)}>{p.name}品牌档案</a></>}
+    </p>
+  </figcaption>
+</figure>

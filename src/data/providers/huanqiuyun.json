@@ -1,0 +1,166 @@
+{
+  "slug": "huanqiuyun",
+  "sourceOrder": 32,
+  "name": "环球云",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "Huanqiuti",
+  "logo": null,
+  "affiliateUrl": "https://a01vipaff.huanqiutiaff.com/#/?code=VC0t5blF",
+  "relationship": "affiliate",
+  "founded": "2026 年 9 月 19 日",
+  "positioning": "多地区 IPLC 机场，月付 ¥12 起，另有学生年付套餐",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "共 5 个地区，60 个节点",
+    "lineType": "IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "1x 流量倍率"
+  },
+  "clients": {
+    "devices": "按套餐限制：轻享 3 台、畅游 5 台、尊享 10 台；流量包限 5 / 8 台",
+    "platforms": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "环球微享",
+      "trafficGB": 70,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 12
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "环球轻享",
+      "trafficGB": 140,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 21
+      },
+      "note": "限 3 台设备"
+    },
+    {
+      "group": "周期套餐",
+      "name": "环球畅游",
+      "trafficGB": 280,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 39
+      },
+      "note": "限 5 台设备"
+    },
+    {
+      "group": "周期套餐",
+      "name": "环球尊享",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 69
+      },
+      "note": "限 10 台设备"
+    },
+    {
+      "group": "年付小包",
+      "name": "环球学生套餐",
+      "trafficGB": 60,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 96
+      },
+      "note": null
+    },
+    {
+      "group": "流量包（有效期 365 天）",
+      "name": "环球随行包",
+      "trafficGB": 80,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 99
+      },
+      "note": "有效期 365 天；限 5 台设备"
+    },
+    {
+      "group": "流量包（有效期 365 天）",
+      "name": "环球灵活包",
+      "trafficGB": 400,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 299
+      },
+      "note": "有效期 365 天；限 8 台设备"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "所有套餐不限速"
+  ],
+  "services": {
+    "streaming": null,
+    "ai": "ChatGPT",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "HQ66",
+    "discount": "8 折",
+    "appliesTo": "环球轻享、环球畅游、环球尊享",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官方交流群 @huanqiuti88",
+    "hours": null,
+    "refund": "退款条款未公开，建议先咨询客服",
+    "trial": "暂无公开免费试用，可购买 ¥12/月、70 GB 的环球微享套餐体验",
+    "payment": "支付宝、USDT（TRC20）；微信支付是否可用请咨询客服"
+  },
+  "strengths": [
+    "入门价低（¥12/月），有 ¥96 学生年付"
+  ],
+  "suitableFor": [
+    "学生",
+    "预算有限想先试月付的人",
+    "偶尔使用的人"
+  ],
+  "limitations": [
+    "部分套餐限制设备数：轻享 3 台、畅游 5 台、尊享 10 台；流量包限 5 / 8 台",
+    "流量包有效期 365 天",
+    "退款条款未公开，建议先咨询客服",
+    "防骗提醒：「环球云」有同名云计算公司，与本机场无关",
+    "防骗提醒：t.me/huanqiuti 是体育博彩账号，不是官方频道",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

@@ -1,0 +1,1027 @@
+{
+  "generatedAt": "2026-12-14",
+  "site": "https://jichangzh.blog",
+  "count": 102,
+  "pages": [
+    {
+      "url": "/",
+      "type": "home",
+      "title": "2026机场推荐｜34款主流梯子、稳定节点与性价比综合横评 - 机场综合",
+      "h1": "2026年度机场推荐总结：三十四款主流梯子工具稳定节点与性价比综合横评",
+      "description": "机场综合2026年度机场推荐指南，汇集34家主流机场品牌，从科学上网、稳定节点、Clash节点、晚高峰表现、专线线路、梯子价格与性价比等维度展开综合比较，同时提供跑路机场预警与选购风险知识。",
+      "canonical": "https://jichangzh.blog/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/about/",
+      "type": "trust",
+      "title": "关于机场综合｜网站定位、运营方式与内容范围 - 机场综合",
+      "h1": "关于机场综合",
+      "description": "机场综合是由凯文运营的机场品牌资料与风险观察博客。本页说明网站的创建目的、内容范围、资料来源、运营方式，以及编辑推荐与推广返利之间的关系。",
+      "canonical": "https://jichangzh.blog/about/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/",
+      "type": "hub",
+      "title": "机场知识文章｜2026年度原创研究与网络知识专栏 - 机场综合",
+      "h1": "2026年度机场知识与原创研究文章",
+      "description": "机场综合2026年度机场知识文章与原创研究目录，按年度横评与网络研究、线路与IP知识、价格与套餐研究、客户端与使用知识、风险观察、年度总结六个栏目分类，每篇回答一个具体问题。",
+      "canonical": "https://jichangzh.blog/articles/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/articles/2026-market-review-2027-trends/",
+      "type": "article",
+      "title": "2026机场市场观察：网络代理服务年度特征与2027年选购趋势 - 机场综合",
+      "h1": "2026机场市场观察：网络代理服务年度特征与2027年选购趋势",
+      "description": "这份 2026 机场市场观察基于本站资料库收录的 34 家品牌（2026-12-14 核对），整理 2026 年在入门价格、线路宣称、设备与订阅规则、成立时间和测试数据上的共同特征，并给出 2027 年的选购建议。样本有限，不代表整个行业。",
+      "canonical": "https://jichangzh.blog/articles/2026-market-review-2027-trends/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/brand-positioning-differences/",
+      "type": "article",
+      "title": "机场品牌定位差异：34家机场从资料库看到的几种类型 - 机场综合",
+      "h1": "机场品牌定位差异：34家机场从资料库看到的几种类型",
+      "description": "机场品牌定位差异在哪里？依据本站资料库（2026-12-14 核对）中 34 家品牌的定位描述、线路写法、地区数与价格，归纳出几种可观察的类型，说明各自适合谁、局限在哪，并交代资料本身的相似与写法差别。不打分，不排名。",
+      "canonical": "https://jichangzh.blog/articles/brand-positioning-differences/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/cost-per-gb-calculation/",
+      "type": "article",
+      "title": "如何计算机场套餐真实的每GB成本？ - 机场综合",
+      "h1": "如何计算机场套餐真实的每GB成本？",
+      "description": "机场每GB成本计算用一个公式：实际费用除以周期内可用总流量。以资料库中的月付、年付和一次性流量包为例，说明优惠码、倍率、流量不结转与 30 天刷新带来的修正，以及常见的几种算错。",
+      "canonical": "https://jichangzh.blog/articles/cost-per-gb-calculation/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/dedicated-line-vs-relay/",
+      "type": "article",
+      "title": "物理专线一定比普通中转线路稳定吗？ - 机场综合",
+      "h1": "物理专线一定比普通中转线路稳定吗？",
+      "description": "专线和中转线路的区别不只在稳定性：多数情况下专线更稳，但不是必然。专线只替换了跨境那一段，入口故障、带宽超售和出口问题照样会让它卡顿断连。本文对比直连、中转、BGP 入口与专线的结构、故障方式和成本，并说明哪些人确实需要专线。",
+      "canonical": "https://jichangzh.blog/articles/dedicated-line-vs-relay/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/evening-peak-slowdown/",
+      "type": "article",
+      "title": "机场晚高峰卡顿：为什么白天很快，晚上却频繁断连？ - 机场综合",
+      "h1": "机场晚高峰卡顿：为什么白天很快，晚上却频繁断连？",
+      "description": "机场晚高峰卡顿、断连，多半是链路上某一段在 20:00–23:00 被占满：公共国际出口、机场的共享带宽、入口服务器、运营商的流量管理，或者家里的网络。本文说明五类原因各自的表现、怎样分辨，以及对应的处理办法。",
+      "canonical": "https://jichangzh.blog/articles/evening-peak-slowdown/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/exit-ip-quality/",
+      "type": "article",
+      "title": "出口IP质量应该如何理解？ - 机场综合",
+      "h1": "出口IP质量应该如何理解？",
+      "description": "出口IP质量通常指第三方数据库对某个地址的风险估计，依据是网络类型、代理特征和滥用记录等信号。本文说明评分由谁计算、共享出口与邻居效应如何影响结果、各数据库为何说法不一，以及分数能说明和不能说明的事。",
+      "canonical": "https://jichangzh.blog/articles/exit-ip-quality/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/iplc-vs-iepl/",
+      "type": "article",
+      "title": "IPLC与IEPL线路的实际区别是什么？ - 机场综合",
+      "h1": "IPLC与IEPL线路的实际区别是什么？",
+      "description": "IPLC 和 IEPL 的区别在哪？两者都是运营商出售的跨境点对点专线，差别在承载技术和交付接口：一个是时分复用的租用电路，一个是以太网专线。对机场用户而言，入口质量、带宽配比和超售程度比这个标签更影响使用，本文逐项说明。",
+      "canonical": "https://jichangzh.blog/articles/iplc-vs-iepl/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/jitter-remote-work-video/",
+      "type": "article",
+      "title": "网络抖动如何影响远程办公与影音体验？ - 机场综合",
+      "h1": "网络抖动如何影响远程办公与影音体验？",
+      "description": "网络抖动是相邻数据包延迟的变化幅度，对视频会议、语音和远程桌面的影响大于平均延迟，对有缓冲的点播视频影响很小。本文解释抖动的成因、常见的经验范围及其局限，并给出几种自己观察抖动的办法。",
+      "canonical": "https://jichangzh.blog/articles/jitter-remote-work-video/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/long-term-operation-ability/",
+      "type": "article",
+      "title": "机场长期运营能力怎么判断？六类可观察的线索 - 机场综合",
+      "h1": "机场长期运营能力怎么判断？六类可观察的线索",
+      "description": "机场长期运营能力怎么判断？外部观察者无法预知一家机场能运营多久，但可以看运营历史、公告与客服渠道、退款条款、定价、支付渠道和公开信息完整度六类线索。本文结合本站资料库对 34 家品牌的统计，说明每类线索怎么看、有什么局限。",
+      "canonical": "https://jichangzh.blog/articles/long-term-operation-ability/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/low-vs-high-price-plans/",
+      "type": "article",
+      "title": "机场套餐价格差异原因：低价与高价套餐的成本差在哪里？ - 机场综合",
+      "h1": "机场套餐价格差异原因：低价与高价套餐的成本差在哪里？",
+      "description": "机场价格差异的原因，可以从流量配额、专线带宽、节点与地区、独享与定制线路、客服售后五个方面解释。本文用资料库中的真实标价举例，并说明更高的价格不能保证哪些事情，以及怎样据此挑选档位。",
+      "canonical": "https://jichangzh.blog/articles/low-vs-high-price-plans/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/monthly-vs-annual/",
+      "type": "article",
+      "title": "月付和年付哪个划算？机场套餐的成本与预付风险比较 - 机场综合",
+      "h1": "月付和年付哪个划算？机场套餐的成本与预付风险比较",
+      "description": "月付和年付哪个划算？本文用同一品牌的真实标价比较月付、季付、同档年付与年付小包的全年支出，说明年付折扣相当于付几个月的费用、服务中断时预付金额的敞口有多大，并给出按用量和风险承受度选择的方法。",
+      "canonical": "https://jichangzh.blog/articles/monthly-vs-annual/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/multi-device-usage/",
+      "type": "article",
+      "title": "机场多设备同时在线：共享流量、设备限制与注意事项 - 机场综合",
+      "h1": "机场多设备同时在线：共享流量、设备限制与注意事项",
+      "description": "机场多设备同时在线要注意什么？据本站资料库，34 家品牌中有 33 家写明不限设备，但有的只限周期套餐，有的流量包另有台数限制，所有设备通常共用一份流量。本文说明设备条款、共享流量、订阅链接外泄、各系统客户端、路由器与合用账号的注意事项。",
+      "canonical": "https://jichangzh.blog/articles/multi-device-usage/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/shutdown-vs-maintenance/",
+      "type": "article",
+      "title": "机场停运与临时维护应该如何区分？ - 机场综合",
+      "h1": "机场停运与临时维护应该如何区分？",
+      "description": "机场停运和维护的区别怎么判断？突然连不上时，先看三件事：哪一部分失效、持续了多久、运营方说了什么。本文给出逐步的判别方法，对照本站风险档案的状态定义，并说明等待多久应当开始保存证据、暂停续费，以及等待期间可以做什么。",
+      "canonical": "https://jichangzh.blog/articles/shutdown-vs-maintenance/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/speed-vs-quality/",
+      "type": "article",
+      "title": "网速快但卡顿？为什么测速快不代表连接质量好 - 机场综合",
+      "h1": "网速快但卡顿？为什么测速快不代表连接质量好",
+      "description": "网速快但卡顿，原因在于测速得到的只是几秒到几十秒内、到附近测速服务器的较好情况，而连接质量还包括延迟、丢包、抖动和一段时间内的稳定性。本文解释几项指标的分工与相互制约、测速数字为何偏乐观，以及不同用途该优先看哪一项。",
+      "canonical": "https://jichangzh.blog/articles/speed-vs-quality/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/subscription-link-restrictions/",
+      "type": "article",
+      "title": "机场订阅链接获取：为什么第三方订阅需要申请？ - 机场综合",
+      "h1": "机场订阅链接获取：为什么第三方订阅需要申请？",
+      "description": "机场订阅链接获取方式：据本站资料库（2026-12-14 核对），34 家品牌的订阅链接都需联系客服获取或开通。本文归纳这种做法背后的四类原因，并说明付款前该问清什么、拿到链接后如何保管，以及买家因此失去和得到的东西。",
+      "canonical": "https://jichangzh.blog/articles/subscription-link-restrictions/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/traffic-reset-rules/",
+      "type": "article",
+      "title": "为什么不同机场的流量重置规则值得关注？ - 机场综合",
+      "h1": "为什么不同机场的流量重置规则值得关注？",
+      "description": "机场流量重置规则——按自然月重置、按购买日每 30 天刷新，还是一次性不限时——决定了套餐的实际成本。本文对照资料库登记的规则，说明流量不结转、重置包定价与不限时流量包的差别，以及购买前应确认的事项。",
+      "canonical": "https://jichangzh.blog/articles/traffic-reset-rules/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/articles/traffic-tiers-100-300-500gb/",
+      "type": "article",
+      "title": "机场流量多少够用？100GB、300GB与500GB套餐怎么选 - 机场综合",
+      "h1": "机场流量多少够用？100GB、300GB与500GB套餐怎么选",
+      "description": "机场流量多少够用？100GB、300GB、500GB 三档套餐的差别主要在于能支撑多少小时视频。本文按网页与 AI、1080p、4K 的常见码率估算月用量，说明各档适合哪类用户，倍率和流量用完后的补充方式如何影响选择，并用资料库中的标价演示每GB单价随档位的变化。",
+      "canonical": "https://jichangzh.blog/articles/traffic-tiers-100-300-500gb/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/author/kelvin/",
+      "type": "trust",
+      "title": "关于凯文｜机场综合作者与编辑 - 机场综合",
+      "h1": "凯文 · 机场综合的作者与编辑",
+      "description": "了解机场综合作者凯文：一名网络爱好者，在本站负责品牌资料整理、套餐价格换算与风险记录核查。本页说明研究方向、资料核查方法、评价体系、商业关系披露与纠错方式。",
+      "canonical": "https://jichangzh.blog/author/kelvin/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/changelog/",
+      "type": "trust",
+      "title": "更新日志｜内容与数据的实际变更记录 - 机场综合",
+      "h1": "网站更新日志",
+      "description": "机场综合的更新日志：只记录内容与数据的实际变更，包括品牌资料、价格、风险档案和文章的新增与修订，不为制造更新频率而修改日期。",
+      "canonical": "https://jichangzh.blog/changelog/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/compare/",
+      "type": "hub",
+      "title": "机场比较｜TOP 12品牌线路、节点、客户端与售后逐项对照 - 机场综合",
+      "h1": "机场比较：十二家品牌的线路、节点、客户端与售后对照表",
+      "description": "机场综合机场比较页把TOP 12品牌放进同一张对照表，逐项列出线路类型、协议、节点地区与数量、倍率、设备限制、订阅获取方式、试用、退款与付款方式，价格以外的差异一目了然。",
+      "canonical": "https://jichangzh.blog/compare/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/contact/",
+      "type": "trust",
+      "title": "联系方式｜反馈错误与提交更正 - 机场综合",
+      "h1": "联系机场综合",
+      "description": "联系机场综合：通过电子邮件反馈文章错误、过期价格或风险记录的更正材料。本页说明来信时建议提供的信息，以及本站不提供的服务。",
+      "canonical": "https://jichangzh.blog/contact/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/disclosure/",
+      "type": "trust",
+      "title": "利益披露｜推广链接与商业关系说明 - 机场综合",
+      "h1": "利益披露：推广链接与商业关系说明",
+      "description": "机场综合的利益披露：本站收录的全部品牌都带有推广返利链接，榜单是编辑推荐顺序而非实测排名。本页说明推广链接的识别方式、标注规则，以及这些关系对内容的影响。",
+      "canonical": "https://jichangzh.blog/disclosure/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/editorial-policy/",
+      "type": "trust",
+      "title": "编辑政策｜内容标准、资料标注与更正机制 - 机场综合",
+      "h1": "机场综合编辑政策",
+      "description": "机场综合的编辑政策：内容如何选题与撰写，品牌宣称与测试记录如何区分标注，编辑推荐顺序如何产生，时间标注规则，以及发现错误后的更正流程。",
+      "canonical": "https://jichangzh.blog/editorial-policy/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/faq/",
+      "type": "utility",
+      "title": "机场选购常见问题索引｜58个问题分类导航 - 机场综合",
+      "h1": "机场选购常见问题索引",
+      "description": "机场综合常见问题索引：58个问题按新手基础、价格与套餐、线路与协议、节点稳定性、客户端、停运风险、免费节点与售后八类排列，每个问题链接到解答所在的页面。",
+      "canonical": "https://jichangzh.blog/faq/",
+      "index": false,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/guides/kexue-shangwang/",
+      "type": "guide",
+      "title": "科学上网入门知识｜工具类型、选购思路与使用风险 - 机场综合",
+      "h1": "科学上网知识指南：常见工具、选购思路与风险提醒",
+      "description": "面向新手的科学上网知识指南：解释机场、VPN与自建节点的区别，订阅、节点、协议等基本概念，选购时该看哪些指标，以及账户安全、隐私与遵守当地法规方面的注意事项。",
+      "canonical": "https://jichangzh.blog/guides/kexue-shangwang/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/guides/shadowrocket/",
+      "type": "guide",
+      "title": "Shadowrocket使用知识｜订阅导入、模式选择与品牌客户端差异 - 机场综合",
+      "h1": "Shadowrocket指南：订阅导入、分流模式与品牌客户端的区别",
+      "description": "Shadowrocket（小火箭）使用知识：它是什么、如何导入订阅、配置模式与分流规则的含义，与品牌官方iOS客户端在功能和上手难度上的差别，以及哪些品牌需要联系客服获取订阅链接。",
+      "canonical": "https://jichangzh.blog/guides/shadowrocket/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/methodology/",
+      "type": "trust",
+      "title": "机场测评标准｜七大评判维度、权重与计算规则 - 机场综合",
+      "h1": "机场测评标准：七大维度的权重、公式与数据要求",
+      "description": "机场综合公开2026年度机场测评标准：七大评判维度的权重、每项的计算公式与所需数据，说明为什么本年度不发布综合评分，以及编辑推荐顺序与实测排名的区别。",
+      "canonical": "https://jichangzh.blog/methodology/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/pricing/",
+      "type": "hub",
+      "title": "2026机场价格比较｜月付、年付折月价与每GB成本总表 - 机场综合",
+      "h1": "2026年度机场价格比较：月付、年付与套餐性价比研究",
+      "description": "机场综合机场价格比较中心汇总34家机场的全部套餐，统一换算月付价、年付折月价与每GB成本，区分按月重置套餐和一次性流量包，并标注优惠码适用条件与资料核对日期。",
+      "canonical": "https://jichangzh.blog/pricing/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/privacy/",
+      "type": "trust",
+      "title": "隐私政策 - 机场综合",
+      "h1": "隐私政策",
+      "description": "机场综合的隐私政策：本站是静态网站，不设账户、不收集表单，不加载第三方统计与广告脚本；本页说明托管服务日志、外部链接与来信邮件的处理方式。",
+      "canonical": "https://jichangzh.blog/privacy/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/",
+      "type": "hub",
+      "title": "机场大全｜34家机场品牌资料库与档案索引（2026）- 机场综合",
+      "h1": "机场大全：34家机场品牌资料库",
+      "description": "机场综合机场大全收录34家机场品牌档案，每家列出最低月付、年付折月价、节点数量、线路类型与资料完整度，可按品牌名、线路和价格筛选，并进入各品牌的独立档案页。",
+      "canonical": "https://jichangzh.blog/providers/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/bianyuan/",
+      "type": "provider",
+      "title": "边缘节点机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "边缘节点机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "边缘节点机场品牌档案：月付¥15起（50 GB），最低年付¥98、折月¥8.17，50+个节点、12个地区，线路为全 IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/bianyuan/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/dalaoyun/",
+      "type": "provider",
+      "title": "大佬云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "大佬云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "大佬云机场品牌档案：月付¥19.99起（120 GB），最低年付¥96、折月¥8，60个节点、5个地区，线路为IEPL 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/dalaoyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/ermaoyun/",
+      "type": "provider",
+      "title": "二猫云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "二猫云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "二猫云机场品牌档案：月付¥20起（130 GB），最低年付¥96、折月¥8，50+个节点、5个地区，线路为IPLC / IEPL 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/ermaoyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/firefly/",
+      "type": "provider",
+      "title": "Firefly机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "Firefly机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "Firefly机场品牌档案：月付¥25起（150 GB），最低年付¥96、折月¥8，49个节点、5个地区，线路为IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/firefly/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/flycat/",
+      "type": "provider",
+      "title": "飞猫云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "飞猫云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "飞猫云机场品牌档案：月付¥25起（150 GB），最低年付¥84、折月¥7，63个节点、15个地区，线路为全 IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/flycat/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/flyv/",
+      "type": "provider",
+      "title": "FLYV机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "FLYV机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "FLYV机场品牌档案：月付¥25起（150 GB），最低年付¥99、折月¥8.25，60个节点、5个地区，线路为香港：IEPL 专线；台湾：IEPL 专线；日本：I…。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/flyv/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/guangnianti/",
+      "type": "provider",
+      "title": "光年梯机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "光年梯机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "光年梯机场品牌档案：月付¥18起（110 GB），最低年付¥89、折月¥7.42，50+个节点、6个地区，线路为IPLC / IEPL 专线，独享专线为 IEPL。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/guangnianti/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/guangsuyun/",
+      "type": "provider",
+      "title": "光速云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "光速云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "光速云机场品牌档案：月付¥25起（168 GB），最低年付¥99、折月¥8.25，60+个节点、12个地区，线路为周期套餐与 147 永久套餐为全 IEPL 专线，轻…。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/guangsuyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/huanqiuyun/",
+      "type": "provider",
+      "title": "环球云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "环球云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "环球云机场品牌档案：月付¥12起（70 GB），最低年付¥96、折月¥8，60个节点、5个地区，线路为IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/huanqiuyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/jilianyun/",
+      "type": "provider",
+      "title": "极连云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "极连云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "极连云机场品牌档案：月付¥18起（100 GB），最低年付¥96、折月¥8，50+个节点、12个地区，线路为全 IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/jilianyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/kexinyun/",
+      "type": "provider",
+      "title": "可信云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "可信云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "可信云机场品牌档案：月付¥15起（60 GB），最低年付¥96、折月¥8，60+个节点、9个地区，线路为全 IEPL 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/kexinyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/kuaili/",
+      "type": "provider",
+      "title": "快狸机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "快狸机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "快狸机场品牌档案：月付¥15起（50 GB），最低年付¥120、折月¥10，50+个节点、12个地区，线路为全 IEPL 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/kuaili/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/kuajieyun/",
+      "type": "provider",
+      "title": "跨界云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "跨界云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "跨界云机场品牌档案：月付¥20起（120 GB），最低年付¥96、折月¥8，50个节点、5个地区，线路为IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/kuajieyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/langwang/",
+      "type": "provider",
+      "title": "浪网机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "浪网机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "浪网机场品牌档案：月付¥30起（150 GB），最低年付¥119、折月¥9.92，60个节点、5个地区，线路为企业级 IEPL 专线 + 三网优化 + 智能负载均…。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/langwang/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/lingdongyun/",
+      "type": "provider",
+      "title": "灵动云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "灵动云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "灵动云机场品牌档案：月付¥20起（100 GB），最低年付¥99、折月¥8.25，60个节点、5个地区，线路为IEPL 专线 + BGP 智能调度，穿云套餐为 I…。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/lingdongyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/lingmao/",
+      "type": "provider",
+      "title": "灵猫网络机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "灵猫网络机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "灵猫网络机场品牌档案：月付¥25起（150 GB），最低年付¥85、折月¥7.08，50个节点、5个地区，线路为全 IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/lingmao/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/liulianyun/",
+      "type": "provider",
+      "title": "榴莲云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "榴莲云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "榴莲云机场品牌档案：月付¥24起（140 GB），最低年付¥96、折月¥8，60个节点、5个地区，线路为IEPL / IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/liulianyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/muguang/",
+      "type": "provider",
+      "title": "暮光加速机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "暮光加速机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "暮光加速机场品牌档案：月付¥20起（120 GB），最低年付¥109、折月¥9.08，60个节点、5个地区，线路为BGP 智能路由 + IPLC 专线出口。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/muguang/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/quanqiuyun/",
+      "type": "provider",
+      "title": "全球云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "全球云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "全球云机场品牌档案：月付¥20起（120 GB），最低年付¥99、折月¥8.25，60个节点、5个地区，线路为BGP 智能优化 + 专线出口；轻量版为 IPLC …。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/quanqiuyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/shandianyun/",
+      "type": "provider",
+      "title": "闪电云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "闪电云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "闪电云机场品牌档案：月付¥19.9起（100 GB），最低年付¥96、折月¥8，60个节点、5个地区，线路为IEPL / IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/shandianyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/shanyue/",
+      "type": "provider",
+      "title": "闪跃机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "闪跃机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "闪跃机场品牌档案：月付¥24起（150 GB），最低年付¥96、折月¥8，50个节点、5个地区，线路为全 IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/shanyue/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/shenxingyun/",
+      "type": "provider",
+      "title": "神行云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "神行云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "神行云机场品牌档案：月付¥19.88起（100 GB），最低年付¥96、折月¥8，50+个节点、5个地区，线路为IPLC 专线（BGP 三网优化）。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/shenxingyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/sogoyun/",
+      "type": "provider",
+      "title": "Sogo云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "Sogo云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "Sogo云机场品牌档案：月付¥25起（150 GB），最低年付¥98、折月¥8.17，55个节点、5个地区，线路为IEPL 专线 + 三网 BGP 优化。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/sogoyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/sujie/",
+      "type": "provider",
+      "title": "速界机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "速界机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "速界机场品牌档案：月付¥15起（50 GB），最低年付¥90、折月¥7.5，50+个节点、15个地区，线路为全 IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/sujie/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/tiziyun/",
+      "type": "provider",
+      "title": "梯子云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "梯子云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "梯子云机场品牌档案：月付¥25起（125 GB），最低年付¥89、折月¥7.42，60个节点、5个地区，线路为初阶：基础中转；中阶：BGP 三网入口优化 + 中转…。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/tiziyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/u1s1/",
+      "type": "provider",
+      "title": "U1S1机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "U1S1机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "U1S1机场品牌档案：月付¥20起（120 GB），最低年付¥96、折月¥8，66个节点、7个地区，线路为BGP 三网智能优化 + IEPL 专线出口。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/u1s1/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/weifeng/",
+      "type": "provider",
+      "title": "微风网络机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "微风网络机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "微风网络机场品牌档案：月付¥25起（200 GB），最低年付¥99、折月¥8.25，53个节点、5个地区，线路为全 IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/weifeng/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/weituyun/",
+      "type": "provider",
+      "title": "唯兔云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "唯兔云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "唯兔云机场品牌档案：月付¥14.9起（100 GB），最低年付¥79.9、折月¥6.66，65个节点、7个地区，线路为全 IPLC 专线；年付加强专线为 IEPL；另有备…。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/weituyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/wuyou/",
+      "type": "provider",
+      "title": "无忧机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "无忧机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "无忧机场品牌档案：月付¥25起（160 GB），最低年付¥79、折月¥6.58，50个节点、5个地区，线路为IPLC 专线（舒心为高级 IPLC，省心、MINI…。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/wuyou/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/xingdaomeng/",
+      "type": "provider",
+      "title": "星岛梦机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "星岛梦机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "星岛梦机场品牌档案：月付¥25起（150 GB），最低年付¥96、折月¥8，50+个节点、5个地区，线路为IEPL / IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/xingdaomeng/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/yifanyun/",
+      "type": "provider",
+      "title": "一翻云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "一翻云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "一翻云机场品牌档案：月付¥20起（150 GB），最低年付¥98、折月¥8.17，50+个节点、6个地区，线路为全 IEPL 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/yifanyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/yinxingren/",
+      "type": "provider",
+      "title": "隐形人机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "隐形人机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "隐形人机场品牌档案：月付¥24起（144 GB），最低年付¥109、折月¥9.08，60个节点、5个地区，线路为全节点 IEPL 专线 + BGP 智能优化。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/yinxingren/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/yunjieyun/",
+      "type": "provider",
+      "title": "云界云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "云界云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "云界云机场品牌档案：月付¥22起（150 GB），最低年付¥96、折月¥8，60个节点、5个地区，线路为IPLC 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/yunjieyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/providers/yuzhouyun/",
+      "type": "provider",
+      "title": "宇宙云机场｜套餐价格、节点线路与客户端资料 - 机场综合",
+      "h1": "宇宙云机场品牌档案：套餐价格、节点线路与网络体验研究",
+      "description": "宇宙云机场品牌档案：月付¥25起（160 GB），最低年付¥96、折月¥8，50+个节点、15个地区，线路为IEPL 专线。含优惠码适用条件、订阅获取方式与已知限制，资料核对于2026-12-14。",
+      "canonical": "https://jichangzh.blog/providers/yuzhouyun/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/ranking/",
+      "type": "hub",
+      "title": "2026机场排行榜｜34家机场编辑推荐顺序与S+至E分级 - 机场综合",
+      "h1": "2026年度机场排行榜：34家机场编辑推荐顺序与S+至E分级总览",
+      "description": "机场综合2026年度机场排行榜，按编辑推荐顺序列出34家机场，前12家附S+、S、A+、A四级分级，第13名起按排名分为B+至E段，逐项对照月付价格、年付折月价、流量、节点数量与线路类型，并说明排序依据和推广关系。",
+      "canonical": "https://jichangzh.blog/ranking/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/ranking/a-plus/",
+      "type": "tier",
+      "title": "年度优选机场｜A+级：浪网、隐形人、梯子云对比 - 机场综合",
+      "h1": "A+级年度优选机场：浪网、隐形人与梯子云怎么选",
+      "description": "机场综合A+级年度优选分级页，对比浪网、隐形人与梯子云三家机场的套餐结构、线路架构差异、试用与退款政策，并列出各品牌资料中已知的限制。",
+      "canonical": "https://jichangzh.blog/ranking/a-plus/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/ranking/a/",
+      "type": "tier",
+      "title": "年度综合备选机场｜A级：无忧、Firefly、全球云对比 - 机场综合",
+      "h1": "A级年度综合备选：无忧、Firefly与全球云的资料对照",
+      "description": "机场综合A级年度综合备选分级页，对照无忧、Firefly与全球云三家机场的入门价格、协议支持、线路类型与资料完整度，适合挑选备用线路时参考。",
+      "canonical": "https://jichangzh.blog/ranking/a/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/ranking/s-plus/",
+      "type": "tier",
+      "title": "高端机场推荐｜S+级年度旗舰：灵动云、暮光加速、微风网络对比 - 机场综合",
+      "h1": "S+级高端机场：三家年度旗舰品牌的套餐、线路与适用人群对比",
+      "description": "机场综合S+级年度旗舰分级页，对比灵动云、暮光加速与微风网络三家高端机场的套餐价格、专线线路、节点覆盖、客户端与售后政策，说明各自适合的人群与已知限制。",
+      "canonical": "https://jichangzh.blog/ranking/s-plus/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/ranking/s/",
+      "type": "tier",
+      "title": "优质机场推荐｜S级重点品牌：飞猫云、大佬云、FLYV对比 - 机场综合",
+      "h1": "S级优质机场：飞猫云、大佬云与FLYV的价格和线路差异",
+      "description": "机场综合S级年度重点推荐分级页，对比飞猫云、大佬云与FLYV三家优质机场的月付与年付价格、IEPL与IPLC线路配置、节点地区数量和订阅获取方式。",
+      "canonical": "https://jichangzh.blog/ranking/s/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/",
+      "type": "hub",
+      "title": "2026跑路机场名单｜年度停运记录与风险预警总结 - 机场综合",
+      "h1": "2026年度跑路机场名单与运营风险预警档案",
+      "description": "机场综合2026年度跑路机场名单与风险预警档案：按证据等级整理有公开来源的机场停运、失联与业务调整记录，逐条标注事件时间、原始来源与最新核查日期，并说明未收录不代表安全。",
+      "canonical": "https://jichangzh.blog/risk/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/risk/archive/2024/",
+      "type": "risk",
+      "title": "2024年机场停运历史档案｜逐条时间线与原始来源 - 机场综合",
+      "h1": "2024年度机场停运历史档案",
+      "description": "机场综合2024年度机场停运与失联记录：逐条列出事件经过、原始来源、同名混淆提示与最新核查日期，并说明这些记录的证据等级与局限。",
+      "canonical": "https://jichangzh.blog/risk/archive/2024/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/archive/2025/",
+      "type": "risk",
+      "title": "2025年机场停运历史档案｜逐条时间线与原始来源 - 机场综合",
+      "h1": "2025年度机场停运历史档案",
+      "description": "机场综合2025年度机场停运与失联记录：逐条列出事件时间线、原始来源、运营方回应、同名混淆提示与最新核查日期，按证据等级标注，不把传闻和短期故障认定为跑路。",
+      "canonical": "https://jichangzh.blog/risk/archive/2025/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/cases/element-2026/",
+      "type": "risk-case",
+      "title": "Element 元素机场官方公告停运事件档案｜2026年时间线 - 机场综合",
+      "h1": "Element 元素机场事件档案：官方公告停止运营，用户迁移至其他品牌",
+      "description": "Element 元素机场在2026-07-08的官方公告停运事件档案，整理官方公告原文链接、事件时间线、运营方说明、后续状态与同名混淆提示，最新核查日期2026-12-12。",
+      "canonical": "https://jichangzh.blog/risk/cases/element-2026/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/cases/ezyun-2026/",
+      "type": "risk-case",
+      "title": "EZYUN（EZ云）官方公告停运事件档案｜2026年时间线 - 机场综合",
+      "h1": "EZYUN（EZ云）事件档案：官方公告终止运营，随后公告迁移至其他品牌",
+      "description": "EZYUN（EZ云）在2026-10-31的官方公告停运事件档案，整理官方公告原文链接、事件时间线、运营方说明、后续状态与同名混淆提示，最新核查日期2026-12-12。",
+      "canonical": "https://jichangzh.blog/risk/cases/ezyun-2026/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/cases/letsvpn-2026/",
+      "type": "risk-case",
+      "title": "快连VPN（LetsVPN）特定地区业务终止事件档案｜2026年时间线 - 机场综合",
+      "h1": "快连VPN（LetsVPN）事件档案：官方公告终止面向中国大陆的业务运营（品牌未停运）",
+      "description": "快连VPN（LetsVPN）在2026-04-28的特定地区业务终止事件档案，整理官方公告原文链接、事件时间线、运营方说明、后续状态与同名混淆提示，最新核查日期2026-12-12。",
+      "canonical": "https://jichangzh.blog/risk/cases/letsvpn-2026/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/corrections/",
+      "type": "risk",
+      "title": "风险记录反馈与更正说明 - 机场综合",
+      "h1": "风险记录反馈与更正说明",
+      "description": "如何向机场综合提交风险记录的反馈与更正：需要提供哪些材料、本站如何核实、多久处理，以及品牌方对记录有异议时的申诉方式和处理原则。",
+      "canonical": "https://jichangzh.blog/risk/corrections/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/fake-websites/",
+      "type": "risk",
+      "title": "假机场官网怎么识别｜品牌仿冒与钓鱼站防范 - 机场综合",
+      "h1": "如何识别假机场官网与品牌仿冒风险？",
+      "description": "假机场官网识别知识：仿冒站从哪里来、为什么已停运的品牌尤其容易被冒用，核对域名、公告渠道与付款方式的方法，以及发现仿冒后保护账户与资金的做法。",
+      "canonical": "https://jichangzh.blog/risk/fake-websites/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/methodology/",
+      "type": "risk",
+      "title": "机场风险核查标准｜证据等级与状态定义 - 机场综合",
+      "h1": "机场风险档案核查标准及证据等级说明",
+      "description": "机场综合的机场风险核查标准：十种记录状态与五级证据等级的定义，什么样的来源才算独立证据，为什么不把传闻和短期故障认定为跑路，以及记录的更正与撤销流程。",
+      "canonical": "https://jichangzh.blog/risk/methodology/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/risk/recovery/",
+      "type": "risk",
+      "title": "机场跑路怎么办｜退款、账户保护与止损步骤 - 机场综合",
+      "h1": "机场跑路怎么办？退款、账户保护与止损指南",
+      "description": "机场跑路后的止损指南：先确认是停运还是临时故障，再按顺序保存付款与公告证据、通过支付渠道申请退款、处理账户与密码安全，并避免落入打着退款名义的二次骗局。",
+      "canonical": "https://jichangzh.blog/risk/recovery/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/signals/",
+      "type": "risk",
+      "title": "机场跑路前兆｜值得警惕的运营风险信号 - 机场综合",
+      "h1": "机场跑路前有哪些风险信号？",
+      "description": "机场跑路前兆知识：从促销方式、公告与客服响应、节点维护、支付渠道和域名变化几个方面，说明哪些运营异常值得警惕，哪些只是正常波动，以及发现信号后可以采取的稳妥做法。",
+      "canonical": "https://jichangzh.blog/risk/signals/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/risk/updates/",
+      "type": "risk",
+      "title": "机场风险状态更新日志 - 机场综合",
+      "h1": "机场风险状态更新日志",
+      "description": "机场综合风险档案的更新日志：按时间记录每一次新增、状态变更、来源补充与更正，方便读者核对某条记录是什么时候、依据什么来源修改的。",
+      "canonical": "https://jichangzh.blog/risk/updates/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/search/",
+      "type": "utility",
+      "title": "站内搜索 - 机场综合",
+      "h1": "站内搜索",
+      "description": "在机场综合站内搜索品牌档案、价格与线路专题、原创文章和风险档案记录，按品牌名、线路类型或问题关键词查找相关页面。",
+      "canonical": "https://jichangzh.blog/search/",
+      "index": false,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/security/free-nodes/",
+      "type": "security",
+      "title": "永久免费节点靠谱吗｜常见风险与六个安全误区 - 机场综合",
+      "h1": "永久免费节点的风险：为什么不要盲目迷信免费",
+      "description": "永久免费节点风险知识：未知运营者、流量记录、恶意订阅配置、不明安装包与根证书等风险从哪里来，六个常见安全误区，以及免费不等于不安全、收费也不等于安全的客观判断方法。",
+      "canonical": "https://jichangzh.blog/security/free-nodes/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/sources/",
+      "type": "trust",
+      "title": "资料来源｜品牌数据、测试记录与风险档案的出处 - 机场综合",
+      "h1": "资料来源与数据说明",
+      "description": "机场综合的资料来源说明：品牌与价格数据的出处和核对日期，测试记录由谁提供、是否经过复核，风险档案的原始来源，以及各类数据的已知局限和缺失项。",
+      "canonical": "https://jichangzh.blog/sources/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/ai/",
+      "type": "topic",
+      "title": "AI网络服务｜AI工具对网络的要求与各品牌宣称支持的AI服务对照 - 机场综合",
+      "h1": "AI网络服务：使用AI工具需要怎样的网络条件",
+      "description": "AI网络服务专题：说明AI对话、长连接与文件上传对延迟、稳定性和出口IP的不同要求，对照各品牌资料中宣称支持的AI服务，并提醒可用性不作保证、账号风控取决于平台规则。",
+      "canonical": "https://jichangzh.blog/topics/ai/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/topics/annual-plans/",
+      "type": "topic",
+      "title": "年付机场套餐对照｜各品牌年付折月价与预付风险 - 机场综合",
+      "h1": "年付机场：各品牌年付套餐折月价与预付风险",
+      "description": "年付机场专题：列出各品牌最低年付套餐、折合月价与每周期流量，说明年付小包普遍的流量与线路限制，以及预付一年在退款、停运风险上需要考虑的问题。",
+      "canonical": "https://jichangzh.blog/topics/annual-plans/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/cheap/",
+      "type": "topic",
+      "title": "便宜机场推荐2026｜34家低价机场最低月付、年付小包与流量对照 - 机场综合",
+      "h1": "2026便宜机场推荐与价格盘点：34家低价机场最低月付、年付小包与流量对照",
+      "description": "便宜机场怎么选？机场综合按绝对价格从低到高整理34家低价机场的最低月付套餐与年付小包，月付¥12起、年付小包多在¥96–¥99，逐家标明每月流量、限时限量条件与优惠码限制。",
+      "canonical": "https://jichangzh.blog/topics/cheap/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/topics/clash-party/",
+      "type": "topic",
+      "title": "Clash Party是什么｜功能、内核与订阅兼容性知识 - 机场综合",
+      "h1": "Clash Party是什么：功能定位、内核与订阅兼容性",
+      "description": "Clash Party知识页：介绍这款基于mihomo内核的桌面客户端的来历与功能定位，它与其他Clash系客户端的关系，订阅导入的基本方式，以及下载与使用时的安全注意事项。",
+      "canonical": "https://jichangzh.blog/topics/clash-party/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/clash/",
+      "type": "topic",
+      "title": "Clash节点与订阅兼容性｜34家机场的导入条件对照 - 机场综合",
+      "h1": "Clash节点兼容性：各品牌订阅导入条件与获取方式",
+      "description": "Clash节点兼容性专题：对照34家机场是否支持导入Clash、订阅链接如何获取、是否需要联系客服，并解释Clash系客户端、内核与订阅格式之间的关系。",
+      "canonical": "https://jichangzh.blog/topics/clash/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/clients/",
+      "type": "topic",
+      "title": "机场客户端对照｜官方客户端支持的系统与第三方客户端的取舍 - 机场综合",
+      "h1": "机场客户端：各品牌支持的系统、登录方式与第三方客户端的取舍",
+      "description": "机场客户端专题：对照各品牌官方客户端支持的系统与登录方式，说明官方客户端与Clash等第三方客户端在上手难度、可控性和安全性上的差别，并提醒只从官方渠道获取安装包。",
+      "canonical": "https://jichangzh.blog/topics/clients/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/gaming/",
+      "type": "topic",
+      "title": "游戏网络延迟知识｜延迟、抖动与丢包对游戏的影响 - 机场综合",
+      "h1": "游戏网络延迟：为什么下载快不等于游戏不卡",
+      "description": "游戏网络延迟专题：解释延迟、抖动与丢包各自如何影响游戏体验，为什么下载速度快不代表游戏流畅，UDP转发与节点地区为什么重要，以及代理线路用于游戏时的现实局限。",
+      "canonical": "https://jichangzh.blog/topics/gaming/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/iepl/",
+      "type": "topic",
+      "title": "IEPL专线机场｜采用IEPL线路的品牌名单与线路知识 - 机场综合",
+      "h1": "IEPL专线机场：线路原理与采用IEPL的品牌名单",
+      "description": "IEPL专线机场专题：解释IEPL线路的工作方式与适用场景，列出资料中写明采用IEPL的品牌及其具体配置，并提醒专线不等于永不断连，品牌宣称仍需结合使用条件判断。",
+      "canonical": "https://jichangzh.blog/topics/iepl/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/iplc/",
+      "type": "topic",
+      "title": "IPLC机场｜采用IPLC线路的品牌名单与选购注意事项 - 机场综合",
+      "h1": "IPLC机场：线路特点与采用IPLC的品牌名单",
+      "description": "IPLC机场专题：说明IPLC线路的特点和成本来源，列出资料中写明采用IPLC的品牌，哪些是全线IPLC、哪些只在部分套餐使用，以及选购时需要向客服确认的问题。",
+      "canonical": "https://jichangzh.blog/topics/iplc/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/monthly-plans/",
+      "type": "topic",
+      "title": "月付机场套餐对照｜各品牌月付价格、流量与重置规则 - 机场综合",
+      "h1": "月付机场：各品牌月付套餐价格与流量对照",
+      "description": "月付机场专题：对照各品牌全部月付档位的价格与每月流量，说明哪些品牌没有月付选项，月付相对年付多付多少，以及第一次购买时用月付试水的理由。",
+      "canonical": "https://jichangzh.blog/topics/monthly-plans/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/native-ip/",
+      "type": "topic",
+      "title": "原生IP机场知识｜原生IP、住宅IP与机房IP的区别 - 机场综合",
+      "h1": "原生IP机场：原生IP、住宅IP与机房IP怎么区分",
+      "description": "原生IP机场知识专题：解释原生IP、广播IP、住宅IP与机房IP的含义与判断方法，哪些使用场景对IP属性敏感，以及为什么品牌宣称的原生或住宅IP需要自行查询核对。",
+      "canonical": "https://jichangzh.blog/topics/native-ip/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/stable-nodes/",
+      "type": "topic",
+      "title": "稳定节点研究｜延迟、丢包、在线率与晚高峰记录 - 机场综合",
+      "h1": "稳定节点怎么判断：延迟、丢包、在线率与晚高峰记录解读",
+      "description": "稳定节点研究：解释延迟、丢包、抖动与在线率各自说明什么，单次测速为什么不能代表长期稳定，并收录七张测速原图，逐张注明来源、测试时段、工具与局限。",
+      "canonical": "https://jichangzh.blog/topics/stable-nodes/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/streaming/",
+      "type": "topic",
+      "title": "流媒体网络知识｜4K与8K观看条件及各品牌宣称支持的平台 - 机场综合",
+      "h1": "流媒体网络：4K与8K观看的带宽条件与品牌宣称对照",
+      "description": "流媒体网络专题：解释4K与8K视频对带宽、稳定性和流量消耗的要求，对照各品牌资料中宣称支持的流媒体平台，并说明地区解锁属于品牌宣称、实际可用性会随平台策略变化。",
+      "canonical": "https://jichangzh.blog/topics/streaming/",
+      "index": true,
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "/topics/tizi/",
+      "type": "topic",
+      "title": "梯子推荐与选购指南｜按预算、设备和用途挑选 - 机场综合",
+      "h1": "梯子推荐与选购指南：按预算、设备与用途缩小选择范围",
+      "description": "梯子推荐与选购指南：先分清梯子的几种形态，再按预算、设备与用途三步缩小范围，配合机场综合的品牌资料库与价格表做选择，并提醒购买前需要核对的试用、退款与订阅条件。",
+      "canonical": "https://jichangzh.blog/topics/tizi/",
+      "index": true,
+      "updated": "2026-12-13"
+    },
+    {
+      "url": "/topics/value/",
+      "type": "topic",
+      "title": "性价比机场分析｜按每GB成本比较34家套餐 - 机场综合",
+      "h1": "性价比机场分析：用每GB成本衡量套餐价值",
+      "description": "性价比机场分析：以每GB成本为统一口径，比较34家机场月付入门套餐与年付套餐的单位流量价格，说明性价比与绝对低价的区别，以及倍率、重置规则对实际成本的影响。",
+      "canonical": "https://jichangzh.blog/topics/value/",
+      "index": true,
+      "updated": "2026-12-12"
+    }
+  ]
+}

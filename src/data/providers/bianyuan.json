@@ -1,0 +1,208 @@
+{
+  "slug": "bianyuan",
+  "sourceOrder": 26,
+  "name": "边缘节点",
+  "fullName": null,
+  "aliases": [],
+  "nameEn": "EdgeNova",
+  "logo": "/images/brands/bianyuan-logo-icon.webp",
+  "affiliateUrl": "https://work.edgenovaaff.cc/#/?code=nkZgzbw6",
+  "relationship": "affiliate",
+  "founded": "2026 年 4 月",
+  "positioning": "多地区专线、多设备友好的机场，入门 ¥22/月含 120 GB，另有 ¥15 体验月付小包",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国",
+      "韩国",
+      "马来西亚",
+      "泰国",
+      "越南",
+      "英国",
+      "法国",
+      "德国"
+    ],
+    "nodeCount": "50+",
+    "nodeNote": "各地区节点数：香港 20、台湾 10、日本 10、新加坡 10、美国 10、韩国 3（节点地区列表以“等”结尾）",
+    "lineType": "全 IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "全节点 1x 倍率，高峰不降速"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、iOS、Android、Linux、路由器",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接",
+      "提醒：订阅链接请勿外传，避免被他人盗用导致节点拥挤",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "极界·标准套餐",
+      "trafficGB": 120,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 22,
+        "quarter": 62,
+        "halfyear": 118,
+        "year": 225
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "极界·专享套餐",
+      "trafficGB": 200,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 35,
+        "quarter": 99.75,
+        "halfyear": 189,
+        "year": 357
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "极界·进阶套餐",
+      "trafficGB": 250,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 50,
+        "quarter": 145,
+        "halfyear": 270,
+        "year": 510
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "极界·高级套餐",
+      "trafficGB": 499,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 100,
+        "quarter": 290,
+        "halfyear": 540,
+        "year": 1020
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "极界·极限套餐",
+      "trafficGB": 1000,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 200,
+        "quarter": 580,
+        "halfyear": 1080,
+        "year": 2040
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "限时体验月付小包",
+      "trafficGB": 50,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 15
+      },
+      "note": "不参加优惠活动"
+    },
+    {
+      "group": "年付小包",
+      "name": "限时年付",
+      "trafficGB": 45,
+      "trafficUnit": "month",
+      "prices": {
+        "year": 98
+      },
+      "note": null
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永久不限时 100G",
+      "trafficGB": 100,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 100
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "永久不限时 450G",
+      "trafficGB": 450,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 399
+      },
+      "note": "流量不过期，用完为止"
+    }
+  ],
+  "discountRules": "两年付 8 折、三年付 75 折，长期有效",
+  "trafficRules": [
+    "年费小包每月自动刷新",
+    "高峰不降速，最高 2.5Gbps"
+  ],
+  "services": {
+    "streaming": "Netflix、Disney+、HBO、YouTube；跨境 / 社交：TikTok（使用原生 IP）",
+    "ai": "ChatGPT、Gemini",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "XK808",
+    "discount": "8 折",
+    "appliesTo": "极界系列常规周期套餐（年付是否适用以结算页为准）",
+    "excludes": "限时体验月付小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "官网在线客服、用户中心工单系统",
+    "hours": null,
+    "refund": "官方称退款规则后续公布",
+    "trial": "无免费试用",
+    "payment": "支付宝、USDT（TRC20）；微信支付是否可用请咨询客服"
+  },
+  "strengths": [
+    "地区多、不限设备，可先用 ¥15 小包体验"
+  ],
+  "suitableFor": [
+    "想要专线又要多设备的人",
+    "需要多出口地区的人",
+    "想先小额体验的人"
+  ],
+  "limitations": [
+    "官方称退款规则后续公布",
+    "无免费试用",
+    "限时体验月付小包不参加优惠活动",
+    "防骗提醒：edgenova.club 不是官网",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}

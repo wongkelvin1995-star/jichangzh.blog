@@ -1,0 +1,50 @@
+---
+// 信任页、政策页等手写页面的通用骨架：元数据取自 pages.json。
+import Base from '../layouts/Base.astro';
+import Faq from './Faq.astro';
+import AuthorCard from './AuthorCard.astro';
+import site from '../data/site.json';
+import { pageMeta, crumbsFor } from '../lib/seo';
+import { faqFor } from '../lib/faq';
+import { graph, website, organization, person, breadcrumbList, webPage, faqPage } from '../lib/schema';
+
+interface Props {
+  url: string;
+  kicker?: string;
+  lede?: string;
+  toc?: { id: string; text: string; href?: string }[];
+  schemaType?: string;
+  extraSchema?: object[];
+  authorCard?: boolean;
+  sidebar?: 'full' | 'lite' | 'none';
+}
+const { url, kicker, lede, toc = [], schemaType = 'WebPage', extraSchema = [], authorCard = true, sidebar = 'lite' } = Astro.props;
+const meta = pageMeta(url);
+const crumbs = crumbsFor(url);
+const faqs = faqFor(url);
+const fullToc = [...toc, ...(faqs.length ? [{ id: 'faq', text: '常见问题' }] : [])];
+const jsonld = graph(
+  website(), organization(), person(), breadcrumbList(url, crumbs),
+  webPage({ url, title: meta.title, description: meta.description, type: schemaType, published: site.launched, modified: meta.updated }),
+  ...extraSchema,
+  faqs.length ? faqPage(url, faqs) : null,
+);
+---
+
+<Base url={url} title={meta.title} description={meta.description} index={meta.index} crumbs={crumbs} jsonld={jsonld} toc={fullToc} sidebar={sidebar}>
+  <article>
+    <header class="page-head">
+      {kicker && <span class="kicker">{kicker}</span>}
+      <h1>{meta.h1}</h1>
+      {lede && <p class="lede">{lede}</p>}
+      <p class="byline">
+        <span>作者：<a href={site.author.path} rel="author">{site.author.name}</a></span>
+        <span>发布时间：<time datetime={site.launched}>{site.launched}</time></span>
+        <span>最后更新：<time datetime={meta.updated}>{meta.updated}</time></span>
+      </p>
+    </header>
+    <slot />
+    <Faq items={faqs} />
+    {authorCard && <AuthorCard />}
+  </article>
+</Base>

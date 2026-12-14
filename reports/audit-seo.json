@@ -1,0 +1,26 @@
+{
+  "name": "seo",
+  "errors": [],
+  "warnings": [],
+  "info": {
+    "sitemapUrls": 100,
+    "noindex": [
+      "/404.html",
+      "/faq/",
+      "/search/"
+    ],
+    "keywordRows": 300,
+    "topSimilarity": [
+      "/providers/ermaoyun/ ~ /providers/xingdaomeng/: 0.34",
+      "/providers/shandianyun/ ~ /providers/yuzhouyun/: 0.30",
+      "/providers/sogoyun/ ~ /providers/xingdaomeng/: 0.29",
+      "/providers/quanqiuyun/ ~ /providers/yifanyun/: 0.29",
+      "/providers/bianyuan/ ~ /providers/sogoyun/: 0.29",
+      "/providers/ermaoyun/ ~ /providers/quanqiuyun/: 0.28",
+      "/providers/bianyuan/ ~ /providers/yifanyun/: 0.28",
+      "/providers/bianyuan/ ~ /providers/kuaili/: 0.28"
+    ],
+    "pages": 103,
+    "indexable": 100
+  }
+}

@@ -1,0 +1,171 @@
+---
+import Base from '../../layouts/Base.astro';
+import Logo from '../../components/Logo.astro';
+import AffButton from '../../components/AffButton.astro';
+import AuthorCard from '../../components/AuthorCard.astro';
+import Faq from '../../components/Faq.astro';
+import site from '../../data/site.json';
+import editorial from '../../data/rankings/editorial.json';
+import notesAll from '../../data/rankings/tier-notes.json';
+import {
+  tierProviders, getProvider, providerPath, entryMonthly, cheapestAnnual, recurringPlans, editorialOf, yuan, perGbText, latencyRecords,
+} from '../../lib/providers';
+import { pageMeta, crumbsFor } from '../../lib/seo';
+import { graph, website, organization, person, breadcrumbList, webPage, itemList, faqPage } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return editorial.tiers.map((t) => ({ params: { tier: t.slug }, props: { tier: t } }));
+}
+const { tier } = Astro.props;
+const url = tier.path;
+const meta = pageMeta(url);
+const crumbs = crumbsFor(url);
+const ps = tierProviders(tier.id);
+const notes = (notesAll as Record<string, any>)[tier.id];
+const others = editorial.tiers.filter((t) => t.id !== tier.id);
+const na = '暂无资料';
+const toc = [
+  { id: 'about', text: '分级说明与收录标准' },
+  { id: 'compare', text: '品牌完整比较' },
+  { id: 'price', text: '价格区别' },
+  { id: 'diff', text: '线路与服务差异' },
+  { id: 'fit', text: '适用人群与不足' },
+  { id: 'evidence', text: '资料依据' },
+  { id: 'faq', text: '相关问题' },
+];
+const jsonld = graph(
+  website(), organization(), person(), breadcrumbList(url, crumbs),
+  webPage({ url, title: meta.title, description: meta.description, type: 'CollectionPage', published: site.launched, modified: meta.updated }),
+  itemList(url, tier.name, ps.map((p) => ({ name: p.name, url: providerPath(p.slug) }))),
+  faqPage(url, notes.faq),
+);
+---
+
+<Base url={url} title={meta.title} description={meta.description} crumbs={crumbs} jsonld={jsonld} toc={toc}>
+  <article>
+    <header class="page-head">
+      <span class="kicker">{tier.name}</span>
+      <h1>{meta.h1}</h1>
+      <p class="lede">{notes.intro}</p>
+      <p class="byline">
+        <span>作者：<a href={site.author.path} rel="author">{site.author.name}</a></span>
+        <span>发布时间：<time datetime={site.launched}>{site.launched}</time></span>
+        <span>最后更新：<time datetime={meta.updated}>{meta.updated}</time></span>
+      </p>
+    </header>
+
+    <section class="section" aria-labelledby="about">
+      <h2 id="about">分级说明与收录标准</h2>
+      <div class="note gold"><p>{notes.criteria} 本站与本页全部品牌存在推广返利关系，详见<a href="/disclosure/">利益披露</a>。</p></div>
+      <h3>三家的共同点</h3>
+      <ul>{notes.commons.map((c: string) => <li>{c}</li>)}</ul>
+    </section>
+
+    <section class="section" aria-labelledby="compare">
+      <h2 id="compare">品牌完整比较</h2>
+      <p class="section-sub">数据来源：本站品牌资料库，{site.dataCheckedAt} 核对；线路、解锁等为品牌宣称。</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label={`${tier.id} 级品牌比较`}>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">项目</th>
+              {ps.map((p) => <th scope="col"><span class="brand-cell"><Logo provider={p} eager /><a href={providerPath(p.slug)}>{p.name}</a></span></th>)}
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">编辑推荐顺序</th>{ps.map((p) => <td>第 {editorialOf(p.slug)!.rank} 位 · {editorialOf(p.slug)!.level}</td>)}</tr>
+            <tr><th scope="row">成立时间</th>{ps.map((p) => <td>{p.founded ?? na}</td>)}</tr>
+            <tr><th scope="row">线路类型</th>{ps.map((p) => <td>{p.network.lineType ?? na}</td>)}</tr>
+            <tr><th scope="row">协议</th>{ps.map((p) => <td>{p.network.protocols.join('、') || na}</td>)}</tr>
+            <tr><th scope="row">节点</th>{ps.map((p) => <td>{p.network.nodeCount ?? na} 个 · {p.network.regions.length} 个地区</td>)}</tr>
+            <tr><th scope="row">倍率</th>{ps.map((p) => <td>{p.network.multiplier ?? na}</td>)}</tr>
+            <tr><th scope="row">设备数</th>{ps.map((p) => <td>{p.clients.devices ?? na}</td>)}</tr>
+            <tr><th scope="row">支持系统</th>{ps.map((p) => <td>{p.clients.platforms ?? na}</td>)}</tr>
+            <tr><th scope="row">订阅链接获取</th>{ps.map((p) => <td>{p.clients.subscriptionAccess ?? na}</td>)}</tr>
+            <tr><th scope="row">试用</th>{ps.map((p) => <td>{p.support.trial ?? na}</td>)}</tr>
+            <tr><th scope="row">退款</th>{ps.map((p) => <td>{p.support.refund ?? na}</td>)}</tr>
+            <tr><th scope="row">付款方式</th>{ps.map((p) => <td>{p.support.payment ?? na}</td>)}</tr>
+            <tr><th scope="row">客服</th>{ps.map((p) => <td>{[p.support.channels, p.support.hours].filter(Boolean).join('；') || na}</td>)}</tr>
+            <tr><th scope="row">优惠码</th>{ps.map((p) => <td>{p.coupon ? `${p.coupon.code}（${p.coupon.discount ?? '折扣未注明'}）` : na}</td>)}</tr>
+            <tr><th scope="row">资料状态</th>{ps.map((p) => <td>{p.dataStatus.level}{p.missingFields.length ? `（缺：${p.missingFields.join('、')}）` : ''}</td>)}</tr>
+            <tr><th scope="row">官网</th>{ps.map((p) => <td><AffButton provider={p} /></td>)}</tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="price">
+      <h2 id="price">价格区别</h2>
+      <p class="section-sub">原价，未使用优惠码。每 GB 成本 = 价格 ÷ 周期内可用流量；年付折月价 = 年付金额 ÷ 12。</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label={`${tier.id} 级价格比较`}>
+        <table>
+          <thead>
+            <tr><th scope="col">品牌</th><th scope="col">月付入门档</th><th scope="col" class="num">月付</th><th scope="col" class="num">每 GB</th><th scope="col">最低年付档</th><th scope="col" class="num">年付</th><th scope="col" class="num">折月价</th><th scope="col">最高月付档</th></tr>
+          </thead>
+          <tbody>
+            {ps.map((p) => {
+              const m = entryMonthly(p);
+              const a = cheapestAnnual(p);
+              const top = recurringPlans(p).filter((x) => x.prices.month).sort((x, y) => y.prices.month! - x.prices.month!)[0];
+              return (
+                <tr>
+                  <th scope="row"><a href={providerPath(p.slug)}>{p.name}</a></th>
+                  <td>{m ? `${m.plan.name} · ${m.gb} GB` : na}</td>
+                  <td class="num">{m ? yuan(m.price) : na}</td>
+                  <td class="num">{m ? perGbText(m.perGb) : na}</td>
+                  <td>{a ? `${a.plan.name} · ${a.gb} GB` : na}</td>
+                  <td class="num">{a ? yuan(a.yearPrice) : na}</td>
+                  <td class="num">{a ? yuan(a.perMonth) : na}</td>
+                  <td>{top ? `${top.name} · ${top.trafficGB} GB · ${yuan(top.prices.month)}` : na}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p>全部套餐与各付款周期的价格见各品牌档案，或到<a href="/pricing/">机场价格比较</a>总表里一起看。</p>
+    </section>
+
+    <section class="section" aria-labelledby="diff">
+      <h2 id="diff">线路与服务差异</h2>
+      {notes.differences.map((d: { aspect: string; text: string }) => (
+        <>
+          <h3>{d.aspect}</h3>
+          <p>{d.text}</p>
+        </>
+      ))}
+    </section>
+
+    <section class="section" aria-labelledby="fit">
+      <h2 id="fit">适用人群与不足</h2>
+      <div class="grid c3">
+        {notes.picks.map((k: { slug: string; fit: string; caution: string }) => {
+          const p = getProvider(k.slug);
+          return (
+            <div class="tile">
+              <h3><a href={providerPath(p.slug)}>{p.name}</a></h3>
+              <p><strong>适合：</strong>{k.fit}</p>
+              <p><strong>需要留意：</strong>{k.caution}</p>
+              <p class="meta"><a href={providerPath(p.slug)}>{p.name}品牌档案</a></p>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="evidence">
+      <h2 id="evidence">资料依据</h2>
+      <ul>
+        <li>品牌资料与价格：{ps[0].dataStatus.source}，核对日期 {site.dataCheckedAt}。</li>
+        <li>
+          测试类记录：{ps.map((p) => `${p.name} ${p.testRecords.length} 条`).join('，')}。全部为品牌方提供或资料库登记的历史记录，本站未复核，其中客户端延迟记录 {ps.reduce((n, p) => n + latencyRecords(p).length, 0)} 份。
+        </li>
+        <li>本站没有对本级别任何品牌做过自己的测试，因此本页不含评分与在线率。评价框架见<a href="/methodology/">机场测评标准</a>。</li>
+      </ul>
+      <p>其他分级：{others.map((t, i) => <>{i > 0 && '、'}<a href={t.path}>{t.name}</a></>)}；返回<a href="/ranking/">年度机场排行榜</a>。</p>
+    </section>
+
+    <Faq items={notes.faq} title="相关问题" />
+    <AuthorCard />
+  </article>
+</Base>

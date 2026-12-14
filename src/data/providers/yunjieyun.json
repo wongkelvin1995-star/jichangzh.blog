@@ -1,0 +1,169 @@
+{
+  "slug": "yunjieyun",
+  "sourceOrder": 34,
+  "name": "云界云",
+  "fullName": null,
+  "aliases": [
+    "CloudBoundary"
+  ],
+  "nameEn": "YunJieXian",
+  "logo": null,
+  "affiliateUrl": "https://a01vipaff.yunjiexianaff.com/#/?code=s8G5Saqx",
+  "relationship": "affiliate",
+  "founded": "2026 年 9 月",
+  "positioning": "低单价、付款周期多的入门型机场，入门档约 ¥0.15/GB",
+  "network": {
+    "regions": [
+      "香港",
+      "台湾",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "nodeCount": "60",
+    "nodeNote": "共 5 个地区，60 个节点",
+    "lineType": "IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "multiplier": "1x 流量倍率"
+  },
+  "clients": {
+    "devices": "不限同时在线设备数",
+    "platforms": "Windows、macOS、Android（官方客户端），iOS（通过 Nextin）",
+    "usage": "官方客户端，账号登录即可连接",
+    "clashImport": "支持",
+    "thirdParty": "支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+    "subscriptionAccess": "购买套餐后联系客服，即可开通第三方客户端使用",
+    "notes": [
+      "使用方式：官方客户端，账号登录即可连接",
+      "可导入 Clash：支持",
+      "第三方客户端：支持导入 Clash、小火箭（Shadowrocket）等兼容客户端",
+      "订阅链接获取：购买套餐后联系客服，即可开通第三方客户端使用",
+      "说明：官网客户端由官方统一发布和更新，同样可以安全使用",
+      "下载渠道：仅限官网；网上出售的订阅链接或网盘分发的客户端均非官方渠道"
+    ]
+  },
+  "plans": [
+    {
+      "group": "周期套餐",
+      "name": "轻云·基础版",
+      "trafficGB": 150,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 22,
+        "quarter": 72,
+        "halfyear": 138,
+        "year": 240,
+        "twoyear": 450,
+        "threeyear": 630
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "凌云·进阶版",
+      "trafficGB": 300,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 40,
+        "quarter": 129,
+        "halfyear": 246,
+        "year": 432,
+        "twoyear": 810,
+        "threeyear": 1134
+      },
+      "note": null
+    },
+    {
+      "group": "周期套餐",
+      "name": "高级版",
+      "trafficGB": 600,
+      "trafficUnit": "month",
+      "prices": {
+        "month": 66,
+        "quarter": 216,
+        "halfyear": 414,
+        "year": 720,
+        "twoyear": 1350,
+        "threeyear": 1890
+      },
+      "note": null
+    },
+    {
+      "group": "年付小包",
+      "name": "云界年付小包",
+      "trafficGB": 60,
+      "trafficUnit": "30days",
+      "prices": {
+        "year": 96
+      },
+      "note": "IPLC 专线，全站 1x；每 30 天重置"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "闲云·随心包",
+      "trafficGB": 80,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 99
+      },
+      "note": "流量不过期，用完为止"
+    },
+    {
+      "group": "不限时流量包",
+      "name": "悠云·长享包",
+      "trafficGB": 200,
+      "trafficUnit": "total",
+      "prices": {
+        "once": 199
+      },
+      "note": "流量不过期，用完为止"
+    }
+  ],
+  "discountRules": null,
+  "trafficRules": [
+    "常规套餐每月重置一次，可付费重置",
+    "年付小包每 30 天自动重置"
+  ],
+  "services": {
+    "streaming": null,
+    "ai": "ChatGPT",
+    "caveat": "速度、稳定性及流媒体、AI 工具的可用性不作持续保证，以实际使用为准"
+  },
+  "coupon": {
+    "code": "yjx888",
+    "discount": "8 折（立减 20%）",
+    "appliesTo": "常规周期套餐（轻云·基础版、凌云·进阶版、高级版）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+  },
+  "support": {
+    "channels": "Crisp 在线客服、工单",
+    "hours": null,
+    "refund": "退款条款未公开",
+    "trial": "暂无免费试用，可购买月付套餐体验",
+    "payment": "支付宝、微信支付；USDT 是否可用请咨询客服"
+  },
+  "strengths": [
+    "入门约 ¥0.15/GB，最长可选三年付"
+  ],
+  "suitableFor": [
+    "长期付费、看重每 GB 单价的人",
+    "偶尔使用的人",
+    "多设备用户"
+  ],
+  "limitations": [
+    "退款条款未公开",
+    "防骗提醒：没有官方 Telegram，自称官方 Telegram 的都不是"
+  ],
+  "testRecords": [],
+  "missingFields": [],
+  "dataStatus": {
+    "level": "资料完整",
+    "checkedAt": "2026-12-14",
+    "source": "站长提供的品牌资料库《机场资料库（34 家）》2026-12-14 版",
+    "note": "价格与品牌资料为站长于 2026-12-14 核对的版本；本站未逐项向品牌官网二次核对，测试类数据未经本站复核。",
+    "supplements": []
+  }
+}
