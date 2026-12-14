@@ -189,27 +189,6 @@
 | 测评标准、资料来源、编辑政策 | `/methodology/`、`/sources/`、`/editorial-policy/` |
 | 常见问题、更新记录 | `/faq/`、`/changelog/` |
 
-## 常用命令
-
-```powershell
-npm install
-npm run dev              # 开发预览
-npm run build            # 构建到 dist/
-npm run preview          # 预览构建结果
-npm run import:providers # 导入品牌数据
-npm run audit            # 全部审计
-npm run audit:keywords   # 关键词与互争检查
-npm run report:missing   # 资料缺失报告
-npm run test:mobile      # 移动端布局测试
-npm run reports          # 重新生成 reports/
-npm run indexnow         # IndexNow 预览
-```
-
-- 单项审计：`audit:seo`、`audit:content`、`audit:links`、`audit:providers`、`audit:risk`。
-- 重新导入并覆盖已有品牌数据：`node scripts/import-providers.mjs --force`（只更新部分品牌时加 `--only=slug1,slug2`）。
-- `test:mobile` 测 9 种宽度，需要本机有 Chrome 或 Edge。
-- IndexNow 上线后用 `node scripts/indexnow.mjs --submit` 提交。
-
 ## 数据在哪里改
 
 | 内容 | 文件 |
